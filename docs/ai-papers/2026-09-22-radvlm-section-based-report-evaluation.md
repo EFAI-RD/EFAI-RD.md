@@ -131,7 +131,7 @@ evidence_reviewed: true
 
 ## 結果
 
-Findings 層級的保真度偏低，而且分布本身就說明了問題。RadGraph F1 平均 0.2506（95% CI 0.2446–0.2566），precision 0.2701、recall 0.2515，三者水準接近，代表不是單純的「寫太少」或「寫太多」。作者描述每筆分數的分布為「多數案例集中在接近 0 的低 F1 區，隨 F1 升高頻率逐步下降」——也就是說，平均值背後是一大群幾乎對不上參考實體的報告，而不是一群普遍中等的報告。[(ref: main §3)](https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1882716/full#s3)
+Findings 層級的保真度偏低，而且分布本身就說明了問題。RadGraph F1 平均 0.2506（95% CI 0.2446–0.2566），precision 0.2701、recall 0.2515，三者水準接近，代表不是單純的「寫太少」或「寫太多」。論文 Figure 2 的逐案例分布圖顯示，多數案例集中在接近 0 的低 F1 區，隨 F1 升高頻率逐步下降（正文未以文字描述這個形狀）——也就是說，平均值背後是一大群幾乎對不上參考實體的報告，而不是一群普遍中等的報告。[(ref: main §3)](https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1882716/full#s3)
 
 Impression 層級的表現看起來好一些：BERTScore-F1 平均 0.4981，CheXbert 餘弦相似度 0.3942。可讀性則出現方向相反的結果——AI 產出的 Impression 平均 Flesch–Kincaid 年級數 11.72，參考 Impression 是 15.33，配對差為 −3.75 個年級（95% CI −4.12 至 −3.38）。AI 的文字比放射科醫師寫的更好讀，但這個「好讀」與它是否寫對是兩件事。[(ref: main §3)](https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1882716/full#s3)
 
