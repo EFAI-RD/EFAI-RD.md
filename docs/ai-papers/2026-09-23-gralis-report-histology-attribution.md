@@ -44,7 +44,7 @@ evidence_reviewed: true
 
 論文 §1.4 列出四項貢獻：GRALIS-Report 這條可稽核的跨模態歸因管線、GRALIS 這個帶 a priori 收斂控制的聯盟條件歸因法、在 BreaKHis 完整測試集（1,187 張）上的忠實度基準，以及一項專家感知不一致研究。[(ref: main §1)](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s1)
 
-論文同時用一張表把研究定位講死：這是探索性框架、歸因管線的研究原型、可解釋性方法學研究與多模態報告原型；不是臨床決策系統、不是 FDA 或 CE 認證的 CAD、不是病理醫師的替代品、也不是已驗證的臨床流程。[(ref: main Table 2)](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s3)
+論文同時用一張表把研究定位講死：這是探索性框架、歸因管線的研究原型、可解釋性方法學研究與多模態報告原型；不是臨床決策系統、不是 FDA 或 CE 認證的 CAD、不是病理醫師的替代品、也不是已驗證的臨床流程。[(ref: main Table 2)](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s1)
 
 ## 方法摘要
 
@@ -78,16 +78,16 @@ evidence_reviewed: true
 | IDC Breast Cancer | 50 × 50 px 影像塊，凍結主幹＋線性探針 | 800 | 499 | 良性 249、惡性 250 |
 | PatchCamelyon（PCam） | 96 × 96 px 淋巴結影像塊，凍結主幹＋線性探針 | 800 | 500 | 良性 250、惡性 250 |
 
-切分在病人層級進行——同一位病人的所有影像只會出現在同一個分區——並依組織亞型與倍率聯合分層。BreaKHis 四種倍率在測試集的張數分別是 40× 285、100× 327、200× 319、400× 256。[(ref: main §3)](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s3) [(ref: main Table 19)](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s4)
+切分在病人層級進行——同一位病人的所有影像只會出現在同一個分區——並依組織亞型與倍率聯合分層。BreaKHis 四種倍率在測試集的張數分別是 40× 285、100× 327、200× 319、400× 256。[(ref: main §3)](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s3) [(ref: main Table 19)](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s5)
 
-下表重製論文 Table 3 的分類器表現。表格說明本身註明這些是「內部基準表現，不應被詮釋為泛化能力或部署就緒的證據」。[(ref: main Table 3)](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s4)
+下表重製論文 Table 3 的分類器表現。表格說明本身註明這些是「內部基準表現，不應被詮釋為泛化能力或部署就緒的證據」。[(ref: main Table 3)](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s3)
 
 | 模型 | 準確率 | AUC | 敏感度 | 特異度 |
 |---|---:|---:|---:|---:|
 | InceptionV3（teacher） | 97.1% | 0.9962 | 96.9% | 97.6% |
 | DenseNet-121（student） | 99.2% | 0.9989 | 99.4% | 98.7% |
 
-下表重製論文 Table 5 的 pixel-level deletion AUC，六種方法都在同一個 student 上計算，數值愈低代表愈忠實。最右欄是各方法與 GRALIS 的統計檢定結果。[(ref: main Table 5)](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s4)
+下表重製論文 Table 5 的 pixel-level deletion AUC，六種方法都在同一個 student 上計算，數值愈低代表愈忠實。最右欄是各方法與 GRALIS 的統計檢定結果。[(ref: main Table 5)](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s3)
 
 | 方法 | Deletion AUC（平均 ± 標準差） | 名次 | 對 GRALIS |
 |---|---:|---:|---|
@@ -109,7 +109,7 @@ evidence_reviewed: true
 | GradCAM | −0.009 ± 0.061 | −0.020 ± 0.095 | −0.032 ± 0.115 | 5 | p = 0.0034 |
 | GradCAM++ | −0.009 ± 0.066 | −0.018 ± 0.096 | −0.031 ± 0.115 | 6 | p = 0.0016 |
 
-下表取自論文 Table 4 的主要欄位（原表另有 faithfulness 與對 Integrated Gradients 的相對差欄位，此處從略）。作者在 §2.5 與 §3.5 都聲明 ExpiScore 由自己提出、構成方法學上的利益衝突，因此這組數字被降為補充性質，主要主張以獨立的 deletion AUC 為準。[(ref: main Table 4)](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s4)
+下表取自論文 Table 4 的主要欄位（原表另有 faithfulness 與對 Integrated Gradients 的相對差欄位，此處從略）。作者在 §2.5 與 §3.5 都聲明 ExpiScore 由自己提出、構成方法學上的利益衝突，因此這組數字被降為補充性質，主要主張以獨立的 deletion AUC 為準。[(ref: main Table 4)](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s3)
 
 | 方法 | SAL | CPT | CSC | ExpiScore | Deletion AUC |
 |---|---:|---:|---:|---:|---:|
@@ -169,27 +169,27 @@ evidence_reviewed: true
 
 ## 結果
 
-**分類器。** Student 在 BreaKHis 測試集上的準確率 99.2%、AUC 0.9989，反而高於 teacher 的 97.1% 與 0.9962。論文把這組數字明確框在「內部基準」的範圍內。[(ref: main Table 3)](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s4)
+**分類器。** Student 在 BreaKHis 測試集上的準確率 99.2%、AUC 0.9989，反而高於 teacher 的 97.1% 與 0.9962。論文把這組數字明確框在「內部基準」的範圍內。[(ref: main Table 3)](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s3)
 
 **歸因圖的性質。** 在完整 1,187 張上，有效超像素數 25.1、SAL 0.762 ± 0.109、CPT 0.018 ± 0.007、完備性代理值 0.40。作者把完備性殘差 0.40 ± 0.18 明白寫成刻意的取捨——Integrated Gradients 理論上是 0，GRALIS 用這個偏離換取區域層級的空間連貫性與事前可算的蒙地卡羅樣本數上界。[(ref: main Table 7)](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s4) [(ref: main abstract)](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full)
 
-**忠實度。** 在 pixel-level deletion AUC 上 GRALIS 排第 2（0.704 ± 0.331），僅次於 Integrated Gradients 的 0.678 ± 0.222，且與其餘四種方法的差距在統計上都非常顯著。ROAD 只對 GRALIS、Integrated Gradients 與 GradCAM 三種方法計算；GRALIS 在 ROAD MoRF 上排 3 之 2，但 MoRF 與 LeRF 的區辨落差最大——0.140，對照 Integrated Gradients 的 0.098 與 GradCAM 的 0.030。作者以此主張 GRALIS 對「相關」與「不相關」區域的分離最強。[(ref: main Table 5)](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s4) [(ref: main §6)](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s6)
+**忠實度。** 在 pixel-level deletion AUC 上 GRALIS 排第 2（0.704 ± 0.331），僅次於 Integrated Gradients 的 0.678 ± 0.222，且與其餘四種方法的差距在統計上都非常顯著。ROAD 只對 GRALIS、Integrated Gradients 與 GradCAM 三種方法計算；GRALIS 在 ROAD MoRF 上排 3 之 2，但 MoRF 與 LeRF 的區辨落差最大——0.140，對照 Integrated Gradients 的 0.098 與 GradCAM 的 0.030。作者以此主張 GRALIS 對「相關」與「不相關」區域的分離最強。[(ref: main Table 5)](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s3) [(ref: main §6)](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s6)
 
 本書庫注意到同一篇論文裡有一組方向不同的數字：在論文自己稱為 granularity-fair 的 superpixel-level masking 上，GRALIS 的 Δ@30% 是 −0.045 ± 0.147，排第 4，落在 LIME、Integrated Gradients 與 KernelSHAP 之後。摘要突出的「六法中排第 2」用的是 pixel-level 那一組。這是本書庫在核對表格時的觀察，不是論文的結論。[(ref: main Table 10)](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s4)
 
-**超像素刪除的良惡性不對稱。** 每類 25 例的小規模檢查顯示，遮掉歸因最高的 3 塊超像素時，惡性案例有 96% 出現信心下降（平均 +0.025 ± 0.058），良性案例只有 20%（平均 −0.019 ± 0.080）。也就是說，歸因指向的區域對「惡性」這個判斷確實有因果性的貢獻，對「良性」則幾乎沒有——良性的判斷比較像是全域性的、沒有特定的支撐區塊。[(ref: main Table 8)](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s4)
+**超像素刪除的良惡性不對稱。** 每類 25 例的小規模檢查顯示，遮掉歸因最高的 3 塊超像素時，惡性案例有 96% 出現信心下降（平均 +0.025 ± 0.058），良性案例只有 20%（平均 −0.019 ± 0.080）。良性那一欄的 20% 代表八成案例在遮蔽後信心不降反升；論文 §4.4 對此的讀法是 GRALIS 找出的是壓抑惡性訊號的區塊，移除後模型反而偏向惡性，符號上仍與模型一致。本書庫核對時發現論文內部對不上——§4.4 正文把良性寫成「一致為負（96% 的案例）」，與 Table 8 良性欄位印的 20% 不符——此處並列兩者，不自行判斷何者為準。[(ref: main Table 8)](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s4)
 
 **跨資料集的名次翻轉。** 移到 IDC（50 × 50 px 影像塊）後，GRALIS 在 Deletion AUC 與 ROAD MoRF 兩項都排第 1（0.1891 與 0.1978），而在 BreaKHis 拿第 1 的 Integrated Gradients 掉到第 6（0.4240）。移到 PatchCamelyon（96 × 96 px 淋巴結影像塊）後又完全反過來：GRALIS 兩項都排第 6。作者把 PCam 的表現歸因於粒度不匹配——nseg = 30 在這個尺寸下產生約 368 像素的區塊，而淋巴結的鑑別特徵大小約在 5–15 像素，SLIC 的 compactness = 50 也不適合以紋理為主的判別；但作者同時明說，要驗證這個解釋需要一次專門的 nseg 消融實驗，本文沒有做。[(ref: main Table 11)](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s4) [(ref: main Table 12)](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s4) [(ref: main §5)](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s5)
 
 **報告生成。** 1,187 張全部產出語法完整的 SOAP 報告，沒有執行失敗，每份生成時間低於 0.01 秒。1,175 份（98.99%）對應到正確的分類預測，12 份（1.01%）不一致並觸發優先警示；論文明說這 12 例是事後用測試標籤回頭找出來的。不一致案例集中在高倍率：400× 佔 7 例，200× 與 100× 各 2 例，40× 1 例。[(ref: main Table 13)](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s4) [(ref: main Table 14)](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s4)
 
-本書庫把倍率的計數換算成比率以便比較：400× 的不一致率約 7/256 ≈ 2.7%，200× 約 2/319 ≈ 0.6%，100× 約 2/327 ≈ 0.6%，40× 約 1/285 ≈ 0.4%。這個換算是本書庫做的，論文只給計數。[(ref: main Table 14)](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s4) [(ref: main Table 19)](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s4)
+本書庫把倍率的計數換算成比率以便比較：400× 的不一致率約 7/256 ≈ 2.7%，200× 約 2/319 ≈ 0.6%，100× 約 2/327 ≈ 0.6%，40× 約 1/285 ≈ 0.4%。這個換算是本書庫做的，論文只給計數。[(ref: main Table 14)](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s4) [(ref: main Table 19)](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s5)
 
 **專家感知。** Block A 的彙總看起來對 GRALIS 有利：67% 的回應偏好 GRALIS、25% 偏好 GradCAM、8% 認為相當，一致性 3.50 對 2.77、有用性 3.10 對 2.67；在 TN 案例上偏好率最高（81%）。但 Block B 的逐人分數才是作者要講的重點——Q13「在臨床實務上有用嗎」的個別平均分從 1.47 到 4.73，四位受試者幾乎分成兩群：P1 與 P2 在多數題目上給 1.5 到 3 分之間，P3 與 P4 則給 4 到 5 分。作者因此把「感知到的解釋效用可能不構成穩定的 ground truth」當成本研究的方法學發現，並強調這是給 XAI 評估社群的觀察，不是臨床效用的證據。[(ref: main Table 15)](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s4) [(ref: main Table 17)](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s4) [(ref: main abstract)](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full)
 
 Block C 的自由標註一致性同樣不穩：P1 與 P2 的配對一致率在 FN 案例上是 83%、TP 是 70%（寬鬆標準 90%），但在 TN 案例上只有 12%。各受試者的標註風格也不同，有人習慣圈大範圍、有人偏好多區域或聚焦式。[(ref: main Table 18)](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s4)
 
-**與自家指標的落差。** ExpiScore 的排名與 deletion AUC 的排名幾乎相反：ExpiScore 上 LIME 最高（0.469）、Integrated Gradients 最低（0.150），而 deletion AUC 上正好是 Integrated Gradients 最忠實、LIME 最不忠實。作者已先行聲明 ExpiScore 獎勵的是超像素法本身就具備的性質，並因此把它降為補充指標。本書庫的觀察是：這組對照本身就示範了「集中且好看的歸因圖」與「移除後真的會改變預測的歸因圖」可以是兩件事。[(ref: main Table 4)](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s4) [(ref: main Table 5)](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s4)
+**與自家指標的落差。** ExpiScore 的排名與 deletion AUC 的排名幾乎相反：ExpiScore 上 LIME 最高（0.469）、Integrated Gradients 最低（0.150），而 deletion AUC 上正好是 Integrated Gradients 最忠實、LIME 最不忠實。作者已先行聲明 ExpiScore 獎勵的是超像素法本身就具備的性質，並因此把它降為補充指標。本書庫的觀察是：這組對照本身就示範了「集中且好看的歸因圖」與「移除後真的會改變預測的歸因圖」可以是兩件事。[(ref: main Table 4)](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s3) [(ref: main Table 5)](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s3)
 
 ## 限制
 
@@ -200,8 +200,8 @@ Block C 的自由標註一致性同樣不穩：P1 與 P2 的配對一致率在 F
 - 基準覆蓋不完整：ROAD 只對 GRALIS、Integrated Gradients 與 GradCAM 三種方法計算，其餘指標與方法列為後續工作。[(ref: main §5)](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s5)
 - ExpiScore 由本文作者共同提出，構成已聲明的方法學利益衝突。[(ref: main §5)](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s5)
 - 以下三點是本書庫核對主文時記錄的，不是作者列出的限制。其一，「98.99% 一致」衡量的是分類器答對的比例，不是報告本身的品質；Mode A 的文字由固定詞彙的規則模組產生，只要分類正確就一定寫得對，這個數字不能讀成報告生成的正確率。[(ref: main §3)](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s3) [(ref: main Table 13)](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s4)
-- 其二，GRALIS 的 deletion AUC 標準差 0.331 是六種方法裡最大的（Integrated Gradients 0.222、LIME 0.235、KernelSHAP 0.248），平均值排第 2 的同時逐張表現的離散度也最高，論文未就此提出解釋。[(ref: main Table 5)](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s4)
-- 其三，student（99.2%）在測試集上高於 teacher（97.1%）近 2 個百分點，論文未討論這個反轉；在只有內部切分、沒有外部臨床驗證的條件下，這類接近飽和的數字本身就不宜當作模型能力的指標。[(ref: main Table 3)](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s4)
+- 其二，GRALIS 的 deletion AUC 標準差 0.331 是六種方法裡最大的（Integrated Gradients 0.222、LIME 0.235、KernelSHAP 0.248），平均值排第 2 的同時逐張表現的離散度也最高，論文未就此提出解釋。[(ref: main Table 5)](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s3)
+- 其三，student（99.2%）在測試集上高於 teacher（97.1%）近 2 個百分點，論文未討論這個反轉；在只有內部切分、沒有外部臨床驗證的條件下，這類接近飽和的數字本身就不宜當作模型能力的指標。[(ref: main Table 3)](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s3)
 - 揭露事項：運算成本由 Intuisco Ltd 透過 RunPod A100-80GB 基礎設施支持，無公部門或慈善資金；倫理審查因使用公開的 BreaKHis 資料集而免除；原始資料採「作者依請求提供」；生成式 AI 用於語言潤稿，科學內容由作者負全責。[(ref: main statements)](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full)
 
 ## 與書庫其他文章的關係
@@ -234,7 +234,7 @@ RadVLM 的分節評估顯示語意相似度不能代理結構保真度，本篇�
 
 ## References
 
-- `main`：[GRALIS-Report 全文（Frontiers in Imaging）](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full)；本文使用 [§1 Introduction](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s1)、[§2 Related work](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s2)、[§3 Materials and methods（含 Table 2 與 Table 6）](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s3)、[§4 Results（含 Table 3、Table 4、Table 5、Table 7、Table 8、Table 10、Table 11、Table 12、Table 13、Table 14、Table 15、Table 17、Table 18 與 Table 19）](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s4)、[§5 Discussion](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s5) 與 [§6 Conclusion](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s6)；摘要、作者資訊與各項聲明見[全文頁](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full)，討論與聲明段落另以 [PDF 版](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/pdf)核對。
+- `main`：[GRALIS-Report 全文（Frontiers in Imaging）](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full)；本文使用 [§1 Introduction（含 Table 2）](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s1)、[§2 Related work](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s2)、[§3 Materials and methods（含 Table 3、Table 4、Table 5 與 Table 6）](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s3)、[§4 Results（含 Table 7、Table 8、Table 10、Table 11、Table 12、Table 13、Table 14、Table 15、Table 17 與 Table 18）](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s4)、[§5 Discussion（含 Table 19）](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s5) 與 [§6 Conclusion](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full#s6)；摘要、作者資訊與各項聲明見[全文頁](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/full)，討論與聲明段落另以 [PDF 版](https://www.frontiersin.org/journals/imaging/articles/10.3389/fimag.2026.1885292/pdf)核對。
 - `doi`：[10.3389/fimag.2026.1885292](https://doi.org/10.3389/fimag.2026.1885292)。
 
 [Home](../) · [AI Papers](./)
