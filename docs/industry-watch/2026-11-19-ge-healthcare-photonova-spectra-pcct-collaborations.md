@@ -21,6 +21,8 @@ source:
   single_source: false
   single_org: false
 related_articles:
+  - path: "2026-11-30-siemens-synion-imaging-intelligence.md"
+    relation: "兩家公司在光子計數 CT 上走到同一步、法規位置卻相反：本則的 TrueFidelity DL for PCCT 已隨 510(k) 許可成為系統預設原生重建，該則的 Deep Resolve for CT 在註腳寫明全球皆不得販售、頁面示意圖出自 work-in-progress 版本"
   - path: "2026-11-27-siemens-sana-lung-screening-data-partnership.md"
     relation: "本則的光子計數 CT 已取得美國 510(k) 許可，七家機構是在許可之後才展開結構化評估；該則連受評的軟體都還沒有，醫療機構供應的是訓練階段的輸入。同樣是大廠與醫療機構的結構化合作，分別落在法規後與訓練前"
   - path: "2026-11-11-ge-healthcare-magnus-neuro-alliance.md"
@@ -162,6 +164,8 @@ GE HealthCare 於 2026-11-16 宣布擴大 Photonova Spectra 的全球臨床與�
 本則的光子計數 CT 已取得美國 510(k) 許可，七家機構是在許可之後才展開結構化評估；該則連受評的軟體都還沒有，醫療機構供應的是訓練階段的輸入。同樣是大廠與醫療機構的結構化合作，分別落在法規後與訓練前: [不只影像還要報告與標註：Siemens 與 Sana 肺癌篩檢合作解析](2026-11-27-siemens-sana-lung-screening-data-partnership.md)
 
 同一家公司兩台影像硬體，停在法規時間軸的兩端：本則的光子計數 CT 已取得美國 510(k) 許可，七家機構是在許可之後才展開結構化評估；該則的全身 PET/CT 在美國仍是 pending、尚不得銷售，所有效能數字來自假體而非機構評估: [一個床位取代五六個：GE 全身 PET/CT Omni 送審解剖](2026-11-27-ge-healthcare-omni-total-body-pet-ct-510k-pending.md)
+
+兩家公司在光子計數 CT 上走到同一步、法規位置卻相反：本則的 TrueFidelity DL for PCCT 已隨 510(k) 許可成為系統預設原生重建，該則的 Deep Resolve for CT 在註腳寫明全球皆不得販售、頁面示意圖出自 work-in-progress 版本: [不是新機種是軟體版本：Siemens Synion 影像智能上市前搶先看](2026-11-30-siemens-synion-imaging-intelligence.md)
 
 ## 實務的啟發
 

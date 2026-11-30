@@ -1,6 +1,6 @@
 ---
 parent: Industry Watch
-nav_order: 1
+nav_order: 2
 title: "不只影像還要報告與標註：Siemens 與 Sana 肺癌篩檢合作解析"
 category: industry-watch
 date: 2026-11-27
@@ -21,6 +21,8 @@ source:
   single_source: true
   single_org: false
 related_articles:
+  - path: "2026-11-30-siemens-synion-imaging-intelligence.md"
+    relation: "同一家公司前後十二天的兩則公告剛好是一條線的兩端：本則談的是要從醫院收進哪些訓練資料，該則談的是要把訓練出來的能力以什麼形式送回機台"
   - path: "2026-11-11-ge-healthcare-magnus-neuro-alliance.md"
     relation: "兩則都是大廠把多家醫療機構圈成一個研究供給網，拿到的東西卻不同：該則聯盟換到的是九家機構圍繞一台研究用機器的使用與交流意向，本則協議換到的是一家醫院集團的影像、標註與放射報告，以及事後在同一批院所內評估的場域"
   - path: "2026-11-19-ge-healthcare-photonova-spectra-pcct-collaborations.md"
@@ -126,6 +128,8 @@ Siemens Healthineers 與德國醫院集團 Sana Kliniken 於 2026-11-17 共同�
 該則的光子計數 CT 已取得美國 510(k) 許可，七家機構是在許可之後才展開結構化評估；本則連受評的軟體都還沒有，醫療機構供應的是訓練階段的輸入。同樣是大廠與醫療機構的結構化合作，分別落在法規後與訓練前: [先過審再收證據：GE Photonova Spectra 七機構評估解析](2026-11-19-ge-healthcare-photonova-spectra-pcct-collaborations.md)
 
 該則的報告草稿功能把放射報告當成產出端的目標，本則的協議則把放射報告列為要交付給廠商的訓練輸入之一。同一種文件在兩則裡分別站在模型的輸出端與輸入端: [不碰判讀只做文書：InteleOrchestrator Clarity 拆解](2026-11-26-ge-healthcare-inteleorchestrator-clarity-reporting.md)
+
+同一家公司前後十二天的兩則公告剛好是一條線的兩端：本則談的是要從醫院收進哪些訓練資料，該則談的是要把訓練出來的能力以什麼形式送回機台: [不是新機種是軟體版本：Siemens Synion 影像智能上市前搶先看](2026-11-30-siemens-synion-imaging-intelligence.md)
 
 ## 實務的啟發
 

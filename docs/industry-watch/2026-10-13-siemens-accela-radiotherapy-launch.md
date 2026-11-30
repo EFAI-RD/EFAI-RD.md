@@ -17,6 +17,8 @@ source:
   event_date: "2026-09-27"
   official_url: "https://www.siemens-healthineers.com/press/releases/accela"
 related_articles:
+  - path: "2026-11-30-siemens-synion-imaging-intelligence.md"
+    relation: "同一家公司兩次上市前發表的數字處理方式可以對照：本則給了九個全為上下限的數值，該則全文只有兩個百分比且皆註明 Data on file，兩者都無法由外部驗算"
   - path: "2026-09-18-fda-radiology-cad-510k-exemption-denied.md"
     relation: "該則說明 510(k) 這道關卡在放射科 AI 上沒有被放寬，本則正是一個仍在這道關卡裡、卻已用「未來已到來」對外發表的產品"
   - path: "2026-10-08-medgemma-global-deployment-claims.md"
@@ -156,6 +158,8 @@ Siemens Healthineers 於 2026-09-27 在 ASTRO 2026 發表 Accela，一台由其�
 兩則都是在國際醫學年會發表、而同頁註腳寫明美國 510(k) 仍在審查中的系統，差別在歐洲端的狀態：本則的註腳寫的是尚未在任何市場銷售，該則已取得 CE Mark 並在部分歐盟成員國販售。把兩則放在一起可以看出「發表早於許可」這個做法在不同法規進度下會長成不同的樣子，而註腳的位置與密度則幾乎一致: [4D SPECT/CT 交五家機構評估：StarGuide GX 一探究竟](2026-10-29-ge-healthcare-starguide-gx-theranostics-collaborations.md)
 
 兩則都是在國際醫學年會上發表、而同一頁註腳寫著美國 510(k) 仍在審查中的系統，差別在限定條件被放進哪一個層級：本則的註腳同時擋住美國與其他所有市場（尚未在任何市場銷售），該則的註腳只擋美國，歐盟端已有 CE 標章，於是同一句「不能賣」在兩則裡涵蓋的範圍相差一整個歐洲: [歐盟可買、美國待審的吊掛介入機：Allia Celeo 一探究竟](2026-11-03-ge-healthcare-allia-celeo-interventional-launch.md)
+
+同一家公司兩次上市前發表的數字處理方式可以對照：本則給了九個全為上下限的數值，該則全文只有兩個百分比且皆註明 Data on file，兩者都無法由外部驗算: [不是新機種是軟體版本：Siemens Synion 影像智能上市前搶先看](2026-11-30-siemens-synion-imaging-intelligence.md)
 
 ## 實務的啟發
 

@@ -1,6 +1,6 @@
 ---
 parent: Industry Watch
-nav_order: 3
+nav_order: 4
 title: "不碰判讀只做文書：InteleOrchestrator Clarity 拆解"
 category: industry-watch
 date: 2026-11-26
@@ -21,6 +21,8 @@ source:
   single_source: false
   single_org: true
 related_articles:
+  - path: "2026-11-30-siemens-synion-imaging-intelligence.md"
+    relation: "兩則都是掛在既有裝機基礎上、靠軟體更新交付的 AI 層而非新採購品項，差別在落點：本則加在閱片與報告端，該則加在取像、重建與判讀前分流端"
   - path: "2026-11-27-siemens-sana-lung-screening-data-partnership.md"
     relation: "本則的報告草稿功能把放射報告當成產出端的目標，該則的協議則把放射報告列為要交付給廠商的訓練輸入之一。同一種文件在兩則裡分別站在模型的輸出端與輸入端"
   - path: "../ai-papers/2026-11-25-ct-report-rulebank-independent-evidence.md"
@@ -160,6 +162,8 @@ AMA 另有一段與本則產品定位直接相關：以醫院為執業場域的�
 兩則都把 AI 放在醫療的文書與行政端而不是判斷端，差別在落點：該則讓代理程式以點擊操作既有醫療軟體完成事前授權與申覆，本則讓 AI 留在閱片畫面內整理脈絡並草擬報告: [API 到不了就改用點擊：OpenAI 醫療 computer use 解析](2026-11-17-openai-computer-use-agents-healthcare.md)
 
 本則的報告草稿功能把放射報告當成產出端的目標，該則的協議則把放射報告列為要交付給廠商的訓練輸入之一。同一種文件在兩則裡分別站在模型的輸出端與輸入端: [不只影像還要報告與標註：Siemens 與 Sana 肺癌篩檢合作解析](2026-11-27-siemens-sana-lung-screening-data-partnership.md)
+
+兩則都是掛在既有裝機基礎上、靠軟體更新交付的 AI 層而非新採購品項，差別在落點：本則加在閱片與報告端，該則加在取像、重建與判讀前分流端: [不是新機種是軟體版本：Siemens Synion 影像智能上市前搶先看](2026-11-30-siemens-synion-imaging-intelligence.md)
 
 ## 實務的啟發
 
