@@ -167,6 +167,8 @@ VoxelSage 同樣把量測交給確定性程式、LLM 只負責調度，但評估
 
 VoxTell 錯誤分析量出 LesionAgent 所用偵測工具 VoxTell 單獨使用時 instance precision 只有 0.131、小病灶常漏，與 LesionAgent 在 VoxTell 候選之外再加自我驗證與跨次比對的設計相呼應: [CT 報告逐句分割：VoxTell 沒有一例分錯邊，錯在範圍與小病灶](2026-11-27-voxtell-ct-report-sentence-grounding-errors.md)
 
+CHD-Bench 同樣讓 LLM 透過 MCP 工具操作 3D 影像（3D Slicer 的 22 個工具），也評估了 Claude Opus 5.5，但最後的多標籤診斷由 VLM 自己決定、沒有確定性 engine 或 registry；其軌跡分析看到模型提過的缺陷沒寫進報告、偽陽性自述信心中位數 0.95: [先天性心臟病判讀：讓 VLM 自選視角，F1 比固定視圖多 0.11](2026-11-30-chd-bench-vlm-interactive-3d-slicer.md)
+
 ## 實務的啟發
 
 - **評估工具代理時，至少拆三組對照** — 本研究用「同批模型的固定規則串接」「同一個 LLM 但沒有 harness」「只有 LLM」三組對照，才看得出 HCUCH 上偵測 F1 的差距主要來自 harness（41% 對 78%），而不是 LLM 或模型本身；只和 one-shot LLM 比較會高估代理架構的貢獻，也看不出固定規則在新病灶判斷上的失誤。這是可借用的實驗設計。
