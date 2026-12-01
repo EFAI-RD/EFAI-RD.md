@@ -149,6 +149,8 @@ MAIRA-2 提出 RadFact，以 LLM 蘊含判斷分開評估文字與定位，是�
 
 醫療 VLM 譜系文整理模型如何從圖文對齊走到有定位的報告生成，本篇則整理這些報告產出後怎麼被打分: [醫療視覺語言模型：從 CLIP 對齊到有定位報告](medical-vlm.md)
 
+該篇以受控介入示範本篇談的指標盲點：只給 CT 報告模型參考報告的 template 代號，發現涵蓋幾乎不變，RadGraph-XL 與 BLEU-4 卻大幅上升，GREEN 也因正常陳述對上而加分: [CT 報告先逐項答有無再寫：報告 F1 追上影像讀出器](../ai-papers/2026-12-01-decision-first-ct-report-perception-gap.md)
+
 ## 實務的啟發
 
 - **跨家族報分數** — 至少同時報一個字詞重疊、一個標籤或實體式、一個以模型數錯誤的指標，並寫清楚版本與實作（BLEU-n、CheXbert 相似度的定義、RadGraph 與 GREEN 的模型版本）；不同論文的同名分數不一定能直接相比。[(ref: radcliq Textual-based metrics)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10499844/) [(ref: rexrank §3.3)](https://arxiv.org/html/2411.15122v2#S3.SS3)
