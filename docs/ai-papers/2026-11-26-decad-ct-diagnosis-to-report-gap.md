@@ -191,6 +191,8 @@ DeCAD 讓 CT 報告模型在寫報告前先輸出陽性發現清單，CLASP 在�
 
 本篇在 CT-RATE 上量到 HuluMed-7B 等模型逐病問答遠勝直接寫報告；DiCT 則用 CT-RATE 體積算出的 DRR 與 Hulu-4B，讓看 CT 的老師模型把判讀蒸餾給只看胸片的學生，評估只有問答與量測、沒有報告生成: [胸片 VLM 向 CT 老師學推理：一個主幹勝過重建 CT，另一個仍落後](2026-11-27-dict-cxr-vlm-ct-teacher-distillation.md)
 
+兩篇都讓 CT 報告模型在寫報告前先輸出發現判斷，並在 CT-RATE 上以 RadBERT 抽出的 18 類 macro-F1 評估；DeCAD 先列陽性發現清單、再依區域拆任務，該篇則對全部 18 類逐一回答 yes／no、對 yes 加權，並以視覺讀出器顯示報告追上了影像表徵: [CT 報告先逐項答有無再寫：報告 F1 追上影像讀出器](2026-12-01-decision-first-ct-report-perception-gap.md)
+
 ## 實務的啟發
 
 - **可借用的設計** — 想提升 CT 報告的發現涵蓋率時，「先輸出陽性發現清單、再以清單與影像為條件寫報告」只改訓練目標、不改架構，在本研究的六個模型上都提高了以標籤計的 macro-F1；成本主要是要從參考報告抽出清單。[(ref: main §3.1)](https://arxiv.org/html/2611.30458v1#S3.SS1) [(ref: main §4.2)](https://arxiv.org/html/2611.30458v1#S4.SS2)
