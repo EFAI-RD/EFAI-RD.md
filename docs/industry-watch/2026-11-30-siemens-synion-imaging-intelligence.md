@@ -1,6 +1,6 @@
 ---
 parent: Industry Watch
-nav_order: 1
+nav_order: 2
 title: "不是新機種是軟體版本：Siemens Synion 影像智能上市前搶先看"
 category: industry-watch
 date: 2026-11-30
@@ -28,6 +28,8 @@ related_articles:
     relation: "同一家公司前後十二天的兩則公告剛好是一條線的兩端：該則談的是要從醫院收進哪些訓練資料，本則談的是要把訓練出來的能力以什麼形式送回機台"
   - path: "2026-10-13-siemens-accela-radiotherapy-launch.md"
     relation: "同一家公司兩次上市前發表的數字處理方式可以對照：該則給了九個全為上下限的數值，本則全文只有兩個百分比且皆註明 Data on file，兩者都無法由外部驗算"
+  - path: "2026-12-01-ge-healthcare-sonic-dl-2d-510k.md"
+    relation: "兩家公司相隔一天把深度學習重建放到 RSNA 2026 的主位，法規位置卻相反：本則的 Synion 整組尚未商業化、美國不得販售，該則的 Sonic DL for 2D 是帶著 510(k) 與 CE 標章出場；兩則並讀可以看出同一種能力在上市前與上市後說法密度的差別"
 refs:
   pr:
     title: "Siemens Healthineers Presents Synion, Paving the Way Toward More Autonomous Imaging（Siemens Healthineers 官方新聞稿，2026-11-29）"
@@ -140,6 +142,8 @@ CT 端的深度學習重建，是這則公告裡醫療意義最明確的一項�
 同一家公司前後十二天的兩則公告剛好是一條線的兩端：該則談的是要從醫院收進哪些訓練資料，本則談的是要把訓練出來的能力以什麼形式送回機台: [不只影像還要報告與標註：Siemens 與 Sana 肺癌篩檢合作解析](2026-11-27-siemens-sana-lung-screening-data-partnership.md)
 
 同一家公司兩次上市前發表的數字處理方式可以對照：該則給了九個全為上下限的數值，本則全文只有兩個百分比且皆註明 Data on file，兩者都無法由外部驗算: [影像到出束最快 90 秒：Siemens Accela 上市前搶先看](2026-10-13-siemens-accela-radiotherapy-launch.md)
+
+兩家公司相隔一天把深度學習重建放到 RSNA 2026 的主位，法規位置卻相反：本則的 Synion 整組尚未商業化、美國不得販售，該則的 Sonic DL for 2D 是帶著 510(k) 與 CE 標章出場；兩則並讀可以看出同一種能力在上市前與上市後說法密度的差別: [加速從 3D 擴到例行 2D：GE Sonic DL 510(k) 解析](2026-12-01-ge-healthcare-sonic-dl-2d-510k.md)
 
 ## 實務的啟發
 
