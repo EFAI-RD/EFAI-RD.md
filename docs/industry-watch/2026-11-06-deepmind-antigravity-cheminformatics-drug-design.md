@@ -33,6 +33,8 @@ related_articles:
     relation: "兩則都在談代理程式進入實驗科學，揭露形式剛好相反：本則是一場沒有任何分數的示範流程，該則是一組有逐條評分標準與 95% 信賴區間、卻沒有人類基準的分數；合起來正好是「只有敘事」與「只有分數」的兩端"
   - path: "2026-11-24-openai-medchembench-medicinal-chemistry.md"
     relation: "本則示範的是代理程式串接既有化學工具、可反覆計算並改寫提案，該則的受測條件恰好是它的反面——單回合、不給工具、不給回饋、不能追加實驗，而該則論文把代理式軌道列為未來工作"
+  - path: "2026-12-02-deepmind-cellgemma-perturbation-prediction.md"
+    relation: "兩則是同一家公司藥物發現路線上互補的兩塊，證據密度剛好相反：本則示範代理程式如何串接既有的化學資訊學工具，卻沒有公布任何一個評估數值；該則是一個可被那類平台串接的專用預測模型，附上八個重訓過的對照方法、32 組留出設定的完整分數與一份前瞻性濕實驗驗證。兩則並讀可以看出「工作流程示範」與「可回查的模型評估」是兩種不同的發布"
 refs:
   pr:
     title: "Google DeepMind：Agentic cheminformatics with Google Antigravity（官方部落格，2026-11-03）"
@@ -191,6 +193,8 @@ Google DeepMind 在 2026-11-03 發表 Antigravity 的 `Cheminformatics Skills`�
 兩則都在談代理程式進入實驗科學，揭露形式剛好相反：本則是一場沒有任何分數的示範流程，該則是一組有逐條評分標準與 95% 信賴區間、卻沒有人類基準的分數；合起來正好是「只有敘事」與「只有分數」的兩端: [例行實驗判讀只拿 66.7%：OpenAI BioBasicsBench 拆解](2026-11-16-openai-biobasicsbench-wet-lab-agents.md)
 
 本則示範的是代理程式串接既有化學工具、可反覆計算並改寫提案，該則的受測條件恰好是它的反面——單回合、不給工具、不給回饋、不能追加實驗，而該則論文把代理式軌道列為未來工作: [分子讀得準、化合物選不準：OpenAI MedChemBench 解析](2026-11-24-openai-medchembench-medicinal-chemistry.md)
+
+兩則是同一家公司藥物發現路線上互補的兩塊，證據密度剛好相反：本則示範代理程式如何串接既有的化學資訊學工具，卻沒有公布任何一個評估數值；該則是一個可被那類平台串接的專用預測模型，附上八個重訓過的對照方法、32 組留出設定的完整分數與一份前瞻性濕實驗驗證。兩則並讀可以看出「工作流程示範」與「可回查的模型評估」是兩種不同的發布: [七個模型贏不過平均值：DeepMind CellGemma 解讀](2026-12-02-deepmind-cellgemma-perturbation-prediction.md)
 
 ## 實務的啟發
 
