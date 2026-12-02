@@ -1,6 +1,6 @@
 ---
 parent: AI Papers
-nav_order: 4
+nav_order: 5
 title: "CT 報告逐句分割：VoxTell 沒有一例分錯邊，錯在範圍與小病灶"
 catalog_id: "arxiv:2611.33958"
 editors:

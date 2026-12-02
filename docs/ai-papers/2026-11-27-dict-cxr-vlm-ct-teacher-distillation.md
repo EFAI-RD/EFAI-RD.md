@@ -1,6 +1,6 @@
 ---
 parent: AI Papers
-nav_order: 5
+nav_exclude: true
 title: "胸片 VLM 向 CT 老師學推理：一個主幹勝過重建 CT，另一個仍落後"
 catalog_id: "arxiv:2611.32344"
 editors:
