@@ -1,6 +1,6 @@
 ---
 parent: Industry Watch
-nav_order: 1
+nav_order: 2
 title: "不是新機種是軟體版本：Siemens Synion 影像智能上市前搶先看"
 category: industry-watch
 date: 2026-11-30

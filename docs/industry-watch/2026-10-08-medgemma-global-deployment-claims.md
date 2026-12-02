@@ -34,6 +34,8 @@ related_articles:
     relation: "兩則都是大廠公布自己支持了哪些單位：本則是五個醫療落地合作，該則是擴大到基金會與研究機構的免費額度計畫。兩則並讀可以看出把公告的名單逐條點清，是閱讀這類發布最基本也最有用的一個動作"
   - path: "2026-11-09-google-ai-healthcare-professionals-certificate.md"
     relation: "同一家公司面向醫療的兩條路線：本則是把開放權重模型送進資源有限地區的落地合作，該則是給臨床人員的 AI 素養課程與繼續教育學分。兩則並讀可以看出 Google 在醫療 AI 上同時投入工具端與人員端"
+  - path: "2026-12-02-deepmind-cellgemma-perturbation-prediction.md"
+    relation: "兩則都是 Gemma 家族的開放權重模型，分處生命週期的兩端：本則盤點的是模型釋出一年多之後的五個落地合作與實際使用量，該則是另一個領域的模型剛釋出權重、尚無任何第三方採用或複現紀錄。值得並讀的是兩者的官方自我界定一致 —— 本則的註腳寫明模型尚未達臨床等級、輸出不得直接用於臨床診斷與治療建議，該則 model card 的限制第一條直接寫 Not for Clinical Use"
 refs:
   blog:
     title: "Google：MedGemma is helping global healthcare providers deliver better care（官方公告）"
@@ -148,6 +150,8 @@ Google 在 2026-09-23 於官方部落格的 Health 專區公布 MedGemma 在烏�
 兩則都是大廠公布自己支持了哪些單位：本則是五個醫療落地合作，該則是擴大到基金會與研究機構的免費額度計畫。兩則並讀可以看出把公告的名單逐條點清，是閱讀這類發布最基本也最有用的一個動作: [基金會與研究機構可申請免費額度：Anthropic 擴編重點整理](2026-10-30-anthropic-ai-for-science-foundations-expansion.md)
 
 同一家公司面向醫療的兩條路線：本則是把開放權重模型送進資源有限地區的落地合作，該則是給臨床人員的 AI 素養課程與繼續教育學分。兩則並讀可以看出 Google 在醫療 AI 上同時投入工具端與人員端: [給臨床人員、可抵 CME 的四門課：Google 醫療 AI 認證重點整理](2026-11-09-google-ai-healthcare-professionals-certificate.md)
+
+兩則都是 Gemma 家族的開放權重模型，分處生命週期的兩端：本則盤點的是模型釋出一年多之後的五個落地合作與實際使用量，該則是另一個領域的模型剛釋出權重、尚無任何第三方採用或複現紀錄。值得並讀的是兩者的官方自我界定一致 —— 本則的註腳寫明模型尚未達臨床等級、輸出不得直接用於臨床診斷與治療建議，該則 model card 的限制第一條直接寫 Not for Clinical Use: [七個模型贏不過平均值：DeepMind CellGemma 解讀](2026-12-02-deepmind-cellgemma-perturbation-prediction.md)
 
 ## 實務的啟發
 

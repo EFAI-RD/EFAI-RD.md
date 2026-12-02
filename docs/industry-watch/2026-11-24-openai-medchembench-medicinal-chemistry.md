@@ -1,6 +1,6 @@
 ---
 parent: Industry Watch
-nav_order: 5
+nav_exclude: true
 title: "分子讀得準、化合物選不準：OpenAI MedChemBench 解析"
 category: industry-watch
 date: 2026-11-24

@@ -27,6 +27,8 @@ related_articles:
     relation: "該則提到 Antigravity 可接的三十多個生命科學資料庫中包含 1PB 的 AlphaGenome Atlas，而那個 Atlas 正是本則模型的前一代對全基因體預先算出的產物；兩則合看可見同一條「模型 → 預算好的資產 → 接進代理式平台」的建置順序"
   - path: "2026-11-05-google-health-ai-evaluation-framework.md"
     relation: "同一家公司相隔一週的兩則發布，一則談健康 AI 該用哪些方法評估、門檻由各團隊自訂，一則是實際發布的模型與它所公布的評估範圍；並讀可以看出該框架所談的 accuracy／safety／usefulness 三個領域，在一則研究用模型的發布裡各自被交代到什麼程度"
+  - path: "2026-12-02-deepmind-cellgemma-perturbation-prediction.md"
+    relation: "同一家公司相隔十九天的兩個研究用生物模型，都把「條件」當成預測的主軸：本則把組織、細胞類型與細胞狀態當成輸入條件、一次預測一個條件，該則把族群平均反應當成先驗、只預測偏離平均的殘差。取用方式則剛好相反 —— 本則的商業用途仍為 private preview，該則直接以 Apache 2.0 釋出權重且無取用閘門"
 refs:
   blog:
     title: "AlphaGenome 2: Deciphering how cells read DNA to better understand disease（Google DeepMind 官方部落格，2026-11-11）"
@@ -139,6 +141,8 @@ Google DeepMind 於 2026-11-11 發布 AlphaGenome 2，一個預測 DNA 序列及
 該則提到 Antigravity 可接的三十多個生命科學資料庫中包含 1PB 的 AlphaGenome Atlas，而那個 Atlas 正是本則模型的前一代對全基因體預先算出的產物；兩則合看可見同一條「模型 → 預算好的資產 → 接進代理式平台」的建置順序: [代理程式從資料庫走到實驗計畫：DeepMind 抗菌胜肽解剖](2026-10-29-deepmind-antigravity-antimicrobial-peptide-walkthrough.md)
 
 同一家公司相隔一週的兩則發布，一則談健康 AI 該用哪些方法評估、門檻由各團隊自訂，一則是實際發布的模型與它所公布的評估範圍；並讀可以看出該框架所談的 accuracy／safety／usefulness 三個領域，在一則研究用模型的發布裡各自被交代到什麼程度: [給了框架不給門檻：Google 健康 AI 評估三法十七維解讀](2026-11-05-google-health-ai-evaluation-framework.md)
+
+同一家公司相隔十九天的兩個研究用生物模型，都把「條件」當成預測的主軸：本則把組織、細胞類型與細胞狀態當成輸入條件、一次預測一個條件，該則把族群平均反應當成先驗、只預測偏離平均的殘差。取用方式則剛好相反 —— 本則的商業用途仍為 private preview，該則直接以 Apache 2.0 釋出權重且無取用閘門: [七個模型贏不過平均值：DeepMind CellGemma 解讀](2026-12-02-deepmind-cellgemma-perturbation-prediction.md)
 
 ## 實務的啟發
 
