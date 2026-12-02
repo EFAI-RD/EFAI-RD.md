@@ -31,6 +31,8 @@ related_articles:
     relation: "兩則都是同一家公司把深度學習掛在傳統器材代碼下取得許可：本則的餵食管 AI 走影像處理代碼 QIH，該則的光子計數 CT 連同預設的 CNN 重建一起掛在電腦斷層系統代碼 JAK，兩案的 Predetermined Change Control Plan 欄位皆為未授權"
   - path: "2026-11-26-ge-healthcare-inteleorchestrator-clarity-reporting.md"
     relation: "同一家公司同一個月的兩個 AI 功能走了兩條路：本則的餵食管演算法讀影像、走 510(k) 並在 FDA 文件留下十一項效能數值，該則的報告草稿不讀影像，公告正文的法規與效能用語命中皆為 0"
+  - path: "2026-12-01-ge-healthcare-sonic-dl-2d-510k.md"
+    relation: "同一家公司兩則以 510(k) 為賣點的新聞稿，可回查的外部材料厚薄相反：本則的餵食管 AI 有公開的 510(k) summary 可逐項比對十一個數值，該則的 Sonic DL for 2D 在 FDA 公開資料庫中尚無對應紀錄，能外部回查的只有同期 AIR Recon DL 那一筆"
 refs:
   pr:
     title: "GE HealthCare’s Critical Care Suite 3.0 brings first on-device AI for feeding tube detection to X-ray imaging in adult and pediatric care（GE HealthCare 官方新聞稿，2026-11-17）"
@@ -163,6 +165,8 @@ GE 這條產品線的軌跡，顯示大廠在影像 AI 上的擴張方式已經�
 兩則都是同一家公司把深度學習掛在傳統器材代碼下取得許可：本則的餵食管 AI 走影像處理代碼 QIH，該則的光子計數 CT 連同預設的 CNN 重建一起掛在電腦斷層系統代碼 JAK，兩案的 Predetermined Change Control Plan 欄位皆為未授權: [先過審再收證據：GE Photonova Spectra 七機構評估解析](2026-11-19-ge-healthcare-photonova-spectra-pcct-collaborations.md)
 
 同一家公司同一個月的兩個 AI 功能走了兩條路：本則的餵食管演算法讀影像、走 510(k) 並在 FDA 文件留下十一項效能數值，該則的報告草稿不讀影像，公告正文的法規與效能用語命中皆為 0: [不碰判讀只做文書：InteleOrchestrator Clarity 拆解](2026-11-26-ge-healthcare-inteleorchestrator-clarity-reporting.md)
+
+同一家公司兩則以 510(k) 為賣點的新聞稿，可回查的外部材料厚薄相反：本則的餵食管 AI 有公開的 510(k) summary 可逐項比對十一個數值，該則的 Sonic DL for 2D 在 FDA 公開資料庫中尚無對應紀錄，能外部回查的只有同期 AIR Recon DL 那一筆: [加速從 3D 擴到例行 2D：GE Sonic DL 510(k) 解析](2026-12-01-ge-healthcare-sonic-dl-2d-510k.md)
 
 ## 實務的啟發
 
