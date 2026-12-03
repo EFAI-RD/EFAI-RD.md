@@ -1,6 +1,6 @@
 ---
 parent: AI Papers
-nav_order: 3
+nav_order: 4
 title: "只讀文字的 LLM 循引用配對病例影像：8.6 萬組、專家判九成吻合"
 catalog_id: "arxiv:2611.31465"
 editors:

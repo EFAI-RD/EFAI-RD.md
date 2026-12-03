@@ -1,6 +1,6 @@
 ---
 parent: AI Papers
-nav_order: 5
+nav_exclude: true
 title: "CT 報告逐句分割：VoxTell 沒有一例分錯邊，錯在範圍與小病灶"
 catalog_id: "arxiv:2611.33958"
 editors:
@@ -142,6 +142,8 @@ EviGround-CT 自己訓練一個以整句為查詢的 3D 驗證器、在 ReXGroun
 文字引導分割那篇發現 2D 分割的文字增益主要來自洩漏的病灶範圍詞，本篇在 3D CT 上用同樣的刪詞對照，發現 VoxTell 真正依賴的是位置詞，而範圍反而是它最弱的部分: [文字引導分割的增益：只留病灶範圍詞就拿回 84–98%](2026-11-12-extent-leakage-text-guided-segmentation.md)
 
 LesionAgent 把 VoxTell 當成以文字提示提出候選病灶的工具，再用其他模型與代理自我驗證；本篇量出 VoxTell 單獨使用時 instance precision 只有 0.131、小病灶常漏，與 LesionAgent 在工具外層加上驗證的設計相呼應: [LesionAgent：固定規則誤判惡化 33 次，加上代理判讀只剩 2 次](2026-11-24-lesionagent-longitudinal-ct-recist-agent.md)
+
+ClassTell 出自 VoxTell 的同一團隊，沿用其文字提示分割路徑再加上發現分類：先分割結構、在周圍窗格計分，並以整個窗格計分降低分割失誤的影響，對應本篇量到的範圍偏差與小病灶漏失: [CT 發現先分割結構再看：只用公開資料，AUROC 82.4 勝 77.4](2026-12-03-classtell-text-promptable-ct-finding-window.md)
 
 ## 實務的啟發
 

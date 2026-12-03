@@ -1,6 +1,6 @@
 ---
 parent: Industry Watch
-nav_order: 1
+nav_order: 2
 title: "加速從 3D 擴到例行 2D：GE Sonic DL 510(k) 解析"
 category: industry-watch
 date: 2026-12-01

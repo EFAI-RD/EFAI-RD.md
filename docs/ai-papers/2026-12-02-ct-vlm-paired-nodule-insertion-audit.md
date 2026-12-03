@@ -1,6 +1,6 @@
 ---
 parent: AI Papers
-nav_order: 1
+nav_order: 2
 title: "在 CT 裡插入肺結節：七個 VLM 有四個反應不比假編輯大"
 catalog_id: "arxiv:2611.40796"
 editors:
