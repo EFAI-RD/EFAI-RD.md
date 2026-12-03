@@ -1,6 +1,6 @@
 ---
 parent: Industry Watch
-nav_order: 1
+nav_order: 2
 title: "七個模型贏不過平均值：DeepMind CellGemma 解讀"
 category: industry-watch
 date: 2026-12-02
@@ -28,6 +28,8 @@ related_articles:
     relation: "兩則都是 Gemma 家族的開放權重模型，分處生命週期的兩端：該則盤點的是模型釋出一年多之後的落地合作與實際使用量，本則是另一個領域的模型剛釋出權重、尚無任何第三方採用紀錄。兩則的官方自我界定一致，都寫明未達臨床等級、不得用於診斷或臨床決策"
   - path: "2026-11-06-deepmind-antigravity-cheminformatics-drug-design.md"
     relation: "兩則是同一家公司藥物發現路線上的互補兩塊：該則示範代理程式如何串接既有的化學資訊學工具卻未公布任何評估數值，本則則是一個可被串接的專用預測模型，並附上八個對照方法、32 組留出設定與一份濕實驗驗證"
+  - path: "2026-12-03-openai-gpt-6-protein-design.md"
+    relation: "兩則是同一週內兩家大廠的生物模型發布，路線相反：本則做的是一個專用模型、權重以 Apache 2.0 公開且資料逐一列出 accession，該則主張通用模型不必呼叫專用模型就能做蛋白質設計，卻未釋出權重與程式"
 refs:
   launch:
     title: "CellGemma: Predicting cell responses to help accelerate cancer research（Google 官方部落格，2026-12-01）"
@@ -196,6 +198,8 @@ CAR T 細胞療法在血液腫瘤已改變治療，但在實體腫瘤遇到的�
 兩則都是 Gemma 家族的開放權重模型，分處生命週期的兩端：該則盤點的是模型釋出一年多之後的五個落地合作與實際使用量，本則是另一個領域的模型剛釋出權重、尚無任何第三方採用或複現紀錄。值得並讀的是兩者的官方自我界定一致 —— 該則的註腳寫明模型尚未達臨床等級、輸出不得直接用於臨床診斷與治療建議，本則 model card 的限制第一條直接寫 `Not for Clinical Use`: [開放權重醫療模型的四國五案：MedGemma 落地現況重點整理](2026-10-08-medgemma-global-deployment-claims.md)
 
 兩則是同一家公司藥物發現路線上互補的兩塊，證據密度剛好相反：該則示範代理程式如何串接既有的化學資訊學工具，卻沒有公布任何一個評估數值；本則是一個可被那類平台串接的專用預測模型，附上八個重訓過的對照方法、32 組留出設定的完整分數與一份前瞻性濕實驗驗證。兩則並讀可以看出「工作流程示範」與「可回查的模型評估」是兩種不同的發布: [代理程式串起既有化學工具：DeepMind 藥物設計 Skills 解剖](2026-11-06-deepmind-antigravity-cheminformatics-drug-design.md)
+
+兩則是同一週內兩家大廠的生物模型發布，路線剛好相反：本則做的是一個專用模型，只預測細胞對擾動的反應，但權重以 Apache 2.0 釋出、無取用閘門、訓練與評測資料逐一列出 GEO accession；該則主張通用模型不必呼叫專用模型就能做蛋白質設計，卻未釋出權重與程式，連唯一一個指向資料的深鏈都無法公開存取。並讀可以看出「宣稱的範圍」與「可被外部檢驗的程度」在這一週內是反向的: [設計得出來、結構還預測不準：OpenAI GPT-6 蛋白質設計解析](2026-12-03-openai-gpt-6-protein-design.md)
 
 ## 實務的啟發
 
