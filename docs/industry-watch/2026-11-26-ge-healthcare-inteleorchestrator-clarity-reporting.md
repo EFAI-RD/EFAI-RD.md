@@ -1,6 +1,6 @@
 ---
 parent: Industry Watch
-nav_order: 5
+nav_exclude: true
 title: "不碰判讀只做文書：InteleOrchestrator Clarity 拆解"
 category: industry-watch
 date: 2026-11-26

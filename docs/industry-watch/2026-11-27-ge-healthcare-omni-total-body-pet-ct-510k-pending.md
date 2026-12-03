@@ -1,6 +1,6 @@
 ---
 parent: Industry Watch
-nav_order: 4
+nav_order: 5
 title: "一個床位取代五六個：GE 全身 PET/CT Omni 送審解剖"
 category: industry-watch
 date: 2026-11-27

@@ -210,6 +210,8 @@ DLoss 沿用同一類 TotalSegmentator 器官切分，把腹部 CT 報告拆成�
 
 MedHiVE 同樣在腹部 CT 上做器官層級的圖文對比學習，但把報告文字也送進編碼器內的 Soft MoE 路由、下游改做分割與偵測，並在 AMOS 上比較有對齊與沒對齊器官的增益: [MedHiVE：報告只進預訓練，有對齊的器官多 2.7、其餘只多 0.7](2026-11-11-medhive-hierarchical-moe-3d-ct-vlm.md)
 
+ClassTell 把本篇固定器官清單的做法改成結構與發現都以自由文字指定、由模型自己分割並以原解析度讀結構周圍的窗格，並把 RADAR、RADAR+ 與 RADAR+ ft 列為主要基線；只用公開資料訓練，它在 TriALS-Report 上領先 RADAR 6.0 點，CancerVerse 與 Gastric-X 則與 RADAR 未分出高下: [CT 發現先分割結構再看：只用公開資料，AUROC 82.4 勝 77.4](2026-12-03-classtell-text-promptable-ct-finding-window.md)
+
 ## 實務的啟發
 
 1. **對齊粒度可能比骨幹選擇更值得先試。** 消融中換掉 ViT 損失 0.148，改回 whole-image alignment 損失 0.230。若手上有影像與結構化報告，先檢查「一段文字對應到哪一塊影像」能不能拆得更細，往往比換模型划算。
