@@ -1,6 +1,6 @@
 ---
 parent: AI Papers
-nav_order: 3
+nav_order: 4
 title: "CT 報告先逐項答有無再寫：報告 F1 追上影像讀出器"
 catalog_id: "arxiv:2611.36668"
 editors:

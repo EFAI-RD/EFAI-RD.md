@@ -1,6 +1,6 @@
 ---
 parent: AI Papers
-nav_order: 5
+nav_exclude: true
 title: "先天性心臟病判讀：讓 VLM 自選視角，F1 比固定視圖多 0.11"
 catalog_id: "arxiv:2611.33775"
 editors:
