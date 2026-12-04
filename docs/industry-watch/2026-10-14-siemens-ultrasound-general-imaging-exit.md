@@ -28,6 +28,8 @@ related_articles:
     relation: "相隔八天的同一家公司兩則公告剛好互為說明：本則宣布退出通用影像超音波、把超音波業務收攏到 procedural imaging 與 image-guided therapy，該則就是同一個方向在另一條產線上的具體產品"
   - path: "2026-10-29-ge-healthcare-q3-2026-results.md"
     relation: "本則因為公告未揭露被退出業務的規模，把「想要量級就必須等財報或投資人說明會」寫進後續追蹤；該則就是同產業另一家公司的那一份財報，而結果是這個期待只被部分滿足 —— 財報補上了分部層級的營收與利潤率，卻同樣沒有任何單一產品線的數字"
+  - path: "2026-12-04-ge-healthcare-deephealth-xray-ultrasound-expansion.md"
+    relation: "本則論證非心臟超音波 AI 依賴一般影像機種的供應，該則正是方向相反的同一命題：一個甲狀腺超音波 AI 因通路協議而掛上另一家大廠的一般影像線"
 refs:
   pr:
     title: "Siemens Healthineers：Siemens Healthineers Sharpens Ultrasound to Focus on the Future of Procedural Imaging（官方新聞稿）"
@@ -162,6 +164,8 @@ ACUSON Origin 產品頁提供的是硬體與組態規格，不是效能指標：
 相隔八天的同一家公司兩則公告剛好互為說明：本則宣布停售四款通用影像超音波、把超音波業務收攏到 procedural imaging 與 image-guided therapy，該則就是同一個方向在另一條產線上的具體產品，而該則具名發言人的職稱正是 `head of Image-Guided Surgery and Robotics`，兩則並讀可以把一則「退出」與一則「發表」看成同一項組合調整的兩端: [顯示器裝上機身的行動式 C 臂：Cios Go ID 拆解](2026-10-29-siemens-cios-go-id-mobile-c-arm-dkou.md)
 
 本則因為公告未揭露被退出業務的規模，把「想要量級就必須等財報或投資人說明會」寫進後續追蹤；該則就是同產業另一家公司的那一份財報，而結果是這個期待只被部分滿足 —— 財報補上了分部層級的營收與利潤率，卻同樣沒有任何單一產品線的數字: [營收成長 7.2%、全年財測上修：GE 第三季財報分析](2026-10-29-ge-healthcare-q3-2026-results.md)
+
+本則的核心論點是甲狀腺、乳房、腹部與急診床邊這一類非心臟超音波 AI，其研究與落地幾乎都發生在一般影像機種上，因此大廠的產品組合變動會縮小這些演算法未來可選的取像平台；該則正是方向相反的同一個命題 —— 一個已取得美國許可兩年的甲狀腺超音波 AI，因為一紙通路協議而開始掛上另一家大廠的一般影像超音波線。兩則並讀可以看出，決定這類演算法能在哪裡被用到的，往往是廠商的通路決策而不是演算法本身: [X 光還在探索、超音波先到：GE 擴大 DeepHealth 合作拆解](2026-12-04-ge-healthcare-deephealth-xray-ultrasound-expansion.md)
 
 ## 實務的啟發
 

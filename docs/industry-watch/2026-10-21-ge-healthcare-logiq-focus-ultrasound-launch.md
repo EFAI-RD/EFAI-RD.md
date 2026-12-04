@@ -28,6 +28,8 @@ related_articles:
     relation: "兩則都是取像端機台的發表，而兩家對「證據」的呈現方式差距很大：本則委託第三方執行了 21 位醫師參與的比較研究並公開四頁白皮書，該則的產品頁設有一個標示為 `Evidence` 的區塊，內容為假體影像與兩段使用者證言。兩則並讀可以看出取像端設備的證據形態目前由各廠商自訂"
   - path: "2026-10-29-ge-healthcare-starguide-gx-theranostics-collaborations.md"
     relation: "同一家公司把比較級數字放進公告、比較對象都是自家前代機的兩個案例，差別在比較對象揭露在正文還是只寫在註腳"
+  - path: "2026-12-04-ge-healthcare-deephealth-xray-ultrasound-expansion.md"
+    relation: "同一條 LOGIQ 產品線的硬體側與軟體側：本則是機器本身的發表，該則是第三方 AI 軟體開始經由這條產品線供應，並設下 LOGIQ R5.5 的版本下限"
 refs:
   pr:
     title: "GE HealthCare：GE HealthCare expands general imaging ultrasound portfolio with LOGIQ Focus, elevating everyday ultrasound performance（官方新聞稿，2026-10-19）"
@@ -187,6 +189,8 @@ GE HealthCare 在 2026-10-19 發表 LOGIQ Focus，一台通用影像（general i
 同一家公司相隔十三天的兩次產品發表，自訂的證據門檻卻落在光譜的兩端：本則委託第三方做了有醫師參與的比較研究、公開白皮書並在三個官方頁面引用同一個數字，缺陷在於選擇了哪一組結果進新聞稿；該則連一個可被挑選的數字都不存在，於是連「選擇性報導」這個批評都無從成立: [歐盟可買、美國待審的吊掛介入機：Allia Celeo 一探究竟](2026-11-03-ge-healthcare-allia-celeo-interventional-launch.md)
 
 兩則都是同一家公司把一個比較級結果放進超音波新機公告，而被省略的那一半不同：本則省略的是對競品無時間差異的那一組，該則省略的是樣本數（63 人）與兩組差距的 95% 信賴區間（−18.7 到 15.5 個百分點）: [掌上超音波加肺部導引與瓣膜提示：Vscan Air 510(k) 分析](2026-11-06-ge-healthcare-vscan-air-lung-guidance-autoas.md)
+
+同一條 LOGIQ 產品線的硬體側與軟體側：本則是機器本身的發表，主張把高階影像能力下放到日常機種；該則是第三方的甲狀腺報告自動化與遠端掃描軟體開始經由這條產品線供應，並設下 LOGIQ R5.5 的版本下限。兩則並讀可以看出，超音波 AI 的可及範圍同時被機種世代與機上軟體版本限制住，不是買了機器就都拿得到: [X 光還在探索、超音波先到：GE 擴大 DeepHealth 合作拆解](2026-12-04-ge-healthcare-deephealth-xray-ultrasound-expansion.md)
 
 ## 實務的啟發
 
