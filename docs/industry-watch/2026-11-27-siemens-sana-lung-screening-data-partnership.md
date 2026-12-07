@@ -1,6 +1,6 @@
 ---
 parent: Industry Watch
-nav_order: 5
+nav_exclude: true
 title: "不只影像還要報告與標註：Siemens 與 Sana 肺癌篩檢合作解析"
 category: industry-watch
 date: 2026-11-27
