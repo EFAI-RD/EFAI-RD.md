@@ -20,10 +20,10 @@ evidence_reviewed: true
 
 ## 來源
 
-- 團隊：UTHealth Houston McWilliams School of Biomedical Informatics 主導，聯合 Mayo Clinic、Memorial Hermann Health System、UTMB、University of Pittsburgh、Beth Israel Deaconess Medical Center、Hebrew SeniorLife／Harvard Medical School、MD Anderson 等機構；共二十六位作者，第一作者 Sunyang Fu，最後一位作者 Hongfang Liu；論文頁未標示通訊作者。[(ref: main)](https://www.nature.com/articles/s44401-026-00114-y)
+- 團隊：UTHealth Houston McWilliams School of Biomedical Informatics 主導，聯合 Mayo Clinic、Memorial Hermann Health System、UTMB、University of Pittsburgh、Beth Israel Deaconess Medical Center、Hebrew SeniorLife／Harvard Medical School、MD Anderson 等機構；共二十六位作者，第一作者 Sunyang Fu，通訊作者為列於最後的 Hongfang Liu。[(ref: main)](https://www.nature.com/articles/s44401-026-00114-y)
 - 論文：*A multi-site benchmarking framework for scalable extraction of geriatric care constructs from electronic health records*，刊於 *npj Health Systems* 3(1):93，2026-09-16 出版。[(ref: main)](https://www.nature.com/articles/s44401-026-00114-y)
 - 識別碼：[DOI: 10.1038/s44401-026-00114-y](https://doi.org/10.1038/s44401-026-00114-y)；PMID 42749862；PMCID PMC13582951。
-- 全文：[npj Health Systems 官方 HTML 全文](https://www.nature.com/articles/s44401-026-00114-y)，開放取用，授權為 CC BY。
+- 全文：[npj Health Systems 官方 HTML 全文](https://www.nature.com/articles/s44401-026-00114-y)，開放取用，授權為 CC BY-NC-ND 4.0。
 - 取用說明：本次以出版社 HTML 全文逐節核對；文中表與圖的 ref 指向該頁的 `#Tab1`、`#Tab2`、`#Fig1`–`#Fig5` 錨點。
 
 **編輯：** Clare
@@ -46,7 +46,7 @@ evidence_reviewed: true
 
 ## 方法摘要
 
-資料面，研究者從四家性質互異的院所各取 100 位 65 歲以上病人的臨床紀錄，合計 400 份，由臨床團隊逐句標註，產出 49,195 句的黃金標準集。[(ref: main)](https://www.nature.com/articles/s44401-026-00114-y) [(ref: main Table 1)](https://www.nature.com/articles/s44401-026-00114-y#Tab1)
+資料面，研究者在四家性質互異的院所各隨機抽 50 位 65 歲以上病人，再依檔案大小取每站最大的 100 份臨床紀錄，四站合計 400 份，由臨床團隊逐句標註，產出 49,195 句的黃金標準集。[(ref: main)](https://www.nature.com/articles/s44401-026-00114-y) [(ref: main Table 1)](https://www.nature.com/articles/s44401-026-00114-y#Tab1)
 
 任務被定義成句子層級的分類：判斷每一句是否提及 41 個構念中的某一個。構念分屬四個領域，分別是 Goals of Care and Advanced Care Planning、Socioeconomic Status、Cognitive and Behavioral Status，以及 Mobility and Functional Status。[(ref: main Table 2)](https://www.nature.com/articles/s44401-026-00114-y#Tab2)
 
@@ -68,25 +68,25 @@ evidence_reviewed: true
 
 ## 資料與實驗
 
-下表是本書庫依論文 Table 1 整理的四個站點設計。四家院所的照護型態刻意拉開，且其中只有一家的資料是公開的。[(ref: main Table 1)](https://www.nature.com/articles/s44401-026-00114-y#Tab1)
+下表是本書庫整理的四個站點設計。論文 Table 1 只列機構、描述與族群，每站的抽樣數出自 Method 的 Data source 一節：各站隨機抽 50 位 65 歲以上病人，再取檔案最大的 100 份紀錄。四家院所的照護型態刻意拉開，且其中只有一家的資料是公開的。[(ref: main Table 1)](https://www.nature.com/articles/s44401-026-00114-y#Tab1) [(ref: main)](https://www.nature.com/articles/s44401-026-00114-y)
 
-| 站點 | 照護型態 | 樣本 | 紀錄特性 | 用途 |
+| 站點 | 照護型態 | 抽樣 | 紀錄特性 | 用途 |
 |---|---|---|---|---|
-| UTPhysicians（UTP） | 門診／專科 | 100 位 ≥65 歲病人 | 門診紀錄、功能評估 | 訓練＋測試 |
-| Memorial Hermann（MHHS） | 住院 | 100 位 ≥65 歲病人 | 密集的住院文件 | 訓練＋測試 |
-| Harris County Psychiatric Center（HCPC） | 精神科住院 | 100 位 ≥65 歲病人 | 偏重行為與認知 | 僅測試 |
-| Beth Israel Deaconess（MIMIC） | 重症 | 100 位 ≥65 歲病人 | 詳細護理與 ICU 紀錄 | 僅測試（公開資料） |
+| UTPhysicians（UTP） | 門診／專科 | 50 位 ≥65 歲病人、100 份紀錄 | 門診紀錄、功能評估 | 訓練＋測試 |
+| Memorial Hermann（MHHS） | 住院 | 50 位 ≥65 歲病人、100 份紀錄 | 密集的住院文件 | 訓練＋測試 |
+| Harris County Psychiatric Center（HCPC） | 精神科住院 | 50 位 ≥65 歲病人、100 份紀錄 | 偏重行為與認知 | 僅測試 |
+| Beth Israel Deaconess（MIMIC） | 重症 | 50 位 ≥65 歲病人、100 份紀錄 | 詳細護理與 ICU 紀錄 | 僅測試（公開資料） |
 
 黃金標準集合計 400 份臨床紀錄、49,195 個完整標註句；Qwen2 的微調另使用 52,253 則以 distant supervision 取得的銀標準片段。[(ref: main)](https://www.nature.com/articles/s44401-026-00114-y)
 
 41 個構念分屬四個領域，數量分布如下。[(ref: main Table 2)](https://www.nature.com/articles/s44401-026-00114-y#Tab2)
 
-| 領域 | 構念數 | 代表項目 |
+| 領域 | 構念數 | 構念（依原表全列） |
 |---|---:|---|
-| Goals of Care and Advanced Care Planning | 4 | 預立醫療指示、維生治療限制、安寧、緩和醫療 |
-| Socioeconomic Status | 5 | 經濟壓力、糧食與居住不安全、社會家庭支持、就業、保險 |
-| Cognitive and Behavioral Status | 14 | 譫妄、意識狀態改變、認知障礙、憂鬱、焦慮、躁動、幻覺、妄想等 |
-| Mobility and Functional Status | 18 | 跌倒、身體活動、日常生活活動（沐浴／穿衣／進食／如廁／移位等）、工具性日常生活活動 |
+| Goals of Care and Advanced Care Planning | 4 | 照護目標、維生治療限制、安寧、緩和醫療 |
+| Socioeconomic Status | 5 | 經濟壓力、糧食不安全、居住不安全、社會與家庭支持、交通障礙 |
+| Cognitive and Behavioral Status | 14 | 譫妄、躁動、意識狀態改變、混亂、抽離、思考紊亂、定向力障礙、腦病變、意識狀態波動、幻覺、注意力不集中、再定向、認知障礙、憂鬱 |
+| Mobility and Functional Status | 18 | 身體活動、跌倒、基本日常生活活動、沐浴、穿衣、移位、大小便控制、如廁、進食、電話使用、交通使用、購物、備餐、家務、洗衣、雜務、用藥管理、財務管理 |
 
 下表重製論文 Fig. 2 報告的整體效能，是本研究的主要結果。[(ref: main Fig. 2)](https://www.nature.com/articles/s44401-026-00114-y#Fig2)
 
