@@ -160,6 +160,8 @@ DeCAD 在 CT-RATE 上量到 HuluMed-7B 等醫療 VLM 逐病問答遠勝直接寫
 
 胸片 VLM 稽核發現整體準確率會遮住某些徵象一律答「沒有」；DiCT 附錄的 3D-RAD 是非題也是如此，Qwen3-VL-4B-DiCT 的準確率接近全答陰性，4,223 個陽性只答對 453 個: [胸片 VLM 稽核：兩個模型對 432 例氣胸全答「沒有」](2026-11-16-pneumothorax-silent-failure-medical-vlm.md)
 
+DiCT 的 CT-guided on-policy distillation 由看得到 CT 的老師監督只看胸片的學生，AdaOPD 則發現當胸片報告老師與學生用語差距大時，同樣的 OPD 會在幾步內陷入重複，需先量測 language-style gap 再決定模仿老師輸出的比重: [胸片報告蒸餾：學生用語離老師太遠，OPD 5 步內就陷入重複](2026-12-07-adaopd-cxr-report-opd-language-gap.md)
+
 ## 實務的啟發
 
 - **可借用的訓練設計** — 有成對 CT 與胸片時，讓看得到 CT 的模型只在「推理與答案」段給學生 token 級訊號、X 光描述段另外約束，是一種不需推論時重建 CT 的做法；但本研究中它對已經很強的主幹（Hulu-4B 在真實胸片 82.87%）幾乎沒有加分，要在自己的主幹與資料上先驗證。[(ref: main §3.3)](https://arxiv.org/html/2611.32344v1#S3.SS3) [(ref: main Table 6)](https://arxiv.org/html/2611.32344v1#A1.T6)
