@@ -30,6 +30,8 @@ related_articles:
     relation: "本則公告引用該篇評測並自報 GPT-6 Astra 取得 94.3% 的 rubric points，而該篇正是那個評測的方法與完整結果：論文自己報的最高整件工作成功率只有 36.3%，與子項比例差了三、四十個百分點，正好說明本則引用的是哪一種指標"
   - path: "2026-11-26-ge-healthcare-inteleorchestrator-clarity-reporting.md"
     relation: "兩則都把 AI 放在醫療的文書與行政端而不是判斷端，差別在落點：本則讓代理程式以點擊操作既有醫療軟體完成事前授權與申覆，該則讓 AI 留在閱片畫面內整理脈絡並草擬報告"
+  - path: "2026-12-07-google-medgemma-2-tool-calling.md"
+    relation: "兩則是同一個問題的兩條相反解法：本則的 CVS Health 明言因為應用程式介面無法完全支援所需步驟，所以讓代理程式以點擊、輸入與切換應用程式的方式操作既有醫療軟體；該則走的是另一端，把 FHIR 與 SQL 查詢做成開放權重模型的原生能力，前提是院內資料本來就有可呼叫的介面。並讀可以看出同一個讓模型接得上院內系統的需求，在介面齊備與不齊備的兩種場域會長成完全不同的產品"
 refs:
   cua:
     title: "Advancing computer-use agents for healthcare teams（OpenAI 官方公告，2026-11-16）"
@@ -167,6 +169,8 @@ HealthAdminBench 本身的公開資料可以核對到：該評測為 v1.0，作�
 本則公告引用該篇評測並自報 GPT-6 Astra 取得 94.3% 的 rubric points，而該篇正是那個評測的方法與完整結果：論文自己報的最高整件工作成功率只有 36.3%，與子項比例差了三、四十個百分點，正好說明本則引用的是哪一種指標: [HealthAdminBench：子項 78.4%，整件工作只做完 36.3%](../ai-papers/2026-11-17-healthadminbench-computer-use-agents-admin.md)
 
 兩則都把 AI 放在醫療的文書與行政端而不是判斷端，差別在落點：本則讓代理程式以點擊操作既有醫療軟體完成事前授權與申覆，該則讓 AI 留在閱片畫面內整理脈絡並草擬報告: [不碰判讀只做文書：InteleOrchestrator Clarity 拆解](2026-11-26-ge-healthcare-inteleorchestrator-clarity-reporting.md)
+
+兩則是同一個問題的兩條相反解法：本則的 CVS Health 明言因為應用程式介面無法完全支援所需步驟，所以讓代理程式以點擊、輸入與切換應用程式的方式操作既有醫療軟體；該則走的是另一端，把 FHIR 與 SQL 查詢做成開放權重模型的原生能力，前提是院內資料本來就有可呼叫的介面。並讀可以看出同一個讓模型接得上院內系統的需求，在介面齊備與不齊備的兩種場域會長成完全不同的產品: [從判讀影像轉向呼叫工具：Google MedGemma 2 解析](2026-12-07-google-medgemma-2-tool-calling.md)
 
 ## 實務的啟發
 
