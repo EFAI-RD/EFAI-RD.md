@@ -33,6 +33,8 @@ related_articles:
     relation: "同一家公司同一個月的兩個 AI 功能走了兩條路：該則的餵食管演算法讀影像、走 510(k) 並在 FDA 文件留下十一項效能數值，本則的報告草稿不讀影像，公告正文的法規與效能用語命中皆為 0"
   - path: "2026-11-17-openai-computer-use-agents-healthcare.md"
     relation: "兩則都把 AI 放在醫療的文書與行政端而不是判斷端，差別在落點：該則讓代理程式以點擊操作既有醫療軟體完成事前授權與申覆，本則讓 AI 留在閱片畫面內整理脈絡並草擬報告"
+  - path: "2026-12-08-siemens-teamplay-ai-assistant.md"
+    relation: "兩則都把 AI 停在判讀之外，但停的位置不同：本則讓 AI 在閱片畫面內整理病史並草擬報告，該則的 AI 連影像都不碰，處理的是排程與機台使用率這一層營運資料"
 refs:
   pr:
     title: "GE HealthCare introduces a new capability for seamless reading and reporting workflows（GE HealthCare 官方新聞稿，2026-11-24）"
@@ -164,6 +166,8 @@ AMA 另有一段與本則產品定位直接相關：以醫院為執業場域的�
 本則的報告草稿功能把放射報告當成產出端的目標，該則的協議則把放射報告列為要交付給廠商的訓練輸入之一。同一種文件在兩則裡分別站在模型的輸出端與輸入端: [不只影像還要報告與標註：Siemens 與 Sana 肺癌篩檢合作解析](2026-11-27-siemens-sana-lung-screening-data-partnership.md)
 
 兩則都是掛在既有裝機基礎上、靠軟體更新交付的 AI 層而非新採購品項，差別在落點：本則加在閱片與報告端，該則加在取像、重建與判讀前分流端: [不是新機種是軟體版本：Siemens Synion 影像智能上市前搶先看](2026-11-30-siemens-synion-imaging-intelligence.md)
+
+兩則都把 AI 停在判讀之外，但停的位置不同：本則讓 AI 在閱片畫面內整理病史並草擬報告，該則的 AI 連影像都不碰，處理的是排程與機台使用率這一層營運資料: [問的是機台不是病灶：teamplay AI Assistant 解讀](2026-12-08-siemens-teamplay-ai-assistant.md)
 
 ## 實務的啟發
 
