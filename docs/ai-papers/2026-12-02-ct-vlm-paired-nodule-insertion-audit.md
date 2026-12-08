@@ -1,6 +1,6 @@
 ---
 parent: AI Papers
-nav_order: 4
+nav_order: 5
 title: "在 CT 裡插入肺結節：七個 VLM 有四個反應不比假編輯大"
 catalog_id: "arxiv:2611.40796"
 editors:
@@ -138,6 +138,8 @@ MedGemma 1.5 技術報告把 3D 影像列為 4B 模型的能力；本篇以插�
 胸片氣胸稽核用 yes／no 問答發現兩個模型對氣胸陽性一律答「沒有」；本篇把同樣的逐發現問法搬到 3D CT，並加上假編輯對照，發現單靠雜訊的 sham 就能讓 MedGemma 1.5 在氣胸題上看起來有反應: [胸片 VLM 稽核：兩個模型對 432 例氣胸全答「沒有」](2026-11-16-pneumothorax-silent-failure-medical-vlm.md)
 
 CARE-MVLM 在乳房攝影上抹掉病灶、以隨機區域的同等編輯作對照，訓練模型改為棄答；本篇在 CT 上用同樣「移除病灶＋對照編輯」的邏輯做推論端稽核，不訓練模型，發現 CT-CHAT 的 AUC 在結節移除後不變: [把病灶抹掉，VLM 會改口說無法判斷嗎？四項同時成立只有 4.75%](2026-10-07-care-mvlm-mammography-counterfactual-abstention.md)
+
+本篇顯示 NV-Reason-CT 是七個模型中唯一從 5 mm 起就對插入結節有一致反應的；ReViCT 以 NV-Reason-CT 為骨幹，推理中再以 1 mm 回頭檢視選定局部，小於 6 mm 的 LIDC-IDRI 結節 AUROC 為 0.946，同骨幹以 2 mm 讀整卷的微調版本為 0.795: [CT VLM 推理中回頭細看局部：結節 AUROC 0.949 勝 0.808](2026-12-08-revict-adaptive-3d-ct-inspection.md)
 
 ## 實務的啟發
 

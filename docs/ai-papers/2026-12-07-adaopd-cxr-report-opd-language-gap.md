@@ -1,6 +1,6 @@
 ---
 parent: AI Papers
-nav_order: 1
+nav_order: 2
 title: "胸片報告蒸餾：學生用語離老師太遠，OPD 5 步內就陷入重複"
 catalog_id: "arxiv:2612.02892"
 editors:

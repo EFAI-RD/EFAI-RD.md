@@ -1,6 +1,6 @@
 ---
 parent: AI Papers
-nav_order: 2
+nav_order: 3
 title: "膝部 MRI 報告轉標籤：六種 LLM 設定都錯的 92 格，加驗證也沒救"
 catalog_id: "arxiv:2612.03312"
 editors:
