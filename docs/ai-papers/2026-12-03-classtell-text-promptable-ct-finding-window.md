@@ -1,6 +1,6 @@
 ---
 parent: AI Papers
-nav_order: 3
+nav_order: 4
 title: "CT 發現先分割結構再看：只用公開資料，AUROC 82.4 勝 77.4"
 catalog_id: "arxiv:2612.01524"
 editors:
@@ -153,6 +153,8 @@ RADAR 以固定的器官分割與 LLM 拆分的報告做器官層級對齊，是
 ClassTell 的分割與文字查詢路徑沿用同團隊 VoxTell 的設計；VoxTell 錯誤分析指出它常把範圍畫大、漏掉小病灶，本篇則以整個窗格計分、並模擬從鄰近結構窗格計分來降低分割失誤對分類的影響: [CT 報告逐句分割：VoxTell 沒有一例分錯邊，錯在範圍與小病灶](2026-11-27-voxtell-ct-report-sentence-grounding-errors.md)
 
 本篇以 LLM 從報告抽出的片語訓練 CT 分類器，並把 LLM 標註的測試集與原作者標籤的測試集分開報告；膝部 MRI 那篇則直接量測 LLM 報告標籤與影像判讀參考的差距，六種設定共錯 92/696 格，且改善報告標籤對下游影像模型的增益落在雜訊內: [膝部 MRI 報告轉標籤：六種 LLM 設定都錯的 92 格，加驗證也沒救](2026-12-04-knee-mri-llm-report-labels-shared-errors.md)
+
+ClassTell 先分割該看的結構、再以原解析度重新編碼結構周圍的窗格；ReViCT 同樣先粗看、再在選定區域讀更細的體積，但位置由推理中的 selection head 決定，不需要先分割器官: [CT VLM 推理中回頭細看局部：結節 AUROC 0.949 勝 0.808](2026-12-08-revict-adaptive-3d-ct-inspection.md)
 
 ## 實務的啟發
 
