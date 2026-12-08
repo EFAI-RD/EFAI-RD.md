@@ -1,6 +1,6 @@
 ---
 parent: Industry Watch
-nav_order: 3
+nav_order: 4
 title: "設計得出來、結構還預測不準：OpenAI GPT-6 蛋白質設計解析"
 category: industry-watch
 date: 2026-12-03

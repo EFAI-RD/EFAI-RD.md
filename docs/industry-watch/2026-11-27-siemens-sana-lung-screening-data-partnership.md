@@ -29,6 +29,8 @@ related_articles:
     relation: "該則的光子計數 CT 已取得美國 510(k) 許可，七家機構是在許可之後才展開結構化評估；本則連受評的軟體都還沒有，醫療機構供應的是訓練階段的輸入。同樣是大廠與醫療機構的結構化合作，分別落在法規後與訓練前"
   - path: "2026-11-26-ge-healthcare-inteleorchestrator-clarity-reporting.md"
     relation: "該則的報告草稿功能把放射報告當成產出端的目標，本則的協議則把放射報告列為要交付給廠商的訓練輸入之一。同一種文件在兩則裡分別站在模型的輸出端與輸入端"
+  - path: "2026-12-08-siemens-teamplay-ai-assistant.md"
+    relation: "同一家公司的兩則公告都以資料為主體，但資料的用途相反：本則要從醫院收進影像、報告與標註去訓練模型，該則則是把醫院機隊自己產生的營運資料做成可以問答的介面"
 refs:
   shs:
     title: "Siemens Healthineers and Sana Kliniken collaborate on AI solutions for healthcare（Siemens Healthineers 官方新聞稿頁，Published on November 17, 2026）"
@@ -130,6 +132,8 @@ Siemens Healthineers 與德國醫院集團 Sana Kliniken 於 2026-11-17 共同�
 該則的報告草稿功能把放射報告當成產出端的目標，本則的協議則把放射報告列為要交付給廠商的訓練輸入之一。同一種文件在兩則裡分別站在模型的輸出端與輸入端: [不碰判讀只做文書：InteleOrchestrator Clarity 拆解](2026-11-26-ge-healthcare-inteleorchestrator-clarity-reporting.md)
 
 同一家公司前後十二天的兩則公告剛好是一條線的兩端：本則談的是要從醫院收進哪些訓練資料，該則談的是要把訓練出來的能力以什麼形式送回機台: [不是新機種是軟體版本：Siemens Synion 影像智能上市前搶先看](2026-11-30-siemens-synion-imaging-intelligence.md)
+
+同一家公司的兩則公告都以資料為主體，但資料的用途相反：本則要從醫院收進影像、報告與標註去訓練模型，該則則是把醫院機隊自己產生的營運資料做成可以問答的介面: [問的是機台不是病灶：teamplay AI Assistant 解讀](2026-12-08-siemens-teamplay-ai-assistant.md)
 
 ## 實務的啟發
 

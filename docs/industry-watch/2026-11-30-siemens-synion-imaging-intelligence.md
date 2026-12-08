@@ -30,6 +30,8 @@ related_articles:
     relation: "同一家公司兩次上市前發表的數字處理方式可以對照：該則給了九個全為上下限的數值，本則全文只有兩個百分比且皆註明 Data on file，兩者都無法由外部驗算"
   - path: "2026-12-01-ge-healthcare-sonic-dl-2d-510k.md"
     relation: "兩家公司相隔一天把深度學習重建放到 RSNA 2026 的主位，法規位置卻相反：本則的 Synion 整組尚未商業化、美國不得販售，該則的 Sonic DL for 2D 是帶著 510(k) 與 CE 標章出場；兩則並讀可以看出同一種能力在上市前與上市後說法密度的差別"
+  - path: "2026-12-08-siemens-teamplay-ai-assistant.md"
+    relation: "同一家公司、同一天、同一個展位發出的兩則公告剛好分屬機台的兩端：本則的 Synion 處理取像與重建，該則的 teamplay AI Assistant 處理這些機台被排進多少檢查、空轉多久"
 refs:
   pr:
     title: "Siemens Healthineers Presents Synion, Paving the Way Toward More Autonomous Imaging（Siemens Healthineers 官方新聞稿，2026-11-29）"
@@ -144,6 +146,8 @@ CT 端的深度學習重建，是這則公告裡醫療意義最明確的一項�
 同一家公司兩次上市前發表的數字處理方式可以對照：該則給了九個全為上下限的數值，本則全文只有兩個百分比且皆註明 Data on file，兩者都無法由外部驗算: [影像到出束最快 90 秒：Siemens Accela 上市前搶先看](2026-10-13-siemens-accela-radiotherapy-launch.md)
 
 兩家公司相隔一天把深度學習重建放到 RSNA 2026 的主位，法規位置卻相反：本則的 Synion 整組尚未商業化、美國不得販售，該則的 Sonic DL for 2D 是帶著 510(k) 與 CE 標章出場；兩則並讀可以看出同一種能力在上市前與上市後說法密度的差別: [加速從 3D 擴到例行 2D：GE Sonic DL 510(k) 解析](2026-12-01-ge-healthcare-sonic-dl-2d-510k.md)
+
+同一家公司、同一天、同一個展位發出的兩則公告剛好分屬機台的兩端：本則的 Synion 處理取像與重建，該則的 teamplay AI Assistant 處理這些機台被排進多少檢查、空轉多久: [問的是機台不是病灶：teamplay AI Assistant 解讀](2026-12-08-siemens-teamplay-ai-assistant.md)
 
 ## 實務的啟發
 
