@@ -32,6 +32,8 @@ related_articles:
     relation: "兩家公司相隔一天把深度學習重建放到 RSNA 2026 的主位，法規位置卻相反：本則的 Synion 整組尚未商業化、美國不得販售，該則的 Sonic DL for 2D 是帶著 510(k) 與 CE 標章出場；兩則並讀可以看出同一種能力在上市前與上市後說法密度的差別"
   - path: "2026-12-08-siemens-teamplay-ai-assistant.md"
     relation: "同一家公司、同一天、同一個展位發出的兩則公告剛好分屬機台的兩端：本則的 Synion 處理取像與重建，該則的 teamplay AI Assistant 處理這些機台被排進多少檢查、空轉多久"
+  - path: "2026-12-09-siemens-kvsw-value-partnership.md"
+    relation: "本則的影像智能是隨軟體版本發行、且只落在特定機種上，該則則是用十年合約把六個院區的機隊收斂到同一組平台上，決定了那些版本到不到得了機台前"
 refs:
   pr:
     title: "Siemens Healthineers Presents Synion, Paving the Way Toward More Autonomous Imaging（Siemens Healthineers 官方新聞稿，2026-11-29）"
@@ -148,6 +150,8 @@ CT 端的深度學習重建，是這則公告裡醫療意義最明確的一項�
 兩家公司相隔一天把深度學習重建放到 RSNA 2026 的主位，法規位置卻相反：本則的 Synion 整組尚未商業化、美國不得販售，該則的 Sonic DL for 2D 是帶著 510(k) 與 CE 標章出場；兩則並讀可以看出同一種能力在上市前與上市後說法密度的差別: [加速從 3D 擴到例行 2D：GE Sonic DL 510(k) 解析](2026-12-01-ge-healthcare-sonic-dl-2d-510k.md)
 
 同一家公司、同一天、同一個展位發出的兩則公告剛好分屬機台的兩端：本則的 Synion 處理取像與重建，該則的 teamplay AI Assistant 處理這些機台被排進多少檢查、空轉多久: [問的是機台不是病灶：teamplay AI Assistant 解讀](2026-12-08-siemens-teamplay-ai-assistant.md)
+
+本則的影像智能是隨軟體版本發行、且只落在特定機種上，該則則是用十年合約把六個院區的機隊收斂到同一組平台上，決定了那些版本到不到得了機台前: [數位策略交給設備商寫：Siemens 與 KVSW 十年影像夥伴關係拆解](2026-12-09-siemens-kvsw-value-partnership.md)
 
 ## 實務的啟發
 

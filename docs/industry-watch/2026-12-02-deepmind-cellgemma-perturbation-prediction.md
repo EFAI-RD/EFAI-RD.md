@@ -1,6 +1,6 @@
 ---
 parent: Industry Watch
-nav_order: 5
+nav_exclude: true
 title: "七個模型贏不過平均值：DeepMind CellGemma 解讀"
 category: industry-watch
 date: 2026-12-02

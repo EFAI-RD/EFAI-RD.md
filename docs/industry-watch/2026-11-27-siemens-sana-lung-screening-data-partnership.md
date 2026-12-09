@@ -31,6 +31,8 @@ related_articles:
     relation: "該則的報告草稿功能把放射報告當成產出端的目標，本則的協議則把放射報告列為要交付給廠商的訓練輸入之一。同一種文件在兩則裡分別站在模型的輸出端與輸入端"
   - path: "2026-12-08-siemens-teamplay-ai-assistant.md"
     relation: "同一家公司的兩則公告都以資料為主體，但資料的用途相反：本則要從醫院收進影像、報告與標註去訓練模型，該則則是把醫院機隊自己產生的營運資料做成可以問答的介面"
+  - path: "2026-12-09-siemens-kvsw-value-partnership.md"
+    relation: "同一家公司與德國醫院集團的兩份合作，醫院交出去的東西不同：本則交的是影像、報告與標註，用來訓練模型；該則交的是設備汰換、機隊經營與放射科數位策略的擬定權"
 refs:
   shs:
     title: "Siemens Healthineers and Sana Kliniken collaborate on AI solutions for healthcare（Siemens Healthineers 官方新聞稿頁，Published on November 17, 2026）"
@@ -134,6 +136,8 @@ Siemens Healthineers 與德國醫院集團 Sana Kliniken 於 2026-11-17 共同�
 同一家公司前後十二天的兩則公告剛好是一條線的兩端：本則談的是要從醫院收進哪些訓練資料，該則談的是要把訓練出來的能力以什麼形式送回機台: [不是新機種是軟體版本：Siemens Synion 影像智能上市前搶先看](2026-11-30-siemens-synion-imaging-intelligence.md)
 
 同一家公司的兩則公告都以資料為主體，但資料的用途相反：本則要從醫院收進影像、報告與標註去訓練模型，該則則是把醫院機隊自己產生的營運資料做成可以問答的介面: [問的是機台不是病灶：teamplay AI Assistant 解讀](2026-12-08-siemens-teamplay-ai-assistant.md)
+
+同一家公司與德國醫院集團的兩份合作，醫院交出去的東西不同：本則交的是影像、報告與標註，用來訓練模型；該則交的是設備汰換、機隊經營與放射科數位策略的擬定權: [數位策略交給設備商寫：Siemens 與 KVSW 十年影像夥伴關係拆解](2026-12-09-siemens-kvsw-value-partnership.md)
 
 ## 實務的啟發
 
