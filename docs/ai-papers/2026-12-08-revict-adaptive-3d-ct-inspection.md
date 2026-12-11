@@ -1,6 +1,6 @@
 ---
 parent: AI Papers
-nav_order: 1
+nav_order: 2
 title: "CT VLM 推理中回頭細看局部：結節 AUROC 0.949 勝 0.808"
 catalog_id: "arxiv:2612.06672"
 editors:
