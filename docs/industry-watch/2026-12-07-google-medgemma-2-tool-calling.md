@@ -1,6 +1,6 @@
 ---
 parent: Industry Watch
-nav_order: 2
+nav_order: 3
 title: "從判讀影像轉向呼叫工具：Google MedGemma 2 解析"
 category: industry-watch
 date: 2026-12-07

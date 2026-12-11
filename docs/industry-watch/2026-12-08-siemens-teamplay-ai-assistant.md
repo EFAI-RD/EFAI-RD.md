@@ -1,6 +1,6 @@
 ---
 parent: Industry Watch
-nav_order: 1
+nav_order: 2
 title: "問的是機台不是病灶：teamplay AI Assistant 解讀"
 category: industry-watch
 date: 2026-12-08
@@ -26,6 +26,8 @@ related_articles:
     relation: "兩則都把 AI 停在判讀之外，但停的位置不同：該則讓 AI 在閱片畫面內整理病史並草擬報告，本則的 AI 連影像都不碰，處理的是排程與機台使用率這一層營運資料"
   - path: "2026-11-27-siemens-sana-lung-screening-data-partnership.md"
     relation: "同一家公司的兩則公告都以資料為主體，但資料的用途相反：該則要從醫院收進影像、報告與標註去訓練模型，本則則是把醫院機隊自己產生的營運資料做成可以問答的介面"
+  - path: "2026-12-09-siemens-kvsw-value-partnership.md"
+    relation: "該則合約要把放射科流程變成「可量測、可主動管理」，而本則的營運助理正是這種管理要跑在上面的工具層；一邊是十年的契約載體，一邊是介面"
 refs:
   pr:
     title: "Siemens Healthineers Introduces Agentic teamplay AI Assistant to Turn Performance Data into Actionable Insights（Siemens Healthineers 官方新聞稿，2026-11-29）"
@@ -122,6 +124,8 @@ Siemens Healthineers 在 2026-11-29 的 RSNA 2026 發表 teamplay AI Assistant�
 兩則都把 AI 停在判讀之外，但停的位置不同：該則讓 AI 在閱片畫面內整理病史並草擬報告，本則的 AI 連影像都不碰，處理的是排程與機台使用率這一層營運資料: [不碰判讀只做文書：InteleOrchestrator Clarity 拆解](2026-11-26-ge-healthcare-inteleorchestrator-clarity-reporting.md)
 
 同一家公司的兩則公告都以資料為主體，但資料的用途相反：該則要從醫院收進影像、報告與標註去訓練模型，本則則是把醫院機隊自己產生的營運資料做成可以問答的介面: [不只影像還要報告與標註：Siemens 與 Sana 肺癌篩檢合作解析](2026-11-27-siemens-sana-lung-screening-data-partnership.md)
+
+該則合約要把放射科流程變成「可量測、可主動管理」，而本則的營運助理正是這種管理要跑在上面的工具層；一邊是十年的契約載體，一邊是介面: [數位策略交給設備商寫：Siemens 與 KVSW 十年影像夥伴關係拆解](2026-12-09-siemens-kvsw-value-partnership.md)
 
 ## 實務的啟發
 

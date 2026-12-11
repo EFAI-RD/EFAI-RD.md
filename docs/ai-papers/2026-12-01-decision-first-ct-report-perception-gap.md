@@ -168,6 +168,8 @@ DLoss 在訓練時對診斷詞施加非對稱的損失，本篇的 component con
 
 指標譜系文整理 BLEU、RadGraph 與 GREEN 各自比對什麼，本篇提供一個受控的實例：只給參考報告的 template 代號，發現涵蓋幾乎不變，RadGraph-XL 與 BLEU-4 卻大幅上升，GREEN 也因正常陳述對上而加分: [放射報告評估指標：從 BLEU 到 GREEN，三個新分數都拿同 50 例驗證](../ai-basics/radiology-report-generation-metrics.md)
 
+本篇以 template 代號示範文字指標會因寫法而變；CERA-Bench 以內容相同的 structured／prose 參考交換與等價配對系統性地量出這種格式敏感度，16 種指標中 12 種的跨格式一致性低於 0.80: [胸部 CT 報告的自動指標：16 種對醫師判錯最高只到 τ 0.58](2026-12-11-cera-bench-chest-ct-report-metrics.md)
+
 ## 實務的啟發
 
 - **可借用的量測方法** — 在報告模型的視覺 token 上訓練一個輕量讀出器，並在相同正向判定次數下（rate-matched）與報告比較，是區分「沒看到」與「看到沒寫」的實用診斷；本研究顯示這個落差可以很大（0.476 對 0.393），且會隨訓練目標改變。[(ref: main Table 3)](https://arxiv.org/html/2611.36668v1#S4.T3)
