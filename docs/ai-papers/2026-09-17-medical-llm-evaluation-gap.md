@@ -182,6 +182,8 @@ agentic／multi-agent clinical systems 是成長最快的領域（每季 IRR 1.5
 
 本篇指出 trial-grade 設計只占 2.5%、評估落後模型發布約 18 個月；該文是少見的前瞻性隨機研究，但收案於 2025-11 至 2026-05、評估的是 Gemini 2.5 Flash，同時示範了證據等級的提升與模型新鮮度的落差: [只改系統提示：病人備診感 57%→74%，自評與醫師評分無顯著相關](2026-11-06-llm-visit-preparation-randomized-study.md)
 
+本篇指出醫療 LLM 評估平均落後模型發布約 18 個月；該篇在 MedGemma 2 釋出後四天就完成預先設定假設的獨立稽核，以模型自己的基底 Gemma 4 為對照，示範第三方可以多快、用什麼設計檢驗開發者自報的成績: [MedGemma 2 對照自家基底：4B 增益通過汙染檢查，26B 消失](2026-12-11-medgemma-2-base-model-contamination-audit.md)
+
 ## 實務的啟發
 
 1. **把模型當可替換元件。** protocol 可以預先定義替換條件、版本鎖定點與等效性檢查，避免一個停止更新的 model endpoint 把整個臨床問題一起凍結。

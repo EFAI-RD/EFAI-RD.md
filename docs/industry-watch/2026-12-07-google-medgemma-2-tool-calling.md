@@ -213,6 +213,8 @@ model card 的影像評測表同時列出 MedGemma 2 的兩個尺寸、MedGemma 
 
 同一週、同一家公司的兩個 Gemma 衍生開放權重模型，取用條件卻不同：該則以 Apache 2.0 釋出、Hugging Face 無取用閘門，本則的授權是 Health AI Developer Foundations Terms of Use。兩者的官方自我界定則一致，都寫明屬研究與開發的起點、不得直接用於臨床診斷或病人照護決策。另一個可並讀之處是證據形態 —— 該則的 32 列基準表全部對照同一條經驗基線，本則的對照組是同尺寸的通用模型: [七個模型贏不過平均值：DeepMind CellGemma 解讀](2026-12-02-deepmind-cellgemma-perturbation-prediction.md)
 
+本則整理的是 Google 公告與 model card 的自報成績，文字問答與前一代 MedGemma 1.5 並列；該篇是第三方在釋出四天後的獨立稽核，改以同架構的 Gemma 4 為對照，4B 的 MedQA 差距 8.3 點如數複現，但 greedy decoding 下 thinking 準確率掉到 14.0%，26B-A4B 在 MedQA、MMLU medical、MedXpertQA 上都沒有贏過 Gemma 4: [MedGemma 2 對照自家基底：4B 增益通過汙染檢查，26B 消失](../ai-papers/2026-12-11-medgemma-2-base-model-contamination-audit.md)
+
 ## 實務的啟發
 
 - **引用那七個相對幅度時，一併寫出絕對分數。** 完整的寫法是「官方自報，MedCalc-Bench Verified 在 E4B 上相對 Gemma 4 提升 56%，絕對準確率由 37.9 升至 59.1」。單獨引用相對幅度會讓讀者高估模型已達到的水準，而絕對分數就在同一家的 model card 上，取得成本為零。
