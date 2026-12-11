@@ -1,6 +1,6 @@
 ---
 parent: Industry Watch
-nav_order: 4
+nav_order: 5
 title: "X 光還在探索、超音波先到：GE 擴大 DeepHealth 合作拆解"
 category: industry-watch
 date: 2026-12-04
