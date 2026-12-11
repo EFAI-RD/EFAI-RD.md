@@ -1,6 +1,6 @@
 ---
 parent: AI Papers
-nav_order: 1
+nav_order: 3
 title: "撤回錯誤轉診單後，胸片 VLM 失誤仍比只看影像多 8–53 點"
 catalog_id: "arxiv:2612.11284"
 editors:

@@ -1,6 +1,6 @@
 ---
 parent: AI Papers
-nav_order: 5
+nav_exclude: true
 title: "CT 發現先分割結構再看：只用公開資料，AUROC 82.4 勝 77.4"
 catalog_id: "arxiv:2612.01524"
 editors:

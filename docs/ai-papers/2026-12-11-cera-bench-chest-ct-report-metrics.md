@@ -1,6 +1,6 @@
 ---
 parent: AI Papers
-nav_order: 1
+nav_order: 2
 title: "胸部 CT 報告的自動指標：16 種對醫師判錯最高只到 τ 0.58"
 catalog_id: "arxiv:2612.10377"
 editors:
