@@ -17,6 +17,8 @@ source:
   event_date: "2026-09-23"
   official_url: "https://www.gehealthcare.com/en-us/about/newsroom/press-releases/ge-healthcare-expands-research-collaboration-to-explore-using-generative-ai-for-more-personalized-radiation-therapy"
 related_articles:
+  - path: "2026-12-11-siemens-accela-ce-mark-first-patients.md"
+    relation: "同屬放射治療、同樣由具名醫學中心背書的兩則合作，成熟度相差一整段：本則公告時還沒有可交付的產品，該則的合作機構已經在用那台機器治療病人，而兩則的共同點是都還沒有可供外部查核的研究設計"
   - path: "2026-10-13-siemens-accela-radiotherapy-launch.md"
     relation: "兩則相隔四天的放射腫瘤科公告來自互為競爭的兩家大廠，而 Mass General Brigham 同時是該則 Accela 七家顧問機構之一與本則的合作對象，兩則並讀可以看出同一家醫學中心的名字如何分別出現在兩種不同強度的宣稱裡"
   - path: "2026-10-13-ge-healthcare-sofie-pet-radiopharma-acquisition.md"
@@ -164,6 +166,8 @@ GE HealthCare 在 2026-09-23 宣布與 Mass General Brigham 的研究團隊擴�
 本則的放射治療生成式 AI 合作，在該則的季度財報裡被列為八條 innovation and commercial highlights 之一。兩則並讀可以看出同一項合作在技術公告與財務文件兩種體裁裡的詳略差異，以及季報能與不能回答哪些關於產品的問題: [營收成長 7.2%、全年財測上修：GE 第三季財報分析](2026-10-29-ge-healthcare-q3-2026-results.md)
 
 本則公告要在放療工作流程軟體上探索以自然語言彙整病歷、影像與治療計畫的工具，但生成式 AI 部分沒有任何成效數字；該綜述從研究面提出放療 agent 應如何評估，包括中間步驟正確性與失效時是否交回醫師: [放療勾畫綜述：VLM 對 nnU-Net 勝負未定，論點改押 CTV](../ai-papers/2026-11-12-radiotherapy-segmentation-review-atlas-to-agentic-vlm.md)
+
+同屬放射治療、同樣由具名醫學中心背書的兩則合作，成熟度相差一整段：本則公告時還沒有可交付的產品，該則的合作機構已經在用那台機器治療病人，而兩則的共同點是都還沒有可供外部查核的研究設計: [首批就挑複雜病例：Siemens Accela 取得 CE 標章解讀](2026-12-11-siemens-accela-ce-mark-first-patients.md)
 
 ## 實務的啟發
 

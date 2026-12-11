@@ -17,6 +17,8 @@ source:
   event_date: "2026-09-27"
   official_url: "https://www.siemens-healthineers.com/press/releases/accela"
 related_articles:
+  - path: "2026-12-11-siemens-accela-ce-mark-first-patients.md"
+    relation: "同一台機器相隔 73 天的後續：本則發表時同頁註腳寫明尚未在任何市場銷售，該則的同一條註腳已改為 CE marked 且僅排除美國，並記錄了兩家歐洲機構的首批病人治療"
   - path: "2026-11-30-siemens-synion-imaging-intelligence.md"
     relation: "同一家公司兩次上市前發表的數字處理方式可以對照：本則給了九個全為上下限的數值，該則全文只有兩個百分比且皆註明 Data on file，兩者都無法由外部驗算"
   - path: "2026-09-18-fda-radiology-cad-510k-exemption-denied.md"
@@ -160,6 +162,8 @@ Siemens Healthineers 於 2026-09-27 在 ASTRO 2026 發表 Accela，一台由其�
 兩則都是在國際醫學年會上發表、而同一頁註腳寫著美國 510(k) 仍在審查中的系統，差別在限定條件被放進哪一個層級：本則的註腳同時擋住美國與其他所有市場（尚未在任何市場銷售），該則的註腳只擋美國，歐盟端已有 CE 標章，於是同一句「不能賣」在兩則裡涵蓋的範圍相差一整個歐洲: [歐盟可買、美國待審的吊掛介入機：Allia Celeo 一探究竟](2026-11-03-ge-healthcare-allia-celeo-interventional-launch.md)
 
 同一家公司兩次上市前發表的數字處理方式可以對照：本則給了九個全為上下限的數值，該則全文只有兩個百分比且皆註明 Data on file，兩者都無法由外部驗算: [不是新機種是軟體版本：Siemens Synion 影像智能上市前搶先看](2026-11-30-siemens-synion-imaging-intelligence.md)
+
+同一台機器相隔 73 天的後續：本則發表時同頁註腳寫明尚未在任何市場銷售，該則的同一條註腳已改為 CE marked 且僅排除美國，並記錄了兩家歐洲機構的首批病人治療: [首批就挑複雜病例：Siemens Accela 取得 CE 標章解讀](2026-12-11-siemens-accela-ce-mark-first-patients.md)
 
 ## 實務的啟發
 

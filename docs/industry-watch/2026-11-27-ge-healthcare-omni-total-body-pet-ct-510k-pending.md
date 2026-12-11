@@ -21,6 +21,8 @@ source:
   single_source: false
   single_org: true
 related_articles:
+  - path: "2026-12-11-siemens-accela-ce-mark-first-patients.md"
+    relation: "兩則都停在「歐洲可售、美國待審」這個同樣的法規位置，但手上的證據形態不同：本則的效能數字全部出自假體測試，該則已有兩家具名醫院的實際治療，卻同樣沒有任何治療結果數據"
   - path: "2026-11-19-ge-healthcare-photonova-spectra-pcct-collaborations.md"
     relation: "同一家公司兩台影像硬體，停在法規時間軸的兩端：該則的光子計數 CT 已取得美國 510(k) 許可，七家機構是在許可之後才展開結構化評估；本則的全身 PET/CT 在美國仍是 pending，尚不得銷售，所有效能數字來自假體而非機構評估"
   - path: "2026-11-20-ge-healthcare-mangaciclanol-lumina-phase2.md"
@@ -151,6 +153,8 @@ GE HealthCare 於 2026-11-25 宣布，其 Omni 128 cm 全身 PET/CT 系統已進
 同一家公司兩則「尚未取得許可」的造影項目，證據形態卻完全不同：該則的顯影劑已有盲性獨立判讀者的第二期人體結果並登錄了第三期，本則的掃描硬體只有假體測試，公告中 trial 與 peer 的命中皆為 0: [同劑量與釓不分高下：GE 錳顯影劑 LUMINA 進三期拆解](2026-11-20-ge-healthcare-mangaciclanol-lumina-phase2.md)
 
 PET 這條路徑的上下游兩端：該則買下的是示蹤劑的生產與供應網絡，本則送審的是接收這些示蹤劑的掃描端，而兩則都把新興 theranostic agents 列為主要用途 —— 示蹤劑能否到院，與掃描器能否偵測慢衰變、低活度示蹤劑，是同一個可及性問題的兩側: [把自家代工廠買回來：GE 收購 SOFIE 與 FAPI-74 權利解析](2026-10-13-ge-healthcare-sofie-pet-radiopharma-acquisition.md)
+
+兩則都停在「歐洲可售、美國待審」這個同樣的法規位置，但手上的證據形態不同：本則的效能數字全部出自假體測試，該則已有兩家具名醫院的實際治療，卻同樣沒有任何治療結果數據: [首批就挑複雜病例：Siemens Accela 取得 CE 標章解讀](2026-12-11-siemens-accela-ce-mark-first-patients.md)
 
 ## 實務的啟發
 
