@@ -178,6 +178,8 @@ DLoss 在訓練時改損失函數、讓 CT 報告模型少寫沒有根據的診�
 
 本篇以 CE-F1 與 GREEN 評估修訂效果；CERA-Bench 在胸部 CT 報告上量到 GREEN 與裁定錯誤數的一致性只有 0.126、對 critical 錯誤為 0.003，解讀本篇的 GREEN 變化時可一併參考: [胸部 CT 報告的自動指標：16 種對醫師判錯最高只到 τ 0.58](2026-12-11-cera-bench-chest-ct-report-metrics.md)
 
+本篇以 CE-F1 與 CT-FineBench 評估 NV-Reason-CT 等系統的修訂；該篇在 CT-RATE 上以另一位病人的報告當下限，並加入肺葉位置與 2 mm 尺寸檢查，NV-Reason-CT 的發現 macro-F1 最高（60.0），但只用形容詞描述大小，尺寸 F1 為 0: [CT 報告生成：11 個模型有 5 個發現分數不高於別人的報告](2026-12-14-ct-report-wrong-patient-floor-location-size.md)
+
 ## 實務的啟發
 
 - **可借用的設計** — 「規則由 LLM 提案、由程式在開發集上驗證與套用、改動可追溯到規則與證據值」的分工，讓修訂行為可以被檢查與審核；對於想用影像工具補強既有報告模型、但不想重訓模型的團隊，這是一個可複製的架構骨架。增益大小則依報告模型而異，本研究在強模型上只多 0.9 點。[(ref: main §3.4)](https://arxiv.org/html/2611.28281v1#S3.SS4) [(ref: main Table 1)](https://arxiv.org/html/2611.28281v1#S3.T1)
