@@ -1,6 +1,6 @@
 ---
 parent: Industry Watch
-nav_order: 2
+nav_order: 3
 title: "數位策略交給設備商寫：Siemens 與 KVSW 十年影像夥伴關係拆解"
 category: industry-watch
 date: 2026-12-09

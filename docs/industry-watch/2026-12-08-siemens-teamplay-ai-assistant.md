@@ -1,6 +1,6 @@
 ---
 parent: Industry Watch
-nav_order: 3
+nav_order: 4
 title: "問的是機台不是病灶：teamplay AI Assistant 解讀"
 category: industry-watch
 date: 2026-12-08
