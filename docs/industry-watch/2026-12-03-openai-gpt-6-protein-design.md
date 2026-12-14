@@ -27,6 +27,8 @@ related_articles:
     relation: "兩則是不同供應商對同一項能力的兩種發布形態：該則把蛋白質設計寫成前沿模型發布裡的一列評測分數、且掛在取用須過審核的 Mythos 5.2 名下，本則獨立成篇並附濕實驗分母，但最好的成績同樣掛在一個外界拿不到的模型上"
   - path: "2026-12-02-deepmind-cellgemma-perturbation-prediction.md"
     relation: "兩則是同一週內兩家大廠的生物模型發布，路線相反：該則用一個專用模型預測細胞對擾動的反應、權重以 Apache 2.0 公開，本則主張通用模型不必呼叫專用模型就能做設計，卻未釋出權重、也未給可取用的程式與資料"
+  - path: "2026-12-11-openai-cryoanalysisbench-cryo-em.md"
+    relation: "同一條「通用模型接手專用模型工作」的論述路線前後兩段：本則主張不呼叫 RFdiffusion、ProteinMPNN 就能設計蛋白質，該則主張不靠 RELION、Coot 就能從原始顯微鏡資料解析出結構。讀法上的共同要點也一樣 —— 最亮眼的成績都掛在外界拿不到的東西上，本則是未命名的 latest internal model，該則是沒有 DOI 的自架預印本加上沒有編號的沉積結構對照"
 refs:
   launch:
     title: "GPT-6 models demonstrate intrinsic protein-design capabilities（OpenAI 官方公告，2026-11-24）"
@@ -189,6 +191,8 @@ OpenAI 於 2026-11-24 發布一則研究公告，主張它的 GPT-6 系列模型
 兩則是不同供應商對同一項能力的兩種發布形態：該則把蛋白質設計寫成前沿模型發布裡的一列評測分數，且那個 85.1% 掛在取用須先通過審核的 Mythos 5.2 名下；本則讓蛋白質設計獨立成篇並附上濕實驗分母。共同點是最關鍵的那個數字都對應到外界拿不到的東西 —— 該則是須過審核的高風險授權型號，本則是未命名的 latest internal model: [要先過審核才拿得到生醫能力：Fable 與 Mythos 5.2 一探究竟](2026-11-10-anthropic-claude-fable-mythos-5-2-launch.md)
 
 兩則是同一週內兩家大廠的生物模型發布，路線剛好相反：該則做的是一個專用模型，只預測細胞對擾動的反應，但權重以 Apache 2.0 釋出、無取用閘門、訓練與評測資料逐一列出 GEO accession；本則主張通用模型不必呼叫專用模型就能做設計，卻未釋出權重與程式，連唯一一個指向資料的深鏈都無法公開存取。並讀可以看出「宣稱的範圍」與「可被外部檢驗的程度」在這一週內是反向的: [七個模型贏不過平均值：DeepMind CellGemma 解讀](2026-12-02-deepmind-cellgemma-perturbation-prediction.md)
+
+同一條「通用模型接手專用模型工作」的論述路線前後兩段：本則主張不呼叫 RFdiffusion、ProteinMPNN 就能設計蛋白質，該則主張不靠 RELION、Coot 就能從原始顯微鏡資料解析出結構。讀法上的共同要點也一樣 —— 最亮眼的成績都掛在外界拿不到的東西上，本則是未命名的 latest internal model，該則是沒有 DOI 的自架預印本加上沒有編號的沉積結構對照: [自己寫軟體反而快：OpenAI CryoAnalysisBench 解析](2026-12-11-openai-cryoanalysisbench-cryo-em.md)
 
 ## 實務的啟發
 

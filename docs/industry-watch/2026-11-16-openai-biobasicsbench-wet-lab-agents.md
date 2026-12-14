@@ -29,6 +29,8 @@ related_articles:
     relation: "同一家公司對同一個型號的兩種揭露方式：該則記錄 GPT-6.1 Sol 發布時除 Terminal-Bench Science 的 68.1% 外不給絕對分數，本則把同一個型號放進 BioBasicsBench，給了 62.0% 與 55.6–68.4% 的 95% 信賴區間"
   - path: "2026-11-24-openai-medchembench-medicinal-chemistry.md"
     relation: "同一家公司四天後發布的另一套自家科學評測，揭露程度剛好相反：本則的題目組成與評分細節只有公告一頁，該則另附一份署名論文，使成績的分母、95% bootstrap 區間與四個成分的給分權重可逐項回查"
+  - path: "2026-12-11-openai-cryoanalysisbench-cryo-em.md"
+    relation: "同一家公司在 34 天後推出的第二套 100 題評測，受測對象從實驗台換到顯微鏡：本則量的是代理程式能不能讀懂一張沒被整理過的原始實驗證據，該則量的是它能不能把數以千計的原始顯微鏡影片一路處理成密度圖與原子模型。兩則共用同一種出題法 —— 原始資料、隔離環境、對照專家產出評分 —— 也共用同一個限制：題庫與評分都掌握在發布方與共同出題方手上，外部無從複現"
 refs:
   main:
     title: "Measuring how AI agents handle everyday wet-lab science（OpenAI 官方公告，2026-11-06）"
@@ -179,6 +181,8 @@ OpenAI 在 2026-11-06 發布 BioBasicsBench，一組與生技公司 Ligo 共同�
 同一家公司對同一個型號的兩種揭露方式：該則記錄 GPT-6.1 Sol 發布時除 Terminal-Bench Science 的 68.1% 之外不公布任何絕對分數，本則把同一個型號放進 BioBasicsBench，給了 62.0% 與 55.6–68.4% 的 95% 信賴區間，並與其餘六個自家型號並列: [價格只要五分之一，但科學能力沒跟上：GPT-6.1 Sol 解剖](2026-10-07-openai-gpt-6-1-sol-launch.md)
 
 同一家公司四天後發布的另一套自家科學評測，揭露程度剛好相反：本則的題目組成與評分細節只有公告一頁，該則另附一份署名論文，使成績的分母、95% bootstrap 區間與四個成分的給分權重可逐項回查: [分子讀得準、化合物選不準：OpenAI MedChemBench 解析](2026-11-24-openai-medchembench-medicinal-chemistry.md)
+
+同一家公司在 34 天後推出的第二套 100 題評測，受測對象從實驗台換到顯微鏡：本則量的是代理程式能不能讀懂一張沒被整理過的原始實驗證據，該則量的是它能不能把數以千計的原始顯微鏡影片一路處理成密度圖與原子模型。兩則共用同一種出題法 —— 原始資料、隔離環境、對照專家產出評分 —— 也共用同一個限制：題庫與評分都掌握在發布方與共同出題方手上，外部無從複現: [自己寫軟體反而快：OpenAI CryoAnalysisBench 解析](2026-12-11-openai-cryoanalysisbench-cryo-em.md)
 
 ## 實務的啟發
 

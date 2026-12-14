@@ -32,6 +32,8 @@ related_articles:
     relation: "兩則是同一週內兩家大廠的生物模型發布，路線相反：本則做的是一個專用模型、權重以 Apache 2.0 公開且資料逐一列出 accession，該則主張通用模型不必呼叫專用模型就能做蛋白質設計，卻未釋出權重與程式"
   - path: "2026-12-07-google-medgemma-2-tool-calling.md"
     relation: "同一週、同一家公司的兩個 Gemma 衍生開放權重模型，取用條件卻不同：本則以 Apache 2.0 釋出、Hugging Face 無取用閘門，該則的授權是 Health AI Developer Foundations Terms of Use。兩者的官方自我界定則一致，都寫明屬研究與開發的起點、不得直接用於臨床診斷或病人照護決策。另一個可並讀之處是證據形態 —— 本則的 32 列基準表全部對照同一條經驗基線，該則的對照組是同尺寸的通用模型 Gemma 4"
+  - path: "2026-12-11-openai-cryoanalysisbench-cryo-em.md"
+    relation: "同期兩家大廠的生物題材發布，在可被外部檢驗的程度上剛好相反：本則釋出 Apache 2.0 權重、訓練與評估資料逐一列出 GEO accession，外部可重跑；該則連被當成答案的沉積結構都沒有給 EMDB 或 PDB 編號，題庫與代理程式自寫的處理程式亦未釋出。並讀可以看出宣稱強度與可複現性在同一段時間裡並不同步"
 refs:
   launch:
     title: "CellGemma: Predicting cell responses to help accelerate cancer research（Google 官方部落格，2026-12-01）"
@@ -204,6 +206,8 @@ CAR T 細胞療法在血液腫瘤已改變治療，但在實體腫瘤遇到的�
 兩則是同一週內兩家大廠的生物模型發布，路線剛好相反：本則做的是一個專用模型，只預測細胞對擾動的反應，但權重以 Apache 2.0 釋出、無取用閘門、訓練與評測資料逐一列出 GEO accession；該則主張通用模型不必呼叫專用模型就能做蛋白質設計，卻未釋出權重與程式，連唯一一個指向資料的深鏈都無法公開存取。並讀可以看出「宣稱的範圍」與「可被外部檢驗的程度」在這一週內是反向的: [設計得出來、結構還預測不準：OpenAI GPT-6 蛋白質設計解析](2026-12-03-openai-gpt-6-protein-design.md)
 
 同一週、同一家公司的兩個 Gemma 衍生開放權重模型，取用條件卻不同：本則以 Apache 2.0 釋出、Hugging Face 無取用閘門，該則的授權是 Health AI Developer Foundations Terms of Use。兩者的官方自我界定則一致，都寫明屬研究與開發的起點、不得直接用於臨床診斷或病人照護決策。另一個可並讀之處是證據形態 —— 本則的 32 列基準表全部對照同一條經驗基線，該則的對照組是同尺寸的通用模型 Gemma 4: [從判讀影像轉向呼叫工具：Google MedGemma 2 解析](2026-12-07-google-medgemma-2-tool-calling.md)
+
+同期兩家大廠的生物題材發布，在可被外部檢驗的程度上剛好相反：本則釋出 Apache 2.0 權重、訓練與評估資料逐一列出 GEO accession，外部可重跑；該則連被當成答案的沉積結構都沒有給 EMDB 或 PDB 編號，題庫與代理程式自寫的處理程式亦未釋出。並讀可以看出宣稱強度與可複現性在同一段時間裡並不同步: [自己寫軟體反而快：OpenAI CryoAnalysisBench 解析](2026-12-11-openai-cryoanalysisbench-cryo-em.md)
 
 ## 實務的啟發
 
