@@ -164,6 +164,8 @@ CARE-MVLM 在同一個影像領域另外檢查答案有沒有依據：它量測�
 
 CASE 同樣讓代理使用文字技能，但把 recall_skills／write_skill 當成工具之一，並以 RSFT 加 agentic RL 直接更新 8B 模型權重，與 MammoClaw 只改提示詞、不更新模型的路線形成對照: [CASE：讓 8B 代理自己去調縱向 MRI，但標籤不一定看得見](2026-10-13-case-longitudinal-mri-evidence-agent.md)
 
+MSK-CRAFT 的感知與專科分析工具是訓練過的深度學習模型，十個代理都勝過不給工具的基線，與本篇只給確定性工具時沒有改善形成對照；但它也發現要求代理照參考流程做，只讓條件準確率由 0.541 變 0.545: [MSK-CRAFT：骨骼 X 光代理叫得對工具，彙整證據仍卡在 58%](2026-12-14-msk-craft-tool-agent-radiograph-benchmark.md)
+
 ## 實務的啟發
 
 第一，評估工具代理時，「加工具」與「教代理用工具」要拆成兩個實驗。本研究的 tools-only 設定改變了逐例預測（McNemar 顯著），卻沒有改變 macro-F1；如果只比較「有代理」與「沒代理」兩組，會看不出效益究竟來自哪一層。本書庫的解讀是，任何宣稱 agent 提升影像判讀的研究，都值得先找 tools-only 這一組對照。

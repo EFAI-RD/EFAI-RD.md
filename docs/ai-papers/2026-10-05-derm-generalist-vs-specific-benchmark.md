@@ -165,7 +165,7 @@ README 另外說明：使用影像數少於原始總數，是因為缺少標籤�
 
 本篇顯示 BiomedCLIP 等 dual-encoder 未經任務調整時落後有訓練的模型，BERD-CLIP 則示範另一條路：不加影像標註、只用支氣管鏡報告描述對 BiomedCLIP 做領域對齊，再量零樣本與少標籤線性探測能提高多少: [支氣管鏡報告當監督：5% 標籤就贏過全標籤的 DINOv2](2026-10-29-berd-clip-report-supervised-bronchoscopy.md)
 
-本篇在 PAD-UFES-20 等乾淨資料上比較 VLM、CNN 與 BiomedCLIP 等凍結特徵的分類分數，皮膚科代理稽核則在同一資料集上以 BiomedCLIP 檢索加 VLM 推理，量測照片被印上誤導文字時兩者是否一起出錯: [先裁切再檢索，兩條路「錯得一樣」：交叉比對只抓得到 29%](2026-11-03-agentic-derm-vlm-fault-coupling.md)
+本篇在 PAD-UFES-20 等乾淨資料上比較零樣本 VLM（含 BiomedCLIP 等 dual-encoder）、微調 CNN／ViT 與 Derm-Foundation、DINOv3 等凍結特徵加分類器的分類分數，皮膚科代理稽核則在同一資料集上以 BiomedCLIP 檢索加 VLM 推理，量測照片被印上誤導文字時兩者是否一起出錯: [先裁切再檢索，兩條路「錯得一樣」：交叉比對只抓得到 29%](2026-11-03-agentic-derm-vlm-fault-coupling.md)
 
 ## 實務的啟發
 

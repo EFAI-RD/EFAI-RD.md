@@ -1,6 +1,6 @@
 ---
 parent: Industry Watch
-nav_order: 1
+nav_order: 2
 title: "首批就挑複雜病例：Siemens Accela 取得 CE 標章解讀"
 category: industry-watch
 date: 2026-12-11
