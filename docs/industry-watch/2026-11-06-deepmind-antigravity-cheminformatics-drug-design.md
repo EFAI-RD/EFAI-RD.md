@@ -35,6 +35,8 @@ related_articles:
     relation: "本則示範的是代理程式串接既有化學工具、可反覆計算並改寫提案，該則的受測條件恰好是它的反面——單回合、不給工具、不給回饋、不能追加實驗，而該則論文把代理式軌道列為未來工作"
   - path: "2026-12-02-deepmind-cellgemma-perturbation-prediction.md"
     relation: "兩則是同一家公司藥物發現路線上互補的兩塊，證據密度剛好相反：本則示範代理程式如何串接既有的化學資訊學工具，卻沒有公布任何一個評估數值；該則是一個可被那類平台串接的專用預測模型，附上八個重訓過的對照方法、32 組留出設定的完整分數與一份前瞻性濕實驗驗證。兩則並讀可以看出「工作流程示範」與「可回查的模型評估」是兩種不同的發布"
+  - path: "2026-12-15-deepmind-alphafold-kinome-signaling-predictions.md"
+    relation: "兩則是同一個代理平台上的前後兩步：本則示範代理程式串接既有化學資訊學工具，該則把一個新的預測資料集做成該平台的 Science Skill，但官方指向的 Antigravity 頁面全頁未出現 Kinome 一詞"
 refs:
   pr:
     title: "Google DeepMind：Agentic cheminformatics with Google Antigravity（官方部落格，2026-11-03）"
@@ -195,6 +197,8 @@ Google DeepMind 在 2026-11-03 發表 Antigravity 的 `Cheminformatics Skills`�
 本則示範的是代理程式串接既有化學工具、可反覆計算並改寫提案，該則的受測條件恰好是它的反面——單回合、不給工具、不給回饋、不能追加實驗，而該則論文把代理式軌道列為未來工作: [分子讀得準、化合物選不準：OpenAI MedChemBench 解析](2026-11-24-openai-medchembench-medicinal-chemistry.md)
 
 兩則是同一家公司藥物發現路線上互補的兩塊，證據密度剛好相反：本則示範代理程式如何串接既有的化學資訊學工具，卻沒有公布任何一個評估數值；該則是一個可被那類平台串接的專用預測模型，附上八個重訓過的對照方法、32 組留出設定的完整分數與一份前瞻性濕實驗驗證。兩則並讀可以看出「工作流程示範」與「可回查的模型評估」是兩種不同的發布: [七個模型贏不過平均值：DeepMind CellGemma 解讀](2026-12-02-deepmind-cellgemma-perturbation-prediction.md)
+
+兩則是同一個代理平台上的前後兩步，本則在前：本則示範代理程式如何串接既有的化學資訊學工具，該則則是把一批新算出來的激酶預測資料做成該平台的 Science Skill、掛進 Structural Biology plugin。可並讀之處在於入口的可回查性 —— 本則至少能從官方頁面看到工具組成，該則公告三次指向的 Antigravity use-case 頁全頁未出現 Kinome 一詞: [候選激酶從 33 縮到 12：AlphaFold Kinome 解讀](2026-12-15-deepmind-alphafold-kinome-signaling-predictions.md)
 
 ## 實務的啟發
 

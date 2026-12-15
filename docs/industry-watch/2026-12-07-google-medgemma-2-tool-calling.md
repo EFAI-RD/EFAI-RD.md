@@ -27,6 +27,8 @@ related_articles:
     relation: "兩則是同一個問題的兩條相反解法：該則的 CVS Health 明言因為 API 無法完全支援，所以讓代理程式用點擊與輸入去操作既有醫療軟體；本則走的是另一端，把 FHIR 與 SQL 查詢做成模型的原生能力，前提是院內資料本來就有可呼叫的介面"
   - path: "2026-12-02-deepmind-cellgemma-perturbation-prediction.md"
     relation: "同一週同一家公司的兩個 Gemma 衍生開放權重模型，取用條件卻不同：該則以 Apache 2.0 釋出、Hugging Face 無取用閘門，本則的授權是 Health AI Developer Foundations Terms of Use。兩者的官方自我界定則一致，都寫明屬研究與開發起點、不得直接用於臨床決策"
+  - path: "2026-12-15-deepmind-alphafold-kinome-signaling-predictions.md"
+    relation: "同月同一家公司的兩則發布，都把模型往「被工具與代理程式使用」的方向推，但交付物相反：本則交付的是會呼叫工具的模型權重，該則交付的是一批算好的資料外加一個掛在代理平台上的 Skill"
 refs:
   news:
     title: "Introducing MedGemma 2: our most advanced open model for healthcare（Google 官方部落格，2026-12-03）"
@@ -214,6 +216,8 @@ model card 的影像評測表同時列出 MedGemma 2 的兩個尺寸、MedGemma 
 同一週、同一家公司的兩個 Gemma 衍生開放權重模型，取用條件卻不同：該則以 Apache 2.0 釋出、Hugging Face 無取用閘門，本則的授權是 Health AI Developer Foundations Terms of Use。兩者的官方自我界定則一致，都寫明屬研究與開發的起點、不得直接用於臨床診斷或病人照護決策。另一個可並讀之處是證據形態 —— 該則的 32 列基準表全部對照同一條經驗基線，本則的對照組是同尺寸的通用模型: [七個模型贏不過平均值：DeepMind CellGemma 解讀](2026-12-02-deepmind-cellgemma-perturbation-prediction.md)
 
 本則整理的是 Google 公告與 model card 的自報成績，文字問答與前一代 MedGemma 1.5 並列；該篇是第三方在釋出四天後的獨立稽核，改以同架構的 Gemma 4 為對照，4B 的 MedQA 差距 8.3 點如數複現，但 greedy decoding 下 thinking 準確率掉到 14.0%，26B-A4B 在 MedQA、MMLU medical、MedXpertQA 上都沒有贏過 Gemma 4: [MedGemma 2 對照自家基底：4B 增益通過汙染檢查，26B 消失](../ai-papers/2026-12-11-medgemma-2-base-model-contamination-audit.md)
+
+同月同一家公司的兩則發布，都把模型往「被工具與代理程式使用」的方向推，交付物卻相反：本則交付的是會自己產生 FHIR 與 SQL 查詢、呼叫外部工具的模型權重，該則交付的是一批已經算完的激酶預測資料，外加一個掛在代理平台上的 Skill。兩則並讀可以看出「把能力放進模型」與「把結果放進資料庫」是兩種不同的落地形狀，後者不需要使用者有推論資源: [候選激酶從 33 縮到 12：AlphaFold Kinome 解讀](2026-12-15-deepmind-alphafold-kinome-signaling-predictions.md)
 
 ## 實務的啟發
 
