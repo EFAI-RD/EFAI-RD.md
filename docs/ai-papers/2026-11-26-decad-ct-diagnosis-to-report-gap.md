@@ -193,6 +193,8 @@ DeCAD 讓 CT 報告模型在寫報告前先輸出陽性發現清單，CLASP 在�
 
 兩篇都讓 CT 報告模型在寫報告前先輸出發現判斷，並在 CT-RATE 上以 RadBERT 抽出的 18 類 macro-F1 評估；DeCAD 先列陽性發現清單、再依區域拆任務，該篇則對全部 18 類逐一回答 yes／no、對 yes 加權，並以視覺讀出器顯示報告追上了影像表徵: [CT 報告先逐項答有無再寫：報告 F1 追上影像讀出器](2026-12-01-decision-first-ct-report-perception-gap.md)
 
+本篇以 always-positive 基線提醒 macro-F1 在類別不平衡下會偏高；該篇改用另一位病人的報告與各系統自己的 permutation null 當下限，CT-RATE 上 11 個公開系統有 5 個的發現 macro-F1 不高於它，並另外評分肺葉位置與 2 mm 尺寸: [CT 報告生成：11 個模型有 5 個發現分數不高於別人的報告](2026-12-14-ct-report-wrong-patient-floor-location-size.md)
+
 ## 實務的啟發
 
 - **可借用的設計** — 想提升 CT 報告的發現涵蓋率時，「先輸出陽性發現清單、再以清單與影像為條件寫報告」只改訓練目標、不改架構，在本研究的六個模型上都提高了以標籤計的 macro-F1；成本主要是要從參考報告抽出清單。[(ref: main §3.1)](https://arxiv.org/html/2611.30458v1#S3.SS1) [(ref: main §4.2)](https://arxiv.org/html/2611.30458v1#S4.SS2)

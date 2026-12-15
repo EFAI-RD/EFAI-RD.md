@@ -1,6 +1,6 @@
 ---
 parent: AI Papers
-nav_order: 3
+nav_order: 4
 title: "胸部 CT 報告的自動指標：16 種對醫師判錯最高只到 τ 0.58"
 catalog_id: "arxiv:2612.10377"
 editors:
@@ -177,6 +177,8 @@ ReXVal 為六位放射科醫師臨床顯著錯誤的平均計數（200 對），
 CT 報告修訂規則庫以 CE-F1 與 GREEN 評估胸部 CT 報告的修訂效果；本篇顯示 GREEN 在胸部 CT 上與裁定錯誤數的一致性只有 0.126、對重大錯誤為 0.003，讀這類 GREEN 增減時需要一併考慮: [CT 報告修訂規則庫：有影像證據 CE-F1 多 11.5，只看草稿學不到](2026-11-25-ct-report-rulebank-independent-evidence.md)
 
 DLoss 以 GREEN 作為 3D CT 報告生成的主要比較指標之一；本篇在胸部 CT 報告上量到 GREEN 對 critical 錯誤數幾乎沒有一致性，且在內容相同的配對上平均報出 1.67 個錯誤: [DLoss：訓練時分開施壓該寫與不該寫的診斷詞，GREEN 多 4 分](2026-11-02-dloss-diagnostic-loss-ct-report-generation.md)
+
+本篇在醫師裁定的錯誤上檢驗包括 CT-FineBench 在內的報告指標；該篇補上量測這一面，關掉 FORA 的量測模組時 CT-FineBench 與 RadMatch 都幾乎不變，只有 linked-size F1 由 22.7 降到 17.8: [CT 報告生成：11 個模型有 5 個發現分數不高於別人的報告](2026-12-14-ct-report-wrong-patient-floor-location-size.md)
 
 ## 實務的啟發
 

@@ -1,6 +1,6 @@
 ---
 parent: AI Papers
-nav_order: 2
+nav_order: 3
 title: "MedGemma 2 對照自家基底：4B 增益通過汙染檢查，26B 消失"
 catalog_id: "arxiv:2612.12130"
 editors:
