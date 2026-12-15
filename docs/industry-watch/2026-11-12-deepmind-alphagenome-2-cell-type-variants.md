@@ -29,6 +29,8 @@ related_articles:
     relation: "同一家公司相隔一週的兩則發布，一則談健康 AI 該用哪些方法評估、門檻由各團隊自訂，一則是實際發布的模型與它所公布的評估範圍；並讀可以看出該框架所談的 accuracy／safety／usefulness 三個領域，在一則研究用模型的發布裡各自被交代到什麼程度"
   - path: "2026-12-02-deepmind-cellgemma-perturbation-prediction.md"
     relation: "同一家公司相隔十九天的兩個研究用生物模型，都把「條件」當成預測的主軸：本則把組織、細胞類型與細胞狀態當成輸入條件、一次預測一個條件，該則把族群平均反應當成先驗、只預測偏離平均的殘差。取用方式則剛好相反 —— 本則的商業用途仍為 private preview，該則直接以 Apache 2.0 釋出權重且無取用閘門"
+  - path: "2026-12-15-deepmind-alphafold-kinome-signaling-predictions.md"
+    relation: "同一家公司生物模型線上相鄰的兩層：該則接在本則的下游 —— 本則預測基因體序列如何被讀取，該則預測蛋白質被轉譯出來之後由誰開關；該則公告明寫 Antigravity 內的代理程式可把兩者與表現量、定位資料串在一起"
 refs:
   blog:
     title: "AlphaGenome 2: Deciphering how cells read DNA to better understand disease（Google DeepMind 官方部落格，2026-11-11）"
@@ -143,6 +145,8 @@ Google DeepMind 於 2026-11-11 發布 AlphaGenome 2，一個預測 DNA 序列及
 同一家公司相隔一週的兩則發布，一則談健康 AI 該用哪些方法評估、門檻由各團隊自訂，一則是實際發布的模型與它所公布的評估範圍；並讀可以看出該框架所談的 accuracy／safety／usefulness 三個領域，在一則研究用模型的發布裡各自被交代到什麼程度: [給了框架不給門檻：Google 健康 AI 評估三法十七維解讀](2026-11-05-google-health-ai-evaluation-framework.md)
 
 同一家公司相隔十九天的兩個研究用生物模型，都把「條件」當成預測的主軸：本則把組織、細胞類型與細胞狀態當成輸入條件、一次預測一個條件，該則把族群平均反應當成先驗、只預測偏離平均的殘差。取用方式則剛好相反 —— 本則的商業用途仍為 private preview，該則直接以 Apache 2.0 釋出權重且無取用閘門: [七個模型贏不過平均值：DeepMind CellGemma 解讀](2026-12-02-deepmind-cellgemma-perturbation-prediction.md)
+
+同一家公司生物模型線上相鄰的兩層，本則在上游：本則預測基因體序列如何被讀取、變異如何改變不同細胞類型中的調控，該則接在更下游 —— 蛋白質被轉譯出來之後由哪一個激酶開關。該則公告明寫 Antigravity 裡的代理程式可以把激酶預測與細胞表現量、定位資料以及 AlphaGenome 這類互補模型組合起來，兩則因此被官方自己寫成同一條工具鏈上的環節: [候選激酶從 33 縮到 12：AlphaFold Kinome 解讀](2026-12-15-deepmind-alphafold-kinome-signaling-predictions.md)
 
 ## 實務的啟發
 
