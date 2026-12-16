@@ -153,6 +153,8 @@ MAIRA-2 提出 RadFact，以 LLM 蘊含判斷分開評估文字與定位，是�
 
 CERA-Bench 在胸部 CT 報告上由放射科醫師逐一裁定錯誤與 critical／minor，重新檢驗本篇整理的多數指標：16 種最高 τ 0.58，GREEN 對 critical 錯誤數的一致性 0.003，且多數指標換個參考報告格式分數就變: [胸部 CT 報告的自動指標：16 種對醫師判錯最高只到 τ 0.58](../ai-papers/2026-12-11-cera-bench-chest-ct-report-metrics.md)
 
+本篇整理到 GREEN 為止、並指出各指標都在 ReXVal 上驗證；OCHRE 在 GREEN 的逐項分析上替發現加 normal／abnormal 標籤，以放射科醫師評分把異常發現的權重調成正常的 3 倍，並在六個不同來源的醫師基準上與 GREEN、CRIMSON 等比較: [OCHRE：報告評分給異常發現 3 倍權重，三個醫師基準都高於 GREEN](../ai-papers/2026-12-16-ochre-radiology-report-abnormal-weighting.md)
+
 ## 實務的啟發
 
 - **跨家族報分數** — 至少同時報一個字詞重疊、一個標籤或實體式、一個以模型數錯誤的指標，並寫清楚版本與實作（BLEU-n、CheXbert 相似度的定義、RadGraph 與 GREEN 的模型版本）；不同論文的同名分數不一定能直接相比。[(ref: radcliq Textual-based metrics)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10499844/) [(ref: rexrank §3.3)](https://arxiv.org/html/2411.15122v2#S3.SS3)

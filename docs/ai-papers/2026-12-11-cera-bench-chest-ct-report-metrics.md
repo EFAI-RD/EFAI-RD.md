@@ -1,6 +1,6 @@
 ---
 parent: AI Papers
-nav_order: 4
+nav_order: 5
 title: "胸部 CT 報告的自動指標：16 種對醫師判錯最高只到 τ 0.58"
 catalog_id: "arxiv:2612.10377"
 editors:
@@ -179,6 +179,8 @@ CT 報告修訂規則庫以 CE-F1 與 GREEN 評估胸部 CT 報告的修訂效�
 DLoss 以 GREEN 作為 3D CT 報告生成的主要比較指標之一；本篇在胸部 CT 報告上量到 GREEN 對 critical 錯誤數幾乎沒有一致性，且在內容相同的配對上平均報出 1.67 個錯誤: [DLoss：訓練時分開施壓該寫與不該寫的診斷詞，GREEN 多 4 分](2026-11-02-dloss-diagnostic-loss-ct-report-generation.md)
 
 本篇在醫師裁定的錯誤上檢驗包括 CT-FineBench 在內的報告指標；該篇補上量測這一面，關掉 FORA 的量測模組時 CT-FineBench 與 RadMatch 都幾乎不變，只有 linked-size F1 由 22.7 降到 17.8: [CT 報告生成：11 個模型有 5 個發現分數不高於別人的報告](2026-12-14-ct-report-wrong-patient-floor-location-size.md)
+
+本篇顯示 GREEN 在胸部 CT 上幾乎追不到 critical 錯誤；OCHRE 則保留 GREEN 的錯誤類別、改以放射科醫師評分校準正常與異常發現的計分權重，在 RaTE-Eval Task 2 的 CT 子集上 τ 由 0.32 升到 0.51，但沒有在本篇這類逐項裁定的 CT 錯誤上檢驗: [OCHRE：報告評分給異常發現 3 倍權重，三個醫師基準都高於 GREEN](2026-12-16-ochre-radiology-report-abnormal-weighting.md)
 
 ## 實務的啟發
 
