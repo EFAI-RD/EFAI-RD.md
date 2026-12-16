@@ -1,6 +1,6 @@
 ---
 parent: Industry Watch
-nav_order: 5
+nav_exclude: true
 title: "數位策略交給設備商寫：Siemens 與 KVSW 十年影像夥伴關係拆解"
 category: industry-watch
 date: 2026-12-09
@@ -27,6 +27,8 @@ related_articles:
     relation: "本則合約要把放射科流程變成「可量測、可主動管理」，而該則的營運助理正是這種管理要跑在上面的工具層；一邊是十年的契約載體，一邊是介面"
   - path: "2026-11-30-siemens-synion-imaging-intelligence.md"
     relation: "該則的影像智能是隨軟體版本發行、且只落在特定機種上，本則則是用十年合約把六個院區的機隊收斂到同一組平台上，決定了那些版本到不到得了機台前"
+  - path: "2026-12-16-siemens-healthineers-spin-off-brand-transition.md"
+    relation: "本則的十年設備合約簽於該則公告的兩天前，合約相對人寫的是「Siemens Healthineers」，而該則揭露的 36 個月品牌授權期與 20 年零件尾期，決定了這份十年合約在履約中途會看到什麼名字"
 refs:
   pr:
     title: "Strategic Technology Partnership between Klinikverbund Südwest and Siemens Healthineers to improve care and competitiveness（Siemens Healthineers 官方新聞稿，2026-12-08，發稿地 Erlangen, Germany）"
@@ -138,6 +140,7 @@ Siemens Healthineers 在 2026-12-08 宣布與 Klinikverbund Südwest 簽訂一�
 
 該則的影像智能是隨軟體版本發行、且只落在特定機種上，本則則是用十年合約把六個院區的機隊收斂到同一組平台上，決定了那些版本到不到得了機台前: [不是新機種是軟體版本：Siemens Synion 影像智能上市前搶先看](2026-11-30-siemens-synion-imaging-intelligence.md)
 
+本則的十年設備合約簽於該則公告的兩天前，合約相對人寫的是「Siemens Healthineers」，而該則揭露的 36 個月品牌授權期與 20 年零件尾期，決定了這份十年合約在履約中途會看到什麼名字: [換名三年、零件掛二十年：Siemens Healthineers 分拆解剖](2026-12-16-siemens-healthineers-spin-off-brand-transition.md)
 ## 實務的啟發
 
 - **長約要先問服務組合變動怎麼辦。** 本則最實際的教訓來自 Leonberg：院區的角色可能在合約期內改變。簽十年設備與服務合約時，值得先把院區改制、服務線關閉或合併時的設備移轉、減量與終止條款寫清楚，而不是等事情發生再談。
