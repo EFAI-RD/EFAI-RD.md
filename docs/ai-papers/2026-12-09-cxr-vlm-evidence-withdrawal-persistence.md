@@ -1,6 +1,6 @@
 ---
 parent: AI Papers
-nav_order: 5
+nav_exclude: true
 title: "撤回錯誤轉診單後，胸片 VLM 失誤仍比只看影像多 8–53 點"
 catalog_id: "arxiv:2612.11284"
 editors:
@@ -125,6 +125,8 @@ evidence_reviewed: true
 轉診文字研究把臨床線索與「忽略文字」指令放進同一個 prompt，量到文字能改變 MRI 判讀；本篇則在模型已經依錯誤轉診單作答之後才撤回它，量到撤回並不能讓胸片判讀回到只看影像時的答案: [轉診單一句話就改變 MRI 判讀，叫模型忽略只有一個做得到](2026-10-28-referral-text-overrides-mri-mllm-glioma-abscess.md)
 
 CT 標頭研究發現作答後才送到的錯誤 metadata 會推翻正確判斷；本篇看的是相反方向的第二輪，作答後送到的撤回聲明多半推不回原本答案，而且留在對話中的模型自己的回答就足以維持失誤: [CT 品管 VLM：同一個錯誤標頭，晚一輪送到就推翻正確判斷](2026-11-19-ct-dicom-header-order-vlm-qc.md)
+
+撤回研究看的是錯誤資訊被明確撤回後能否回到只看影像的答案；RadRipple 看的是放射科醫師的更正被接受之後，能否一路傳到 Recommendations 與後續文件，結果在建議段有 35–51% 沒跟著改，錯誤更正也幾乎一樣被傳下去: [胸片 VLM 接受醫師更正，建議段卻有 35–51% 沒跟著改](2026-12-16-radripple-cxr-correction-propagation.md)
 
 ## 實務的啟發
 
