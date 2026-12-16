@@ -1,6 +1,6 @@
 ---
 parent: Industry Watch
-nav_order: 3
+nav_order: 4
 title: "首批就挑複雜病例：Siemens Accela 取得 CE 標章解讀"
 category: industry-watch
 date: 2026-12-11
@@ -27,6 +27,8 @@ related_articles:
     relation: "兩則都停在「歐洲可售、美國待審」這個同樣的法規位置，但走到的臨床階段不同：該則仍只有假體測試數據，本則已有具名醫院的實際治療"
   - path: "2026-10-15-ge-healthcare-mgb-genai-radiation-therapy.md"
     relation: "同屬放射治療、同樣以具名醫學中心背書，但交付物的成熟度相差一整段：該則的合作在公告時還沒有產品，本則的合作機構已經在用這台機器治療病人"
+  - path: "2026-12-16-siemens-healthineers-spin-off-brand-transition.md"
+    relation: "本則追的是 Accela 註腳裡「510(k) pending」等法規狀態的逐字變化，該則則顯示同一批掛著 Siemens 字樣的機器另有一條品牌時鐘，而分拆的品牌協議第 16.2 條正是為了法規延誤而免費延長授權期"
 refs:
   pr:
     title: "Siemens Healthineers：Accela Radiotherapy Solution Receives CE Marking, First Patients Treated at Maastro and University Hospital Zurich（官方新聞稿，2026-12-09）"
@@ -130,6 +132,7 @@ Siemens Healthineers 於 2026-12-09 公告，其 Accela 放射治療系統已取
 
 同屬放射治療、同樣以具名醫學中心背書，但交付物的成熟度相差一整段：該則的合作在公告時還沒有產品，本則的合作機構已經在用這台機器治療病人: [合作先行、產品未到：GE 與 MGB 放療生成式 AI 一探究竟](2026-10-15-ge-healthcare-mgb-genai-radiation-therapy.md)
 
+本則追的是 Accela 註腳裡「510(k) pending」等法規狀態的逐字變化，該則則顯示同一批掛著 Siemens 字樣的機器另有一條品牌時鐘，而分拆的品牌協議第 16.2 條正是為了法規延誤而免費延長授權期: [換名三年、零件掛二十年：Siemens Healthineers 分拆解剖](2026-12-16-siemens-healthineers-spin-off-brand-transition.md)
 ## 實務的啟發
 
 - **把註腳列進設備評估的固定欄位。** 本則最具決定性的變化寫在註腳，不在標題也不在正文。評估同一台設備時，把「本次公告的法規註腳逐字抄錄」當成固定欄位，才看得出兩次公告之間到底變了什麼。
