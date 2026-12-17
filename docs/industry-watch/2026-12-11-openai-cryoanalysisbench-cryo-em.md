@@ -1,6 +1,6 @@
 ---
 parent: Industry Watch
-nav_order: 5
+nav_exclude: true
 title: "自己寫軟體反而快：OpenAI CryoAnalysisBench 解析"
 category: industry-watch
 date: 2026-12-11
