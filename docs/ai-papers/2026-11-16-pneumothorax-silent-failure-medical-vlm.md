@@ -186,6 +186,8 @@ ModaLens 以交換影像與 yes/no logit margin 量測 MedGemma 在有報告時�
 
 本篇在胸片上以 yes／no 問答逐徵象找出氣胸被整個漏掉；CT VLM 配對插入稽核把同樣的問法搬到 3D CT，並加上同位置、同雜訊的假編輯對照，發現只加雜訊的 sham 就能讓 MedGemma 1.5 在氣胸題上看起來有反應: [在 CT 裡插入肺結節：七個 VLM 有四個反應不比假編輯大](2026-12-02-ct-vlm-paired-nodule-insertion-audit.md)
 
+本篇在胸片是非題上發現兩個模型對氣胸陽性一律答「沒有」；頭部 CT 出血稽核在自由報告上把同類失效拆成寫明沒有的 denial-type 與完全沒提的 omission-type，MedGemma 2 的漏報幾乎都是前者，而同一模型的 Yes 機率仍能救回部分漏報: [頭部 CT 的 VLM 報告漏掉 34–96% 出血，Yes 機率能救回部分](2026-12-17-head-ct-vlm-hemorrhage-underreporting.md)
+
 ## 實務的啟發
 
 1. **評估醫療 VLM 時，逐徵象報 recall 與 specificity。** 作者的主要建議是在平衡的病例上逐一列出每個徵象的表現；Table 2 顯示，整體分數無法區分「每個徵象都普通」和「某個徵象完全為零」。[(ref: main §6)](https://arxiv.org/html/2611.14975v1#S6)

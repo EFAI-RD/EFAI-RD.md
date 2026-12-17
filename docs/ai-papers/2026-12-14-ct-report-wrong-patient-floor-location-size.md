@@ -1,6 +1,6 @@
 ---
 parent: AI Papers
-nav_order: 4
+nav_order: 5
 title: "CT 報告生成：11 個模型有 5 個發現分數不高於別人的報告"
 catalog_id: "arxiv:2612.18892"
 editors:
