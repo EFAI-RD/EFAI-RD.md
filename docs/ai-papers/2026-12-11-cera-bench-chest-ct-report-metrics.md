@@ -180,6 +180,8 @@ DLoss 以 GREEN 作為 3D CT 報告生成的主要比較指標之一；本篇在
 
 本篇在醫師裁定的錯誤上檢驗包括 CT-FineBench 在內的報告指標；該篇補上量測這一面，關掉 FORA 的量測模組時 CT-FineBench 與 RadMatch 都幾乎不變，只有 linked-size F1 由 22.7 降到 17.8: [CT 報告生成：11 個模型有 5 個發現分數不高於別人的報告](2026-12-14-ct-report-wrong-patient-floor-location-size.md)
 
+本篇顯示 GREEN 在胸部 CT 上幾乎追不到 critical 錯誤；OCHRE 則保留 GREEN 的錯誤類別、改以放射科醫師評分校準正常與異常發現的計分權重，在 RaTE-Eval Task 2 的 CT 子集上 τ 由 0.32 升到 0.51，但沒有在本篇這類逐項裁定的 CT 錯誤上檢驗: [OCHRE：報告評分給異常發現 3 倍權重，三個醫師基準都高於 GREEN](2026-12-16-ochre-radiology-report-abnormal-weighting.md)
+
 ## 實務的啟發
 
 - **報告指標要分開報 critical 錯誤** — 本研究中多數指標的總體一致性掩蓋了它們對重大錯誤更不敏感；作者建議評估胸部 CT 報告生成器時，同時報告與 critical 錯誤的一致性。這是可直接借用的報告方式，不需要採用 CERA-4B 也能做。
