@@ -1,6 +1,6 @@
 ---
 parent: Industry Watch
-nav_order: 3
+nav_order: 4
 title: "聲音與影片直接進模型：GPT-6.3 Astra 系統卡解剖"
 category: industry-watch
 date: 2026-12-14
@@ -26,6 +26,8 @@ related_articles:
     relation: "該則的主角正是本則比較表上唯二贏過 GPT-6.3 Astra 的型號：Claude Fable 5.2 在 AA Intelligence Index 與 FrontierCode-AA 兩列分別以 64.8 對 64.0、48.8% 對 48.4% 領先，而兩則同樣把最受限的能力掛在最難取得的型號上"
   - path: "2026-11-24-openai-medchembench-medicinal-chemistry.md"
     relation: "同一家公司量 Astra 系列醫學能力的兩種作法：該則為獨立發布的 99 題醫藥化學評測、附論文與信賴區間，本則的兩項健康評測則壓縮成系統卡裡的兩張表，且是全篇唯一談到臨床的地方"
+  - path: "2026-12-17-openai-skydive-desktop-computer-use.md"
+    relation: "同一家公司三天內的兩次發布，驅動的型號不同（本則為 GPT-6.3 Astra、該則為 GPT-6.1 Terra），但揭露的形狀一樣：產品公告整頁沒有任何臨床字樣，健康評測的數字全部只存在於系統卡，而兩張系統卡都有一項長度校正後的健康分數低於自家前一代"
 refs:
   main:
     title: "Introducing GPT‑6.3 Astra（OpenAI 官方公告；頁面本身未標示發布日期）"
@@ -185,6 +187,8 @@ OpenAI 在 2026-12-11 發布 GPT-6.3 Astra。公告把它定位為跨 coding、v
 該則的主角正是本則比較表上唯二贏過 GPT-6.3 Astra 的型號：Claude Fable 5.2 在 AA Intelligence Index 與 FrontierCode-AA 兩列分別以 64.8 對 64.0、48.8% 對 48.4% 領先，而兩則同樣把最受限的能力掛在最難取得的型號上: [要先過審核才拿得到生醫能力：Fable 與 Mythos 5.2 一探究竟](2026-11-10-anthropic-claude-fable-mythos-5-2-launch.md)
 
 同一家公司量 Astra 系列醫學能力的兩種作法：該則為獨立發布的 99 題醫藥化學評測、附論文與信賴區間，本則的兩項健康評測則壓縮成系統卡裡的兩張表，且是全篇唯一談到臨床的地方: [分子讀得準、化合物選不準：OpenAI MedChemBench 解析](2026-11-24-openai-medchembench-medicinal-chemistry.md)
+
+同一家公司三天內的兩次發布，驅動的型號不同（本則為 GPT-6.3 Astra、該則為 GPT-6.1 Terra），但揭露的形狀一樣：產品公告整頁沒有任何臨床字樣，健康評測的數字全部只存在於系統卡，而兩張系統卡都有一項長度校正後的健康分數低於自家前一代: [換的是介面不是模型：OpenAI Skydive 桌面代理解析](2026-12-17-openai-skydive-desktop-computer-use.md)
 
 ## 實務的啟發
 

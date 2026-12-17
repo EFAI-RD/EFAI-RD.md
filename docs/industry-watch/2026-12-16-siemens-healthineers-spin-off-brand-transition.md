@@ -1,6 +1,6 @@
 ---
 parent: Industry Watch
-nav_order: 1
+nav_order: 2
 title: "換名三年、零件掛二十年：Siemens Healthineers 分拆解剖"
 category: industry-watch
 date: 2026-12-16
