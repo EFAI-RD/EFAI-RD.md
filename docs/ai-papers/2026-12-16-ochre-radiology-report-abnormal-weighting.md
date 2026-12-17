@@ -1,6 +1,6 @@
 ---
 parent: AI Papers
-nav_order: 1
+nav_order: 2
 title: "OCHRE：報告評分給異常發現 3 倍權重，三個醫師基準都高於 GREEN"
 catalog_id: "arxiv:2612.18376"
 editors:
