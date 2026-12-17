@@ -1,6 +1,6 @@
 ---
 parent: AI Papers
-nav_order: 5
+nav_exclude: true
 title: "MedGemma 2 對照自家基底：4B 增益通過汙染檢查，26B 消失"
 catalog_id: "arxiv:2612.12130"
 editors:
@@ -180,6 +180,8 @@ card 取樣的上限為 16,384（on）與 4,096（off）；greedy 為 8,192 與 
 本篇把 MedGemma 1.5 4B 當作不屬於受控比較的參考點，以同一個 prompt 重跑時 MedQA 三個 seed 平均 65.6%，比其 card 的 69.1% 低 3.5 點、PubMedQA 低 10.0 點，補上技術報告數字在第三方 prompt 下的落差: [MedGemma 1.5：4B 吃下 3D 影像與全切片，代價一併公開](2026-09-16-medgemma-1-5.md)
 
 該文從文獻層級指出醫療 LLM 評估平均落後模型發布約 18 個月；本篇在 MedGemma 2 釋出後四天就完成預先設定假設的獨立稽核，並示範只要開放權重的領域模型與其基底模型同時可得，「對照自家基底」這個設計就能由第三方執行: [醫療 LLM 研究愈來愈嚴謹，評到的模型卻愈來愈舊](2026-09-17-medical-llm-evaluation-gap.md)
+
+本篇只以英文選擇題檢查 MedGemma 2 的文字增益；頭部 CT 出血稽核在影像上測同樣的 26B 與 E4B，自由報告在 CQ500 只報出 46.3% 與 4.4% 的顱內出血，漏報幾乎都寫明沒有出血: [頭部 CT 的 VLM 報告漏掉 34–96% 出血，Yes 機率能救回部分](2026-12-17-head-ct-vlm-hemorrhage-underreporting.md)
 
 ## 實務的啟發
 
