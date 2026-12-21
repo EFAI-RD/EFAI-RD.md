@@ -143,6 +143,8 @@ CARE-MVLM 在乳房攝影上抹掉病灶、以隨機區域的同等編輯作對�
 
 本篇以插入結節檢查 VLM 的分數是否隨影像改變；該篇在報告層級以另一位病人的報告當下限，CT-RATE 上 CT-CHAT 與 MedGemma 1.5 4B 的發現 macro-F1（17.3、17.8）不高於該下限（19.0），NV-Reason-CT 最高（60.0）但不寫數字尺寸: [CT 報告生成：11 個模型有 5 個發現分數不高於別人的報告](2026-12-14-ct-report-wrong-patient-floor-location-size.md)
 
+本篇以修改影像檢查 3D VLM 的分數是否跟著變；LesionCompass 以只差在位置的問題測同一批模型中的 M3D-LaMed、Med3DVLM 與 NV-Reason-CT，前兩者連單一大病灶的入門題都在隨機水準，NV-Reason-CT 通過入門題但答不出病灶在區域中的相對位置: [病灶位置寫進 CT 分割提示，四個可用模型有三個反而變差](2026-12-21-lesioncompass-ct-location-prompt-grounding.md)
+
 ## 實務的啟發
 
 - **報告一致性的分數不能當成「看得到病灶」的證據** — 本研究中 CT-CHAT 在訓練領域 CT-RATE 的 AUC 約 0.7，結節移除後仍不變。若要以 CT VLM 回答特定發現，可借用論文的作法：在同一份掃描上插入或移除該發現，看分數是否跟著動。這是一個可借用的量測方法，不是臨床驗證；論文只測了七個公開模型與三種發現。

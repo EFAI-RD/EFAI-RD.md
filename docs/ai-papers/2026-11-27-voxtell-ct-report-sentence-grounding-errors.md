@@ -145,6 +145,8 @@ LesionAgent 把 VoxTell 當成以文字提示提出候選病灶的工具，再�
 
 ClassTell 出自 VoxTell 的同一團隊，沿用其文字提示分割路徑再加上發現分類：先分割結構、在周圍窗格計分，並以整個窗格計分降低分割失誤的影響，對應本篇量到的範圍偏差與小病灶漏失: [CT 發現先分割結構再看：只用公開資料，AUROC 82.4 勝 77.4](2026-12-03-classtell-text-promptable-ct-finding-window.md)
 
+本篇以刪除位置詞的對照發現 VoxTell 的命中率對位置詞依賴很大；LesionCompass 用只差在位置的模板提示測六個文字提示分割模型，VoxTell 是其中唯一零樣本就從位置受益的，但只在體積內有多顆病灶時才受益: [病灶位置寫進 CT 分割提示，四個可用模型有三個反而變差](2026-12-21-lesioncompass-ct-location-prompt-grounding.md)
+
 ## 實務的啟發
 
 - **可借用的量測方法** — 評估以報告句為提示的分割模型時，除了命中率與 Dice，加上「逐發現的錯誤分類（empty／swapped／partial／wrong side／elsewhere）」與「刪除位置詞、只給類別名稱」兩個同模型對照，能分出模型是不會讀位置、還是讀得懂但範圍估錯。這套對照不需重新訓練。[(ref: main §2.3)](https://arxiv.org/html/2611.33958v1#S2.SS3) [(ref: main §2.4)](https://arxiv.org/html/2611.33958v1#S2.SS4)
