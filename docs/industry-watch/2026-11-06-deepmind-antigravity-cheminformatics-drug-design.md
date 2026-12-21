@@ -19,6 +19,8 @@ source:
   event_date: "2026-11-03"
   official_url: "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/"
 related_articles:
+  - path: "2026-12-21-deepmind-antigravity-literature-curation-citation-check.md"
+    relation: "同一個代理工作台的兩個插件，接的東西不同：本則串的是化學資料庫與計算工具，該則串的是論文全文、補充檔與書目資料庫，而該則首度公布了可核對的成績數字"
   - path: "2026-10-29-deepmind-antigravity-antimicrobial-peptide-walkthrough.md"
     relation: "同一產品線相隔十九天的第二篇科學示範，而兩則的證據缺口換了位置沒有補上 —— 該則的加速宣稱只寫在網頁中繼資料裡、正文沒量過時間，本則把「一小時」寫進了正文第二段，量測方式、樣本數與基準流程仍然三項皆無"
   - path: "2026-10-28-anthropic-drug-development-case-studies.md"
@@ -199,6 +201,8 @@ Google DeepMind 在 2026-11-03 發表 Antigravity 的 `Cheminformatics Skills`�
 兩則是同一家公司藥物發現路線上互補的兩塊，證據密度剛好相反：本則示範代理程式如何串接既有的化學資訊學工具，卻沒有公布任何一個評估數值；該則是一個可被那類平台串接的專用預測模型，附上八個重訓過的對照方法、32 組留出設定的完整分數與一份前瞻性濕實驗驗證。兩則並讀可以看出「工作流程示範」與「可回查的模型評估」是兩種不同的發布: [七個模型贏不過平均值：DeepMind CellGemma 解讀](2026-12-02-deepmind-cellgemma-perturbation-prediction.md)
 
 兩則是同一個代理平台上的前後兩步，本則在前：本則示範代理程式如何串接既有的化學資訊學工具，該則則是把一批新算出來的激酶預測資料做成該平台的 Science Skill、掛進 Structural Biology plugin。可並讀之處在於入口的可回查性 —— 本則至少能從官方頁面看到工具組成，該則公告三次指向的 Antigravity use-case 頁全頁未出現 Kinome 一詞: [候選激酶從 33 縮到 12：AlphaFold Kinome 解讀](2026-12-15-deepmind-alphafold-kinome-signaling-predictions.md)
+
+同一個代理工作台的兩個插件，接的東西不同：本則串的是 RDKit、ChEMBL 這類化學資料庫與計算工具，該則串的是論文全文、補充檔與 CrossRef／OpenAlex 這類書目資料庫。兩則並讀也看得出同一條產品線的揭露密度變了 —— 本則的示範沒有任何評測數值，該則則給出 0.65 F1、每篇成本與引用檢查的 precision／recall: [每個數字都點得回原頁：Antigravity 文獻技能解密](2026-12-21-deepmind-antigravity-literature-curation-citation-check.md)
 
 ## 實務的啟發
 
