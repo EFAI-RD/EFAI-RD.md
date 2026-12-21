@@ -25,6 +25,8 @@ related_articles:
     relation: "兩則都是大廠公布自己支持了哪些單位：該則是五個醫療落地合作，本則是擴大到基金會與研究機構的免費額度計畫。兩則並讀可以看出把公告的名單逐條點清，是閱讀這類發布最基本也最有用的一個動作"
   - path: "2026-10-29-deepmind-antigravity-antimicrobial-peptide-walkthrough.md"
     relation: "該則的三種加速說法分屬三個官方位置、沒有一個附得出絕對數值，本則的「數月變數小時」與「數週變數小時」是同一種寫法，差別在本則連被加速的工作是哪一項都沒有指明"
+  - path: "2026-12-18-anthropic-claude-conjectures-biology-catalog.md"
+    relation: "同一家公司同一條科學線上的兩步，付出的東西不同：本則給的是運算額度與模型取用資格，該則在額度之外再加上現金並把「要研究什麼」一併給出去，補助對象從「有題目缺資源的實驗室」變成「願意接公司題目的實驗室」"
 refs:
   main:
     title: "Anthropic：AI for Science expands to foundations and research institutions（官方公告，2026-10-28）"
@@ -170,6 +172,8 @@ Anthropic 在 2026-10-28 宣布把 AI for Science 計畫從個別研究者擴大
 該則的三種加速說法分屬三個官方位置、沒有一個附得出絕對數值；本則的「數月變數小時」與「數週變數小時」是同一種寫法，差別在本則連被加速的工作是哪一項都沒有指明。兩則並讀可以看出相對倍數在缺少分母時，不論出現在效益側或成本側都同樣無法使用: [代理程式從資料庫走到實驗計畫：DeepMind 抗菌胜肽解剖](2026-10-29-deepmind-antigravity-antimicrobial-peptide-walkthrough.md)
 
 同一家公司、同一個取用落差的兩次出現：本則發現決定生物與化學研究者能用到哪一級模型的限制寫在兩個月前的另一頁，該則的落差完全相同 —— 生醫評測的數字掛在 Mythos 5.2 名下，而它的取用條件寫在 2026-09-17 的 Life Sciences Verification Program 頁，公告本身只寫了一句可以申請: [要先過審核才拿得到生醫能力：Fable 與 Mythos 5.2 一探究竟](2026-11-10-anthropic-claude-fable-mythos-5-2-launch.md)
+
+同一家公司同一條科學線上的兩步，付出的東西不同：本則給的是運算額度與模型取用資格，由研究機構自己決定拿去做什麼；該則在額度之外再加上現金，而且第一次把「要研究什麼」也一併給出去，補助對象從「有題目缺資源的實驗室」變成「願意接公司題目的實驗室」，而額度仍與 Claude Enterprise 或 Team 方案綁定: [發的是題目不是模型：Claude Conjectures 拆解](2026-12-18-anthropic-claude-conjectures-biology-catalog.md)
 
 ## 實務的啟發
 

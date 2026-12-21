@@ -1,6 +1,6 @@
 ---
 parent: Industry Watch
-nav_order: 3
+nav_order: 4
 title: "候選激酶從 33 縮到 12：AlphaFold Kinome 解讀"
 category: industry-watch
 date: 2026-12-15
