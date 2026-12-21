@@ -34,6 +34,8 @@ related_articles:
     relation: "同一週、同一家公司的兩個 Gemma 衍生開放權重模型，取用條件卻不同：本則以 Apache 2.0 釋出、Hugging Face 無取用閘門，該則的授權是 Health AI Developer Foundations Terms of Use。兩者的官方自我界定則一致，都寫明屬研究與開發的起點、不得直接用於臨床診斷或病人照護決策。另一個可並讀之處是證據形態 —— 本則的 32 列基準表全部對照同一條經驗基線，該則的對照組是同尺寸的通用模型 Gemma 4"
   - path: "2026-12-11-openai-cryoanalysisbench-cryo-em.md"
     relation: "同期兩家大廠的生物題材發布，在可被外部檢驗的程度上剛好相反：本則釋出 Apache 2.0 權重、訓練與評估資料逐一列出 GEO accession，外部可重跑；該則連被當成答案的沉積結構都沒有給 EMDB 或 PDB 編號，題庫與代理程式自寫的處理程式亦未釋出。並讀可以看出宣稱強度與可複現性在同一段時間裡並不同步"
+  - path: "2026-12-18-anthropic-claude-conjectures-biology-catalog.md"
+    relation: "兩則都把大規模生物預測交到實驗室手上，交付物的形狀卻不同：本則交付可下載的開放權重模型與一輪自做的前瞻濕實驗驗證，該則交付的是附證據段落與文獻引用的 270 則候選清單，驗證明文留給外部實驗室"
 refs:
   launch:
     title: "CellGemma: Predicting cell responses to help accelerate cancer research（Google 官方部落格，2026-12-01）"
@@ -208,6 +210,8 @@ CAR T 細胞療法在血液腫瘤已改變治療，但在實體腫瘤遇到的�
 同一週、同一家公司的兩個 Gemma 衍生開放權重模型，取用條件卻不同：本則以 Apache 2.0 釋出、Hugging Face 無取用閘門，該則的授權是 Health AI Developer Foundations Terms of Use。兩者的官方自我界定則一致，都寫明屬研究與開發的起點、不得直接用於臨床診斷或病人照護決策。另一個可並讀之處是證據形態 —— 本則的 32 列基準表全部對照同一條經驗基線，該則的對照組是同尺寸的通用模型 Gemma 4: [從判讀影像轉向呼叫工具：Google MedGemma 2 解析](2026-12-07-google-medgemma-2-tool-calling.md)
 
 同期兩家大廠的生物題材發布，在可被外部檢驗的程度上剛好相反：本則釋出 Apache 2.0 權重、訓練與評估資料逐一列出 GEO accession，外部可重跑；該則連被當成答案的沉積結構都沒有給 EMDB 或 PDB 編號，題庫與代理程式自寫的處理程式亦未釋出。並讀可以看出宣稱強度與可複現性在同一段時間裡並不同步: [自己寫軟體反而快：OpenAI CryoAnalysisBench 解析](2026-12-11-openai-cryoanalysisbench-cryo-em.md)
+
+兩則都把大規模生物預測交到實驗室手上，交付物的形狀卻不同：本則交付的是可下載的開放權重模型與一輪由開發方自做的前瞻濕實驗驗證；該則交付的是已經寫成文字、附證據段落與既有文獻引用的 270 則候選清單，驗證工作明文留給外部實驗室，公司只先做了四則。兩者對照可以看出「把預測能力交出去」與「把預測結果交出去」是兩種不同的外部化方式: [發的是題目不是模型：Claude Conjectures 拆解](2026-12-18-anthropic-claude-conjectures-biology-catalog.md)
 
 ## 實務的啟發
 

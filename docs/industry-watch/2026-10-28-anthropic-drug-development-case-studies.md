@@ -41,6 +41,8 @@ related_articles:
     relation: "兩則是前沿模型供應商相隔七天發布的藥物開發成果，可回查的深度不同：本則同日釋出六份技術報告，公告裡的數字能逐項對照回原始報告；該則以工作流程示範為主，代理程式側未公布模型指標。兩則並讀可以看出「廠商自報」在證據密度上的落差"
   - path: "2026-11-24-openai-medchembench-medicinal-chemistry.md"
     relation: "兩則都把藥物開發當成前沿模型的主戰場，但量的東西不同：本則數的是六個合作組織實際做出的成果，該則量的是模型在已完成的歷史藥物專案上答得多像"
+  - path: "2026-12-18-anthropic-claude-conjectures-biology-catalog.md"
+    relation: "兩則都在講同一家公司的生命科學成果，舉證方向卻相反：本則是既有藥廠與研究組織使用 Claude 之後的案例回顧，該則是公司自家團隊先產出假說再外包驗證，並把分母與未排除的替代解釋寫在條目頁上"
 refs:
   pr:
     title: "Anthropic：Early progress on accelerating drug development with Claude（官方公告；六段案例詳述為同頁可展開面板）"
@@ -180,6 +182,8 @@ BigHat 這一案把 Claude 接在抗體先導優化（lead optimization）的設
 兩則都是同一家公司的生命科學成果，而最關鍵的限定條件都不在正文：本則的樣本數與成功標準訂定時點藏在要點開的面板裡，該則判定 AAV capsid「預測準確」的門檻（兩個模型任一達 Cα RMSD 3 Å 以內）與被寫進提示詞的前人初始化方法，都只寫在第三條註腳: [要先過審核才拿得到生醫能力：Fable 與 Mythos 5.2 一探究竟](2026-11-10-anthropic-claude-fable-mythos-5-2-launch.md)
 
 兩則都把藥物開發當成前沿模型的主戰場，但量的東西不同：本則數的是六個合作組織實際做出的成果，該則量的是模型在已完成的歷史藥物專案上答得多像: [分子讀得準、化合物選不準：OpenAI MedChemBench 解析](2026-11-24-openai-medchembench-medicinal-chemistry.md)
+
+兩則都在講同一家公司的生命科學成果，舉證方向卻相反：本則是既有藥廠與研究組織使用 Claude 之後的案例回顧，樣本數與六段利益揭露藏在同頁要點開的面板裡；該則是公司自家團隊先產出假說、再把驗證外包給外部實驗室，而且把分母與未排除的替代解釋寫在條目頁的圖說上。兩則並讀可以看出該公司從「展示別人用得好」轉向「自己出題並付錢請人驗證」的路徑: [發的是題目不是模型：Claude Conjectures 拆解](2026-12-18-anthropic-claude-conjectures-biology-catalog.md)
 
 ## 實務的啟發
 
