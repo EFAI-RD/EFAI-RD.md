@@ -181,6 +181,8 @@ pp：影像面積的百分點。[(ref: main Table 3)](https://arxiv.org/html/261
 
 本篇發現 2D 基準的文字增益主要來自 caption 洩漏的範圍詞；LesionCompass 反過來把 3D CT 提示設計成恰好指到目標、讓忽略位置的模型被扣分，發現多數現成模型寫明位置後並沒有變好: [病灶位置寫進 CT 分割提示，四個可用模型有三個反而變差](2026-12-21-lesioncompass-ct-location-prompt-grounding.md)
 
+本篇以刪改文字提示發現 2D 基準的增益主要來自洩漏的範圍詞；MedAbsent 使用 BUSI、Kvasir-SEG 等部分相同的資料集，改在目標不存在時給提示，顯示只在目標存在的影像上評估會漏掉另一種失效: [問不存在的病灶，文字提示分割模型 32–90% 仍畫出遮罩](2026-12-21-medabsent-legate-absent-target-segmentation.md)
+
 ## 實務的啟發
 
 1. **評估吃文字的分割或 VLM 模型時，固定報三種 caption 的分數。** empty、mismatched、matched 三組加上 prior share，以及模板 caption 各屬性的 sufficiency／necessity，是作者的第 2 項建議；這組對照不需要新資料，就能分出「描述影像」與「給了答案的大小」。[(ref: main §6.2)](https://arxiv.org/html/2611.13970v1#S6.SS2)

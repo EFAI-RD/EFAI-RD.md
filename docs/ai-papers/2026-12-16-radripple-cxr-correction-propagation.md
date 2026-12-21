@@ -1,6 +1,6 @@
 ---
 parent: AI Papers
-nav_order: 3
+nav_order: 4
 title: "胸片 VLM 接受醫師更正，建議段卻有 35–51% 沒跟著改"
 catalog_id: "arxiv:2612.17921"
 editors:
