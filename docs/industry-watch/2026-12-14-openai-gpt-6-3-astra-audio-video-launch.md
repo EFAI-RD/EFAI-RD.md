@@ -1,6 +1,6 @@
 ---
 parent: Industry Watch
-nav_order: 5
+nav_exclude: true
 title: "聲音與影片直接進模型：GPT-6.3 Astra 系統卡解剖"
 category: industry-watch
 date: 2026-12-14

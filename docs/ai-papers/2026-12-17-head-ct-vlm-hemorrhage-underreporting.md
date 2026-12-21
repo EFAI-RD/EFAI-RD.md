@@ -1,6 +1,6 @@
 ---
 parent: AI Papers
-nav_order: 1
+nav_order: 2
 title: "頭部 CT 的 VLM 報告漏掉 34–96% 出血，Yes 機率能救回部分"
 catalog_id: "arxiv:2612.26134"
 editors:

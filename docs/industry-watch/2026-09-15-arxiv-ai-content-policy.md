@@ -16,6 +16,8 @@ source:
   event_date: "2026-05-15"
   official_url: "https://info.arxiv.org/help/moderation/index.html"
 related_articles:
+  - path: "2026-12-21-deepmind-antigravity-literature-curation-citation-check.md"
+    relation: "本則寫的是平台端的罰則，該則寫的是投稿前的檢查工具；該工具官方自報的引用存在性召回率只有 70.1%，恰好說明為什麼罰則與工具必須並存"
   - path: "../ai-basics/multi-agent-llm.md"
     relation: "LLM tooling responsibility background"
 refs:
@@ -86,6 +88,8 @@ evidence_reviewed: true
 ## 與書庫其他文章的關係
 
 該文討論 LLM 工具鏈與角色分工；本則補充預印本端對「未核對生成內容」的平台級後果: [LLM 多代理系統：從 ReAct 到可對話協作](../ai-basics/multi-agent-llm.md)
+
+本則寫的是平台端的罰則——未核對的生成式內容被抓到可能禁投一年；該則寫的是投稿前的檢查工具。兩則並讀才看得出「幻覺引用」已經從一個規範問題變成一個有人賣工具的市場，而該工具官方自報的引用存在性召回率只有 70.1%，恰好說明了為什麼罰則與工具必須並存: [每個數字都點得回原頁：Antigravity 文獻技能解密](2026-12-21-deepmind-antigravity-literature-curation-citation-check.md)
 
 ## 實務的啟發
 
