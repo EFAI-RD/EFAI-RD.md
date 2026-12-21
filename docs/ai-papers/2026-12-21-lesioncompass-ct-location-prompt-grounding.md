@@ -1,6 +1,6 @@
 ---
 parent: AI Papers
-nav_order: 1
+nav_order: 2
 title: "病灶位置寫進 CT 分割提示，四個可用模型有三個反而變差"
 catalog_id: "arxiv:2612.18862"
 editors:
@@ -167,6 +167,8 @@ VoxTell 錯誤分析在 ReXGroundingCT 上刪掉報告句的位置詞，發現 V
 文字引導分割那篇發現 2D 基準的文字增益主要來自 caption 洩漏的病灶範圍詞；本篇則把提示設計成恰好指到目標、讓忽略位置的模型被扣分，兩篇都在拆解文字提示分割的增益究竟來自哪些字: [文字引導分割的增益：只留病灶範圍詞就拿回 84–98%](2026-11-12-extent-leakage-text-guided-segmentation.md)
 
 結節插入稽核以修改影像、問同一個問題的方式，發現 M3D-LaMed 與 Med3DVLM 對插入結節的反應不比假編輯大、NV-Reason-CT 反應最一致；本篇改以只差在位置的問題測同一批 3D VLM，M3D-LaMed 與 Med3DVLM 連單一大病灶的入門題都在隨機水準，NV-Reason-CT 通過入門題但答不出病灶在區域中的相對位置: [在 CT 裡插入肺結節：七個 VLM 有四個反應不比假編輯大](2026-12-02-ct-vlm-paired-nodule-insertion-audit.md)
+
+本篇問文字提示分割模型有沒有用上提示中的病灶位置；MedAbsent 則問提示中的目標根本不存在時模型會不會照樣畫出遮罩，發現四個模型對 32–90% 的缺席發現仍輸出遮罩，兩篇都以只差一個條件的提示對照拆解模型對提示的反應: [問不存在的病灶，文字提示分割模型 32–90% 仍畫出遮罩](2026-12-21-medabsent-legate-absent-target-segmentation.md)
 
 ## 實務的啟發
 

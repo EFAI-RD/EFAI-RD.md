@@ -1,6 +1,6 @@
 ---
 parent: AI Papers
-nav_order: 5
+nav_exclude: true
 title: "MSK-CRAFT：骨骼 X 光代理叫得對工具，彙整證據仍卡在 58%"
 catalog_id: "arxiv:2612.16092"
 editors:
