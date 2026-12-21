@@ -122,7 +122,8 @@ CMR 可以同時評估心臟的解剖、心室功能與心肌組織特性。臨�
 |---|---|---|---|---|
 | CARA-VL | ✓ | ✓ | 90.7 | 90.0 |
 | w/o Stage-1 | ✗ | ✓ | 88.4 | 87.9 |
-| w/o CARA | ✓ | ✗ | 89.1 | 88.6 |
+| w/o CARA | ✓ | ✗ | 86.8 | 86.5 |
+| w/o Stage-1 and CARA | ✗ | ✗ | 86.2 | 86.0 |
 
 ## 結果
 
@@ -130,12 +131,12 @@ CMR 可以同時評估心臟的解剖、心室功能與心肌組織特性。臨�
 - **內部 14 項任務全數最高** — CARA-VL 在所有 14 項內部任務都取得最高分，SAX 平均 BA 90.7%、macro-F1 90.0%，比 CMR-CLIP 分別高 22.6 與 30.3 個百分點；區域 hypertrophy 的 micro-F1 為 61.8%，最強比較對象為 20.3%。[(ref: main §4.2)](https://arxiv.org/html/2609.39899v1#S4.SS2) 區域 wall motion 的差距小得多（55.8 對 CMR-CLIP 的 52.0），LGE transmurality（68.5/71.1）則是 CARA-VL 內部分類任務中分數最低的一格。[(ref: main Table 1)](https://arxiv.org/html/2609.39899v1#S4.T1)
 - **院外結果取決於參考答案怎麼來** — 在 In-house B 以 Rule-based 標籤評分時，CARA-VL 在六項分類中的五項領先，平均 BA／macro-F1 為 79.5%／72.4%，CMR-CLIP 為 67.5%／49.1%；改用 Report-based 標籤時結果較為分歧，CMR-CLIP 在 hypertrophy 與 EF 上較好。[(ref: main §4.2)](https://arxiv.org/html/2609.39899v1#S4.SS2) 逐欄核對，Report-based 下兩者的六項平均 BA 幾乎相同（CARA-VL 66.1、CMR-CLIP 66.5），CARA-VL 只在 macro-F1 上較高（63.4 對 59.6）；兩項區域任務則反過來由 CMR-CLIP 明顯領先（57.3 對 30.9、54.4 對 34.5）。[(ref: main Table 2)](https://arxiv.org/html/2609.39899v1#S4.T2)
 - **CARA-VL 自己從內部到院外的落差** — 同一個模型的 SAX 六項平均 BA 從內部的 90.7，降到院外 Rule-based 的 79.5 與 Report-based 的 66.1；RV size 在院外 Report-based 下為 52.4／46.8，接近機率水準。[(ref: main Table 1)](https://arxiv.org/html/2609.39899v1#S4.T1) [(ref: main Table 2)](https://arxiv.org/html/2609.39899v1#S4.T2)
-- **兩個元件各自貢獻不大但方向一致** — 移除 Stage-1 解剖定位預訓練，平均 BA／macro-F1 從 90.7／90.0 降到 88.4／87.9；移除 CARA 則降到 89.1／88.6。作者據此認為兩者互補。[(ref: main Table 3)](https://arxiv.org/html/2609.39899v1#S4.T3) [(ref: main §4.3)](https://arxiv.org/html/2609.39899v1#S4.SS3)
+- **兩個元件都有貢獻，CARA 那一份更大** — 移除 Stage-1 解剖定位預訓練，平均 BA／macro-F1 從 90.7／90.0 降到 88.4／87.9（−2.3／−2.1）；移除 CARA 降得更多，為 86.8／86.5（−3.9／−3.5）；兩者都不用則為 86.2／86.0（−4.5／−4.0）。作者另指出 Stage-1 在 CARA 開啟時帶來的增益較大，據此認為兩者互補。[(ref: main Table 3)](https://arxiv.org/html/2609.39899v1#S4.T3) [(ref: main §4.3)](https://arxiv.org/html/2609.39899v1#S4.SS3)
 
 ## 限制
 
 - 本書庫補充：比較條件並不對等。四個通用醫療 VLM 是零樣本評估，CARA-VL 則在同一套任務定義與答案生成規則下訓練過；內部 22.6 個百分點的差距，混合了「有沒有 CMR 任務訓練」與「架構設計」兩種因素，真正只隔離架構貢獻的是 Table 3 的消融。[(ref: main §4.1)](https://arxiv.org/html/2609.39899v1#S4.SS1) [(ref: main Table 3)](https://arxiv.org/html/2609.39899v1#S4.T3)
-- 本書庫補充：消融的幅度小。移除 CARA 只少 1.6 個 BA 百分點、移除 Stage-1 少 2.3 個，且只在 ACDC SAX 上做；本文所讀的正文表格未附信賴區間或多次訓練的變異，這兩個差距是否穩定，無法從表中判斷。[(ref: main Table 3)](https://arxiv.org/html/2609.39899v1#S4.T3)
+- 本書庫補充：消融的幅度有限。移除 CARA 少 3.9 個 BA 百分點、移除 Stage-1 少 2.3 個、兩者都移除少 4.5 個，且只在 ACDC SAX 上做；本文所讀的正文表格未附信賴區間或多次訓練的變異，這兩個差距是否穩定，無法從表中判斷。[(ref: main Table 3)](https://arxiv.org/html/2609.39899v1#S4.T3)
 - 本書庫補充：訓練答案與 Rule-based 參考答案出自同一類量測規則。Stage-2 的答案由量測與 feature-tracking 輸出推得，院外 Rule-based 標籤沿用與訓練資料相同的量測式標註框架，Report-based 標籤則直接從臨床報告擷取；CARA-VL 在 Rule-based 下大幅領先、在以臨床報告為準的 Report-based 下與 CMR-CLIP 平均打平，較保守的讀法是模型學得很好的是這套規則，與臨床醫師實際寫進報告的判斷仍有距離。[(ref: main §2.4)](https://arxiv.org/html/2609.39899v1#S2.SS4) [(ref: main §4.1)](https://arxiv.org/html/2609.39899v1#S4.SS1) [(ref: main Table 2)](https://arxiv.org/html/2609.39899v1#S4.T2)
 - 本書庫補充：區域定位在院外反而是弱項。CARA 的設計目標是「看對地方」，但 Report-based 下兩項區域任務的 micro-F1（30.9、34.5）都明顯低於 CMR-CLIP；論文正文未在本文所讀的節次解釋這個反差。[(ref: main Table 2)](https://arxiv.org/html/2609.39899v1#S4.T2)
 - 任務形式是分類與區域判斷的問答，不是自由文字報告生成；作者表示會在正式發表後釋出由公開資料衍生的問答資料，院內資料未提到釋出。[(ref: main Abstract)](https://arxiv.org/html/2609.39899v1#abstract1)
@@ -144,7 +145,7 @@ CMR 可以同時評估心臟的解剖、心室功能與心肌組織特性。臨�
 
 ORION-CMR 先以基礎模型產生分割與量測、再交給語言模型寫成完整報告，本篇則讓 VLM 直接回答臨床問題、把分割資訊壓成注意力偏置，兩篇代表心臟 MRI 判讀「量測在外」與「解剖先驗在內」兩條路線: [ORION-CMR：掃完約 90 秒出結構化報告，驗證只在單一中心](2026-09-24-orion-cmr-on-scanner-reporting.md)
 
-分割天花板那篇發現把左心室遮罩當輔助輸入不會讓 EF 回歸更準，本篇的消融則顯示以預測佔位圖導引注意力只帶來 1.6 個 BA 百分點，兩篇都提醒解剖資訊的增益可能遠小於直覺: [先分割左心室再估射出分率？一條 10.5% 的天花板](2026-09-23-segmentation-ceiling-ef-regression.md)
+分割天花板那篇發現把左心室遮罩當輔助輸入不會讓 EF 回歸更準，本篇的消融則顯示以預測佔位圖導引注意力帶來 3.9 個 BA 百分點，遠小於它對零樣本模型的 22.6 個百分點，兩篇都提醒解剖資訊的增益要用消融來量: [先分割左心室再估射出分率？一條 10.5% 的天花板](2026-09-23-segmentation-ceiling-ef-regression.md)
 
 MedSIGHT 讓醫療 VLM 把像素級分割當成輸出，本篇則把預測的解剖佔位圖留在模型內部、只用來導引注意力，兩者是 grounding 放在輸出端與放在注意力端的對照: [MedSIGHT：一邊寫診斷，一邊把病灶分割出來](2026-09-17-medsight-grounded-medical-vlm.md)
 
@@ -156,7 +157,7 @@ MedSIGHT 讓醫療 VLM 把像素級分割當成輸出，本篇則把預測的解
 
 第二，院外驗證要準備兩套參考答案。CARA-VL 的院外表現隨參考答案從規則量測換成臨床報告而下降超過 13 個 BA 百分點，排名也從明顯領先變成與 CMR-CLIP 打平。本書庫的解讀是，任何以量測規則自動產生訓練答案的系統，都應在臨床報告標籤上另行驗證，否則看到的可能是對規則的擬合程度。
 
-第三，解剖先驗的價值要用消融來量，而不是用與零樣本模型的差距來量。本研究最具說服力的架構證據是 Table 3 的 1.6 至 2.3 個百分點，而不是 Table 1 的 22.6 個百分點；若院內考慮在 VLM 中加入類似的注意力導引，值得先在自己的資料上重跑「有／無導引」的對照，再決定是否值得多一個佔位預測頭的維護成本。
+第三，解剖先驗的價值要用消融來量，而不是用與零樣本模型的差距來量。本研究最具說服力的架構證據是 Table 3 的 2.3 至 3.9 個百分點，而不是 Table 1 的 22.6 個百分點；若院內考慮在 VLM 中加入類似的注意力導引，值得先在自己的資料上重跑「有／無導引」的對照，再決定是否值得多一個佔位預測頭的維護成本。
 
 最後，3B 參數、四張 GPU、各 3 個 epoch 的兩階段訓練，顯示專科 VLM 在資料建得夠細時不一定需要大模型；但這項研究的證據仍停在離線問答基準與單一院外世代，不能推論為臨床判讀效益。
 
