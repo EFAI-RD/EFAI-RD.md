@@ -143,6 +143,7 @@ CARE-MVLM 在乳房攝影上抹掉病灶、以隨機區域的同等編輯作對�
 
 本篇以插入結節檢查 VLM 的分數是否隨影像改變；該篇在報告層級以另一位病人的報告當下限，CT-RATE 上 CT-CHAT 與 MedGemma 1.5 4B 的發現 macro-F1（17.3、17.8）不高於該下限（19.0），NV-Reason-CT 最高（60.0）但不寫數字尺寸: [CT 報告生成：11 個模型有 5 個發現分數不高於別人的報告](2026-12-14-ct-report-wrong-patient-floor-location-size.md)
 
+兩篇都從第一個答案 token 讀 yes／no 分數：本篇用它檢查插入結節後分數是否跟著動，頭部 CT 出血稽核則把它當成可調門檻的連續分數，與同一模型寫出的報告比較，在文字沒報的出血中 AUC 仍有 0.666–0.736: [頭部 CT 的 VLM 報告漏掉 34–96% 出血，Yes 機率能救回部分](2026-12-17-head-ct-vlm-hemorrhage-underreporting.md)
 本篇以修改影像檢查 3D VLM 的分數是否跟著變；LesionCompass 以只差在位置的問題測同一批模型中的 M3D-LaMed、Med3DVLM 與 NV-Reason-CT，前兩者連單一大病灶的入門題都在隨機水準，NV-Reason-CT 通過入門題但答不出病灶在區域中的相對位置: [病灶位置寫進 CT 分割提示，四個可用模型有三個反而變差](2026-12-21-lesioncompass-ct-location-prompt-grounding.md)
 
 ## 實務的啟發
