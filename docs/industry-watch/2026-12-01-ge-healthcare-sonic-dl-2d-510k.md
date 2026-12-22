@@ -21,6 +21,8 @@ source:
   single_source: false
   single_org: false
 related_articles:
+  - path: "2026-12-22-ge-healthcare-carestation-850-510k-clearance.md"
+    relation: "同一家公司兩則以 510(k) 許可為主詞的新聞稿，都在公告當下無法從 FDA 公開資料庫回查到對應紀錄；本則至少還有同期 AIR Recon DL 那一筆可外部核對，該則的麻醉機則連許可日期與案號都只有廠商一方的說法"
   - path: "2026-11-30-siemens-synion-imaging-intelligence.md"
     relation: "兩家公司相隔一天把深度學習重建放到 RSNA 2026 的主位，法規位置卻相反：該則的 Synion 整組尚未商業化、美國不得販售，本則的 Sonic DL for 2D 是帶著 510(k) 與 CE 標章出場；兩則並讀可以看出同一種能力在上市前與上市後說法密度的差別"
   - path: "2026-11-19-ge-healthcare-photonova-spectra-pcct-collaborations.md"
@@ -170,6 +172,8 @@ GE HealthCare 在 2026-11-30 宣布 Sonic DL™ for 2D imaging 取得美國食�
 同一家公司把深度學習重建分別推進到 CT 與 MR：該則的 TrueFidelity DL for PCCT 隨系統許可成為預設原生重建，本則的 Sonic DL 則是掛在 MR 系統代碼 LNH 下逐次擴充適用序列，兩案可回查的 510(k) 紀錄其 Predetermined Change Control Plan 欄位皆為未授權: [先過審再收證據：GE Photonova Spectra 七機構評估解析](2026-11-19-ge-healthcare-photonova-spectra-pcct-collaborations.md)
 
 同一家公司兩則以 510(k) 為賣點的新聞稿，可回查的外部材料厚薄相反：該則的餵食管 AI 有公開的 510(k) summary 可逐項比對十一個數值，本則的 Sonic DL for 2D 在 FDA 公開資料庫中尚無對應紀錄，能外部回查的只有同期 AIR Recon DL 那一筆: [只標位置不給距離：GE 餵食管 AI K253502 解讀](2026-11-18-ge-healthcare-critical-care-suite-3-0-enteric-tube.md)
+
+同一家公司兩則以 510(k) 許可為主詞的新聞稿，都在公告當下無法從 FDA 公開資料庫回查到對應紀錄；本則至少還有同期 AIR Recon DL 那一筆可外部核對，該則的麻醉機則連許可日期與案號都只有廠商一方的說法: [歐澳紐先過、美國最後：GE Carestation 850 麻醉機解讀](2026-12-22-ge-healthcare-carestation-850-510k-clearance.md)
 
 ## 實務的啟發
 
