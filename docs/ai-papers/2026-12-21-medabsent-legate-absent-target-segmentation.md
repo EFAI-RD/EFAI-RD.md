@@ -1,6 +1,6 @@
 ---
 parent: AI Papers
-nav_order: 1
+nav_order: 2
 title: "問不存在的病灶，文字提示分割模型 32–90% 仍畫出遮罩"
 catalog_id: "arxiv:2612.27097"
 editors:
