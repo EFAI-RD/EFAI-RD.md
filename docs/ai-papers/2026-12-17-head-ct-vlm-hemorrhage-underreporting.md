@@ -1,6 +1,6 @@
 ---
 parent: AI Papers
-nav_order: 3
+nav_order: 4
 title: "頭部 CT 的 VLM 報告漏掉 34–96% 出血，Yes 機率能救回部分"
 catalog_id: "arxiv:2612.26134"
 editors:
@@ -156,6 +156,8 @@ F1 的 95% 區間、PPV、NPV 與其餘列見原表。[(ref: main Table 1)](http
 兩篇都從第一個答案 token 讀 Yes／No 機率：該篇用它檢查插入結節後分數是否跟著動，本篇則把它當成可調門檻的連續分數，和同一模型寫出的報告比較，發現文字只是分數排序上一個高特異度的操作點: [在 CT 裡插入肺結節：七個 VLM 有四個反應不比假編輯大](2026-12-02-ct-vlm-paired-nodule-insertion-audit.md)
 
 該篇只以英文選擇題檢查 MedGemma 2 相對基底模型的文字增益；本篇在頭部 CT 影像上測同樣的 26B 與 E4B，兩者的自由報告在 CQ500 只報出 46.3% 與 4.4% 的顱內出血，漏報幾乎都寫明「沒有出血」: [MedGemma 2 對照自家基底：4B 增益通過汙染檢查，26B 消失](2026-12-11-medgemma-2-base-model-contamination-audit.md)
+
+兩篇都用 CQ500 的頭部 CT 出血標註，也都從第一個答案 token 讀 Yes／No 機率作連續分數：本篇用它量 VLM 報告的出血漏報，該篇則用多位標註者的個別判讀模擬雙重判讀，發現在 CQ500 上接在一個 AI 之後，標註者的 catch rate 比另一家族的 AI 高 0.167: [雙重判讀換成兩個 AI：彼此共同漏判多於人機組合](2026-12-22-ai-readers-shared-misses-double-reading.md)
 
 ## 實務的啟發
 
