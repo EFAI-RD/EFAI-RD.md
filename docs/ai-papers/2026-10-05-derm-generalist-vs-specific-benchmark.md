@@ -5,6 +5,9 @@ title: "皮膚病灶良惡性：零樣本 VLM 0.66，微調與凍結特徵 0.87 
 catalog_id: "arxiv:2610.03193"
 editors:
   - "Clare"
+related_articles:
+  - path: "../industry-watch/2026-12-23-google-embeddinggemma-biomedicine.md"
+    relation: "兩篇量的是同一件事的兩種設定：本篇以第三方身分比較通用 VLM 的零樣本、凍結特徵與微調，該則是官方自評的生醫嵌入模型，皮膚科三列走的正是凍結特徵加輕量探針的路線，MedSigLIP 在兩邊都擔任被比較的專用對照"
 refs:
   main:
     title: "Bridging Research and Practice: A Systematic Evaluation of Generalist and Dermatology-Specific Models in Clinical Skin Lesion Classification"
@@ -156,6 +159,8 @@ README 另外說明：使用影像數少於原始總數，是因為缺少標籤�
 - **本書庫補充：資料集之間並非完全獨立** — 依程式碼庫 README，HAM10000 等同於 ISIC 2018 的訓練集，因此 Table 1 中這兩列不是兩個獨立樣本；SD-198 的模態在論文與 README 之間標示不一。[(ref: code)](https://github.com/TIC-13/derm-bench)
 
 ## 與書庫其他文章的關係
+
+兩篇量的是同一件事的兩種設定，可直接對照第三方評估與官方自評的落差形態：本篇由外部團隊系統性比較通用視覺語言模型與皮膚科專用模型在臨床皮膚病灶分類上的零樣本、凍結特徵與微調三種用法，結論是零樣本只有 0.66、凍結特徵加線性探針即可達 0.87 以上；該則官方自評的皮膚科三列（US-DermMCQA 零樣本 Macro AUROC 90.42、檢索 Recall@5 77.96、SCIN 線性探針 83.60）走的正是同一條「凍結特徵加輕量探針」的路線，而 MedSigLIP 在兩篇裡都擔任被比較的專用對照: [不生成只做檢索：EmbeddingGemma 生醫版拆解](../industry-watch/2026-12-23-google-embeddinggemma-biomedicine.md)
 
 膀胱鏡研究把通用多模態 LLM 搭配提示詞與棄答門檻用在單一內視鏡任務上，本篇則在七個皮膚科資料集上把同類零樣本 VLM 與有訓練的專用模型並排，顯示沒有任務調整時差距有多大: [膀胱鏡交給通用 MLLM：加一層棄答門檻換到多少可靠度](2026-09-21-mllm-cystoscopy-bladder-triage.md)
 

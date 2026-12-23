@@ -1,6 +1,6 @@
 ---
 parent: Industry Watch
-nav_order: 3
+nav_order: 4
 title: "發的是題目不是模型：Claude Conjectures 拆解"
 category: industry-watch
 date: 2026-12-18

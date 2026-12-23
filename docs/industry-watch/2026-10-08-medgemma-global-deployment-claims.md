@@ -16,6 +16,8 @@ source:
   event_date: "2026-09-23"
   official_url: "https://blog.google/innovation-and-ai/technology/health/medgemma-global-healthcare/"
 related_articles:
+  - path: "2026-12-23-google-embeddinggemma-biomedicine.md"
+    relation: "同一個烏干達合作方在相隔八十五天的兩則官方公告裡再次出現，但敘述的階段不同：本則的 Crane AI 停在 is using MedGemma to build，該則寫的是同一機構以生醫嵌入模型建置離線裝置端檢索"
   - path: "../ai-papers/2026-09-16-medgemma-1-5.md"
     relation: "同一模型家族的技術報告與落地公告，可對照能力宣稱與實際部署階段之間的落差"
   - path: "../ai-papers/2026-09-21-cxr-tb-vlm-portability-audit.md"
@@ -130,6 +132,8 @@ Google 在 2026-09-23 於官方部落格的 Health 專區公布 MedGemma 在烏�
 - **對台灣** — 本則三種場域在台灣各有對應，但權重不同：離線執行的需求相對低，資料不外送與族群特異性改作的需求則直接成立，尤其在影像判讀與皮膚科這類表現隨族群變動的任務上。可複製性最高的是 AIIMS Delhi 的路徑——先在單一醫學中心試辦、完成臨床驗證、再談擴大；而最需要先回答的是誰出人力做本地驗證，以及改作後的模型在台灣以什麼身分申報。
 
 ## 與書庫其他文章的關係
+
+同一個烏干達合作方在相隔 85 天的兩則官方公告裡再次出現，但被敘述的階段不同（天數由該則代為計算）：本則逐案核對五個落地案例的措辭，烏干達的 Crane AI 停在 `is using MedGemma to build`、未報出任何使用量；該則寫的是同一個機構改以生醫嵌入模型建置離線裝置端檢索，供前線衛生人員查國家臨床指引、轉診紀錄與臨床影像，同樣沒有數值。兩則並讀可以看出同一個合作在兩次公告之間，敘述從「建置生成端」移到了「建置取回端」: [不生成只做檢索：EmbeddingGemma 生醫版拆解](2026-12-23-google-embeddinggemma-biomedicine.md)
 
 技術報告記錄 MedGemma 1.5 在 3D 影像、全切片與縱向胸片上的能力擴充，本則則是同一模型家族走到真實場域後的部署盤點，兩篇合看可以量出「能力宣稱」與「已完成使用」之間還隔著多少驗證: [MedGemma 1.5：4B 吃下 3D 影像與全切片，代價一併公開](../ai-papers/2026-09-16-medgemma-1-5.md)
 
