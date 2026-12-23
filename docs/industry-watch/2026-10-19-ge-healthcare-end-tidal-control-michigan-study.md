@@ -17,6 +17,8 @@ source:
   event_date: "2026-10-16"
   official_url: "https://www.gehealthcare.com/en-us/about/newsroom/press-releases/research-conducted-at-university-of-michigan-published-in-anesthesia-analgesia-practice-demonstrates-ge-healthcare-end-tidal-control-software-may-help-to-reduce-fresh-gas-flow"
 related_articles:
+  - path: "2026-12-22-ge-healthcare-carestation-850-510k-clearance.md"
+    relation: "兩則談的是同一家公司麻醉機隊的兩條線：本則量的是 End-tidal Control 實際使用後的新鮮氣體流量與麻醉劑耗用，有一篇開放取用的同儕審查論文可逐項回查；該則取得美國許可的新旗艦，官方頁面對 End-tidal Control 的命中為 0，低流量的賣點改掛在一個以公司內部案例研究為出處的分析應用程式上"
   - path: "2026-10-15-ge-healthcare-mgb-genai-radiation-therapy.md"
     relation: "同一家公司相隔三天的兩則發布，都在談工作流程的量化改善，但證據層級不同：該則的放療合作仍在探索階段，本則有一篇開放取用的同儕審查論文可供逐項回查。兩則引用的關鍵數字都帶有原文的限定條件，轉述時都需要回到原處確認"
   - path: "2026-10-13-siemens-accela-radiotherapy-launch.md"
@@ -166,6 +168,8 @@ GE HealthCare 在 2026-10-16 發布新聞稿，宣傳一篇密西根大學主持
 兩則都是廠商宣傳一篇數值本身正確的論文，落差都出在限定條件被留在原處，而被省略的東西種類不同：本則省略的是「這兩個百分比是論文為一位虛構典型病人以調整後模型推算的差異」，該則省略的是「90% 指的是七項鑑別診斷清單之內命中，排第一名的只有 56%」；一個換掉了受測對象，一個換掉了清單長度，兩則並讀可以看出同一種改寫手法在不同量綱上的樣子: [看診前先問病史的 98 人試驗：AMIE Lancet 可行性研究解讀](2026-10-20-google-amie-lancet-primary-care-feasibility.md)
 
 本則是本書庫目前最接近完整部署評估的樣本，事先寫明三個假設、並在其中一個未達自訂門檻時照實報出；該則恰好是相反的作法，技術報告自述最終規格是在看過結果之後才設定的，而按原規格最後一輪 113 個 scFv 設計沒有一個以實測解離常數通過，兩則並讀可以看出「終點什麼時候定」這件事如何決定一份成果該被當成驗證還是當成探索: [藥物開發端的第一批成果：Anthropic 六個合作組織大公開](2026-10-28-anthropic-drug-development-case-studies.md)
+
+兩則談的是同一家公司麻醉機隊的兩條線：本則量的是 End-tidal Control 實際使用後的新鮮氣體流量與麻醉劑耗用，有一篇開放取用的同儕審查論文可逐項回查；該則取得美國許可的新旗艦，官方頁面對 End-tidal Control 的命中為 0，低流量的賣點改掛在一個以公司內部案例研究為出處的分析應用程式上: [歐澳紐先過、美國最後：GE Carestation 850 麻醉機解讀](2026-12-22-ge-healthcare-carestation-850-510k-clearance.md)
 
 ## 實務的啟發
 

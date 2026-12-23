@@ -21,6 +21,8 @@ source:
   single_source: false
   single_org: true
 related_articles:
+  - path: "2026-12-22-ge-healthcare-carestation-850-510k-clearance.md"
+    relation: "兩則是同一條法規路徑的前後兩端：本則的全身 PET/CT 已有 CE 標章而美國仍是 pending、尚不得銷售，該則的麻醉機已走完同一條路，公告明寫歐洲、澳洲與紐西蘭三地都在美國之前"
   - path: "2026-12-11-siemens-accela-ce-mark-first-patients.md"
     relation: "兩則都停在「歐洲可售、美國待審」這個同樣的法規位置，但手上的證據形態不同：本則的效能數字全部出自假體測試，該則已有兩家具名醫院的實際治療，卻同樣沒有任何治療結果數據"
   - path: "2026-11-19-ge-healthcare-photonova-spectra-pcct-collaborations.md"
@@ -155,6 +157,8 @@ GE HealthCare 於 2026-11-25 宣布，其 Omni 128 cm 全身 PET/CT 系統已進
 PET 這條路徑的上下游兩端：該則買下的是示蹤劑的生產與供應網絡，本則送審的是接收這些示蹤劑的掃描端，而兩則都把新興 theranostic agents 列為主要用途 —— 示蹤劑能否到院，與掃描器能否偵測慢衰變、低活度示蹤劑，是同一個可及性問題的兩側: [把自家代工廠買回來：GE 收購 SOFIE 與 FAPI-74 權利解析](2026-10-13-ge-healthcare-sofie-pet-radiopharma-acquisition.md)
 
 兩則都停在「歐洲可售、美國待審」這個同樣的法規位置，但手上的證據形態不同：本則的效能數字全部出自假體測試，該則已有兩家具名醫院的實際治療，卻同樣沒有任何治療結果數據: [首批就挑複雜病例：Siemens Accela 取得 CE 標章解讀](2026-12-11-siemens-accela-ce-mark-first-patients.md)
+
+兩則是同一條法規路徑的前後兩端：本則的全身 PET/CT 已有 CE 標章而美國仍是 pending、尚不得銷售，該則的麻醉機已走完同一條路，公告明寫歐洲、澳洲與紐西蘭三地都在美國之前: [歐澳紐先過、美國最後：GE Carestation 850 麻醉機解讀](2026-12-22-ge-healthcare-carestation-850-510k-clearance.md)
 
 ## 實務的啟發
 

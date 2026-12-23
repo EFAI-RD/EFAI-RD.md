@@ -1,6 +1,6 @@
 ---
 parent: Industry Watch
-nav_order: 1
+nav_order: 2
 title: "每個數字都點得回原頁：Antigravity 文獻技能解密"
 category: industry-watch
 date: 2026-12-21
