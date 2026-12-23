@@ -1,6 +1,6 @@
 ---
 parent: Industry Watch
-nav_order: 4
+nav_order: 5
 title: "換的是介面不是模型：OpenAI Skydive 桌面代理解析"
 category: industry-watch
 date: 2026-12-17

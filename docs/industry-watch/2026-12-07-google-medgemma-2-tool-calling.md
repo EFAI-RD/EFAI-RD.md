@@ -21,6 +21,8 @@ source:
   single_source: false
   single_org: true
 related_articles:
+  - path: "2026-12-23-google-embeddinggemma-biomedicine.md"
+    relation: "同一個 HAI-DEF 集合相隔十四天的兩次釋出，交付的是同一條管線的兩端：本則是會呼叫工具、會生成文字的模型，該則是沒有文字解碼器、只輸出 768 維向量的檢索層，官方把兩者配成同一套院內 RAG 的生成端與取回端"
   - path: "2026-10-08-medgemma-global-deployment-claims.md"
     relation: "同一個模型家族相隔約十四個月的兩則公告：該則盤點的是 MedGemma 1 釋出後的四國五案落地合作與實際使用量，本則是下一代權重剛釋出、能力重心從影像問答移到工具呼叫。兩則引用的落地案例有重疊（Jacaranda Health 的 PROMPTS、AIIMS New Delhi），可直接對照同一批合作在十四個月間被敘述的方式"
   - path: "2026-11-17-openai-computer-use-agents-healthcare.md"
@@ -208,6 +210,8 @@ model card 的影像評測表同時列出 MedGemma 2 的兩個尺寸、MedGemma 
 對台灣的醫學中心與資訊部門而言，26B MoE 落在單張 80 GB GPU、E4B 落在單張 24 GB GPU 這兩個數字，意味著院內自管的門檻已經在一般研究型伺服器的採購範圍內；真正的工程量會落在 FHIR 介面與沙箱執行環境，而不是硬體。
 
 ## 與書庫其他文章的關係
+
+同一個 Health AI Developer Foundations 集合相隔十四天的兩次釋出，交付的是同一條管線的兩端：本則是會產生 FHIR 與 SQL 查詢、會生成文字並標引出處的模型，該則沒有文字解碼器、只輸出 768 維向量，model card 逐字寫明它不能生成文字。該則全部的端到端 RAG 成績，正是把凍結的檢索器接上本則這個 26B A4B checkpoint 量出來的，生成端不重新訓練；兩則的授權條款與「輸出不得直接用於臨床決策」的自我界定也完全一致: [不生成只做檢索：EmbeddingGemma 生醫版拆解](2026-12-23-google-embeddinggemma-biomedicine.md)
 
 同一個模型家族相隔約十四個月的兩則公告：該則盤點的是 MedGemma 1 釋出後的四國五案落地合作與實際使用量，逐案核對後只有一案報得出已完成的使用量；本則是下一代權重剛釋出、能力重心從影像問答移到工具呼叫。兩則引用的落地案例有重疊（Jacaranda Health 的 PROMPTS、AIIMS New Delhi），可直接對照同一批合作在十四個月之間被敘述的方式: [開放權重醫療模型的四國五案：MedGemma 落地現況重點整理](2026-10-08-medgemma-global-deployment-claims.md)
 
