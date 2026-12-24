@@ -28,6 +28,8 @@ related_articles:
     relation: "兩則是同一個代理平台上的前後兩步：該則示範代理程式串接既有化學資訊學工具，本則把一個新的預測資料集做成該平台的 Science Skill，但官方指向的 Antigravity 頁面全頁未出現 Kinome 一詞"
   - path: "2026-12-07-google-medgemma-2-tool-calling.md"
     relation: "同月同一家公司的兩則發布，都把模型往「被工具與代理程式使用」的方向推，但交付物相反：該則交付的是會呼叫工具的模型權重，本則交付的是一批算好的資料外加一個掛在代理平台上的 Skill"
+  - path: "2026-12-24-deepmind-gemini-4-casp17-agentic-structure-prediction.md"
+    relation: "同一家公司同一週的兩則，都建在 AlphaFold 3 上但交付物相反：本則交付一批算好的激酶預測與一個 Skill，該則一行權重都沒改、交付的是代理程式怎麼餵輸入與怎麼組裝大型複合體"
 refs:
   launch:
     title: "AlphaFold Kinome: Mapping the internal wiring of the cell（Google DeepMind 官方部落格，2026-12-10）"
@@ -145,6 +147,8 @@ Google DeepMind 與 EMBL-EBI 於 2026-12-10 發布 AlphaFold Kinome，一個建�
 兩則是同一個代理平台上的前後兩步：該則示範代理程式如何串接既有的化學資訊學工具，本則則是把一個新的預測資料集做成該平台的 Science Skill、掛進 Structural Biology plugin。可並讀之處在於入口的可回查性 —— 該則至少能從官方頁面看到工具組成，本則公告三次指向的 Antigravity use-case 頁全頁未出現 Kinome 一詞: [代理程式串起既有化學工具：DeepMind 藥物設計 Skills 解剖](2026-11-06-deepmind-antigravity-cheminformatics-drug-design.md)
 
 同月同一家公司的兩則發布，都把模型往「被工具與代理程式使用」的方向推，交付物卻相反：該則交付的是會自己產生 FHIR 與 SQL 查詢、呼叫外部工具的模型權重，本則交付的是一批已經算完的預測資料，外加一個掛在代理平台上的 Skill。兩則並讀可以看出「把能力放進模型」與「把結果放進資料庫」是兩種不同的落地形狀，後者不需要使用者有推論資源: [從判讀影像轉向呼叫工具：Google MedGemma 2 解析](2026-12-07-google-medgemma-2-tool-calling.md)
+
+同一家公司同一週的兩則發布，都建在 AlphaFold 3 之上，交付物卻剛好相反：本則交付的是一批已經算完的激酶預測資料與一個掛在代理平台上的 Skill，該則則是一行權重都沒改、交付代理程式怎麼重建 Multiple Sequence Alignment 與怎麼把 17 條鏈的複合體組回去。兩則並讀可以看出同一個底座往兩個方向長 —— 一邊把結果預先算好放進資料庫，一邊把運算集中花在單一難題上: [權重沒動、贏在前後處理：Gemini 4 的 CASP17 難題解析](2026-12-24-deepmind-gemini-4-casp17-agentic-structure-prediction.md)
 
 ## 實務的啟發
 

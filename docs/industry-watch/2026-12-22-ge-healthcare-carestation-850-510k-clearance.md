@@ -1,6 +1,6 @@
 ---
 parent: Industry Watch
-nav_order: 2
+nav_order: 3
 title: "歐澳紐先過、美國最後：GE Carestation 850 麻醉機解讀"
 category: industry-watch
 date: 2026-12-22
