@@ -1,6 +1,6 @@
 ---
 parent: AI Papers
-nav_order: 3
+nav_order: 4
 title: "病灶位置寫進 CT 分割提示，四個可用模型有三個反而變差"
 catalog_id: "arxiv:2612.18862"
 editors:
