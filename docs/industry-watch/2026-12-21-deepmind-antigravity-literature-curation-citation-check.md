@@ -1,6 +1,6 @@
 ---
 parent: Industry Watch
-nav_order: 3
+nav_order: 4
 title: "每個數字都點得回原頁：Antigravity 文獻技能解密"
 category: industry-watch
 date: 2026-12-21
@@ -26,6 +26,8 @@ related_articles:
     relation: "同一個代理工作台的兩個插件，接的東西不同：該則串的是化學資料庫與計算工具，本則串的是論文全文、補充檔與書目資料庫"
   - path: "../ai-papers/2026-11-30-pmc-pair-citation-linked-image-retrieval.md"
     relation: "兩則都把引用關係當成可用的結構，方向則相反：該文順著引用找出可配對的病例影像以產生訓練資料，本則則是逆著引用回查它到底撐不撐得住那句話"
+  - path: "2026-12-24-deepmind-gemini-4-casp17-agentic-structure-prediction.md"
+    relation: "同一個代理平台的兩組科學技能，查證成本落在不同時點：本則把出處座標做進輸出格式讓人當下點得回原頁，該則的查證要等實驗結構釋出或上游維護者 merge 之後才成立"
 refs:
   main:
     title: "Accurate scientific data curation and citation verification with Google Antigravity（Google DeepMind 官方部落格，2026-12-01）"
@@ -177,6 +179,8 @@ Google DeepMind 於 2026-12-01 在 Google Antigravity 上推出兩個文獻用�
 同一個代理工作台的兩個插件，接的東西不同：該則串的是 RDKit、ChEMBL 這類化學資料庫與計算工具，本則串的是論文全文、補充檔與 CrossRef／OpenAlex 這類書目資料庫。兩則並讀可以看出同一套 plugin 架構怎麼把不同領域的「既有工具」收成代理可呼叫的技能: [代理程式串起既有化學工具：DeepMind 藥物設計 Skills 解剖](2026-11-06-deepmind-antigravity-cheminformatics-drug-design.md)
 
 兩則都把引用關係當成可用的結構，方向則相反：該文順著引用找出可配對的病例影像以產生訓練資料，本則則是逆著引用回查它到底撐不撐得住那句話。同一個引用圖在兩則裡分別被當成資料來源與查證對象: [只讀文字的 LLM 循引用配對病例影像：8.6 萬組、專家判九成吻合](../ai-papers/2026-11-30-pmc-pair-citation-linked-image-retrieval.md)
+
+同一個代理平台的兩組科學技能，查證成本落在不同的時點：本則把出處座標做進輸出格式，使用者當下點一格就跳回原論文那一頁；該則的查證要等到實驗結構釋出、或上游維護者把修補 merge 進去之後才成立。兩則合起來說明這條科學線正在用兩種方式回答同一個問題 —— 代理產出的東西憑什麼可信: [權重沒動、贏在前後處理：Gemini 4 的 CASP17 難題解析](2026-12-24-deepmind-gemini-4-casp17-agentic-structure-prediction.md)
 
 ## 實務的啟發
 
