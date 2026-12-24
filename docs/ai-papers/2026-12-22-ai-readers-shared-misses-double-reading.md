@@ -1,6 +1,6 @@
 ---
 parent: AI Papers
-nav_order: 1
+nav_order: 2
 title: "雙重判讀換成兩個 AI：彼此共同漏判多於人機組合"
 catalog_id: "arxiv:2612.35396"
 editors:

@@ -153,6 +153,8 @@ RadKev 那篇把託管的 Jev 當成放射科選擇題的比較對象之一，�
 
 ASA 分級那篇在真實術前資料上比較「讀選項機率」的 readout 與生成式提示的 κ、延遲與標籤成本，本篇則在合成逐字稿上比較 decision model 與生成式 LLM 的準確率、延遲與每千次成本，並多了一個以 confidence 分流的 hybrid 模擬: [只讀選項機率打 ASA 分級：快約 64 倍，κ 只比 LoRA 低 0.02](2026-10-28-asa-ps-llm-readout-vs-lora.md)
 
+兩篇都從看診對話的文字出發評估 AI 的病歷工作；本篇用 LLM 生成的床邊檢查逐字稿比較 decision model 與 LLM 打分，AI scribe 那篇則用真實部署留下的醫師回饋與編修紀錄評估草稿與醫師意圖的落差: [AI scribe 監測：醫師回饋只占 0.9% 就診，也沒集中在嚴重錯誤](2026-12-24-ai-scribe-feedback-vs-edits.md)
+
 ## 實務的啟發
 
 - **可借用的評估設計** — 把逐字稿分成 narrated 與 telegraphic、再做 examiner-only 的刪減，是拆解「模型是在讀醫師的口述，還是在理解對話」的有效作法；本篇的結果顯示，需要病人回答的項目（例如 LOC questions）在只收檢查者麥克風時會大幅失準。
