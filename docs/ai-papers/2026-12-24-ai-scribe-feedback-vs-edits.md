@@ -1,6 +1,6 @@
 ---
 parent: AI Papers
-nav_order: 2
+nav_order: 3
 title: "AI scribe 監測：醫師回饋只占 0.9% 就診，也沒集中在嚴重錯誤"
 catalog_id: "arxiv:2612.32645"
 editors:

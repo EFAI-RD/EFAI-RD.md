@@ -1,6 +1,6 @@
 ---
 parent: AI Papers
-nav_order: 1
+nav_order: 2
 title: "LLM 讀長病歷：證據全在提示裡，最好的模型每題仍漏 0.47 項"
 catalog_id: "arxiv:2612.40628"
 editors:
@@ -162,6 +162,8 @@ logistic regression 涵蓋 106,664 個已作答的判定（6,033 條正向 AI-wr
 兩篇都在量醫療問答的回答「漏掉了什麼」；EntQA 以題目實體在回答中的覆蓋率作為不需參考答案的代理量、沒有人工判斷對照，本篇則以 citation-grounded rubric 計算遺漏，並用三位醫師的 rubric 校準自動基準的模型排名: [EntQA：實體覆蓋率排得出模型好壞，逐題訊號幾乎沒有](2026-10-11-entqa-entity-coverage-medical-qa-evaluation.md)
 
 兩篇都把 EHR 任務的評分交給 LLM judge；fault-injection 那篇顯示 judge 只看最終答案時分不出錯誤軌跡、給它實際 EHR 回應後才可靠，本篇的 judge 則只依答案引用的事件判定，並以 evidence knockout 檢查移除證據時遺漏是否隨之上升: [LLM judge 審 EHR 代理：只看最終答案，正確紀錄也誤報 56%](2026-11-26-llm-judge-ehr-agent-fault-injection.md)
+
+兩篇都是由 LLM judge 計分、再以人工標註校準的 EHR + LLM 基準；本篇用真實去識別的長期病歷量答案漏掉多少必要事實，EdgeCase-EHR 則用病例報告改寫的單次住院筆記，量 LLM 只看入院紀錄能否預測結局、讀完全文能否自行想到作者的 insight: [罕見病例改寫成病歷：LLM 最多想到作者 47% 的洞見](2026-12-28-edgecase-ehr-case-report-insight-benchmark.md)
 
 ## 實務的啟發
 
