@@ -169,6 +169,8 @@ Grader 為 MedAgentBench 原本的評分器（使用參考答案），Checker �
 
 HealthAdminBench 把部分子項交給 LLM judge 計分並以人類一致率背書，本篇則在 EHR 代理上以注入錯誤顯示 judge 的可靠度取決於它看得到多少證據，且最好和規則式檢查並用: [HealthAdminBench：子項 78.4%，整件工作只做完 36.3%](2026-11-17-healthadminbench-computer-use-agents-admin.md)
 
+兩篇都把 EHR 任務的評分交給 LLM judge；本篇顯示 judge 的可靠度取決於它看得到多少證據，BlindSpot 的 judge 只依答案引用的事件判定遺漏，並以 evidence knockout 確認移除證據時判定隨之改變: [LLM 讀長病歷：證據全在提示裡，最好的模型每題仍漏 0.47 項](2026-12-28-blindspot-ehr-llm-omission-benchmark.md)
+
 ## 實務的啟發
 
 - **可借用的量測方法** — 「同一條軌跡、正確版與只差一個錯誤的版本」配對，加上 Δ 與無害編輯對照，是低成本檢查自家 LLM judge 的做法：它直接把「什麼都判不安全」的 judge 與真正分得出錯誤的 judge 分開。單報偵出率或 recall 會掩蓋這個差別。
