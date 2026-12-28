@@ -27,6 +27,8 @@ related_articles:
     relation: "該則示範的藥物設計代理流程就跑在 Google Antigravity 上，而本則在同一個環境裡改變了模型指派方式：Orchestrator 讓 Carbon 負責規劃、Hydrogen 負責執行，那類多步驟科研流程的成本與延遲結構因此改變"
   - path: "2026-10-07-openai-gpt-6-1-sol-launch.md"
     relation: "兩則都是以價格與速度為主軸的非旗艦型號發布，揭露方式剛好相反：該則給了相對價格卻在科學那一欄落後自家旗艦，本則給了絕對單價並宣稱指數分數反而高過自家前沿的 Argon"
+  - path: "2026-12-28-google-gemini-helium-launch.md"
+    relation: "該則的 Gemini Helium 在 model card 上寫明改編自本則的 Hydrogen，兩張卡對同一個 Hydrogen 給出了不同數值（Terminal-Bench 4.1 的 57.0% 對 59.7%、Agents’ Last Exam 的 71.6% 對 67.3%），生物與網路安全兩條 CCL 的措辭亦由本則的 not reached 改為 cannot be ruled out"
 refs:
   launch:
     title: "Introducing Gemini 4 Hydrogen（Google 官方部落格，2026-11-12）"
@@ -162,6 +164,8 @@ Google 在 2026-11-12 發布 Gemini 4 Hydrogen [(ref: launch)](https://blog.goog
 
 兩則都是以價格與速度為主軸的非旗艦型號發布，揭露方式剛好相反：該則給了相對價格卻在科學那一欄落後自家旗艦，本則給了絕對單價並宣稱指數分數反而高過自家前沿的 Argon: [價格只要五分之一，但科學能力沒跟上：GPT-6.1 Sol 解剖](2026-10-07-openai-gpt-6-1-sol-launch.md)
 
+
+該則的 Gemini Helium 在 model card 上寫明改編自本則的 Hydrogen，架構、訓練資料、硬體與可接受使用全部回指本則這張卡；也因為是同一條血緣，兩張卡對同一個 Hydrogen 給出了不同數值（Terminal-Bench 4.1 的 57.0% 對 59.7%、Agents’ Last Exam 的 71.6% 對 67.3%），生物與網路安全兩條 CCL 的措辭也由本則的 not reached 改為 cannot be ruled out: [生物風險從未達到改為無法排除：Gemini Helium 模型卡解讀](2026-12-28-google-gemini-helium-launch.md)
 ## 實務的啟發
 
 - **引用 HealthBench Pro 的 0.4% 時，寫成上界而非量測值** — 完整的寫法是「Google 自報，正當醫學與科學問題在 HealthBench Pro 上的 false refusals（誤擋）低於 0.4%，無分母、無對照組、無獨立驗證」。若要據此決定是否導入，可行的替代作法是用本單位實際被擋過的問題整理成一份小題組，自行跑一次前後對照。
