@@ -1,6 +1,6 @@
 ---
 parent: AI Papers
-nav_order: 1
+nav_order: 2
 title: "罕見病例改寫成病歷：LLM 最多想到作者 47% 的洞見"
 catalog_id: "arxiv:2612.41423"
 editors:
