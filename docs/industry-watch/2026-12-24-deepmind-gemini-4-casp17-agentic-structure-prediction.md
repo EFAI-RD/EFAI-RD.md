@@ -1,6 +1,6 @@
 ---
 parent: Industry Watch
-nav_order: 3
+nav_order: 4
 title: "權重沒動、贏在前後處理：Gemini 4 的 CASP17 難題解析"
 category: industry-watch
 date: 2026-12-24
@@ -24,6 +24,8 @@ related_articles:
     relation: "同一家公司同一週的兩則，都建在 AlphaFold 3 上但交付物相反：該則交付一批算好的預測資料與一個 Skill，本則一行權重都沒改、交付的是代理程式怎麼餵輸入與怎麼組裝"
   - path: "2026-12-21-deepmind-antigravity-literature-curation-citation-check.md"
     relation: "同一個代理平台的兩組科學技能，查證成本的方向相反：該則把查證做進輸出格式讓人點得回原頁，本則的查證是等到實驗結構或上游維護者 merge 之後才成立"
+  - path: "2026-12-29-openai-voyager-gpt-ada-invitation-only.md"
+    relation: "同樣是把前沿模型送到科學家手上，兩家給出的條件正好相反：本則的 Google 先導計畫面向學術與非營利研究者、已導入逾一萬位、領域明列 clinical studies，該則的 OpenAI Voyager 則限企業、須通過資格審查與地域條件，官方舉的七個展示領域無一為生醫"
 refs:
   main:
     title: "How Gemini 4 is helping scientists accelerate their research（Google DeepMind 官方部落格，2026-12-15）"
@@ -179,6 +181,8 @@ T2404 是綠膿桿菌（*Pseudomonas aeruginosa*）用來抵抗噬菌體感染�
 同一家公司同一週的兩則發布，都建在 AlphaFold 3 之上，交付物卻剛好相反：該則交付的是一批已經算完的激酶預測資料與一個掛在代理平台上的 Skill，本則一行權重都沒改、交付的是代理程式怎麼餵輸入與怎麼把大型複合體組回去。兩則並讀可以看出同一個底座往兩個方向長 —— 一邊是把結果預先算好放進資料庫，一邊是把運算花在單一難題上: [候選激酶從 33 縮到 12：AlphaFold Kinome 解讀](2026-12-15-deepmind-alphafold-kinome-signaling-predictions.md)
 
 同一個代理平台的兩組科學技能，查證成本落在不同的時點：該則把出處座標做進輸出格式，使用者當下點一格就能跳回原論文那一頁；本則的查證要等到實驗結構釋出、或上游維護者把修補 merge 進去之後才成立。兩則合起來說明這個平台的科學線正在用兩種方式處理同一個問題 —— 代理產出的東西憑什麼可信: [每個數字都點得回原頁：Antigravity 文獻技能解密](2026-12-21-deepmind-antigravity-literature-curation-citation-check.md)
+
+同樣是把前沿模型送到科學家手上，兩家給出的條件正好相反：本則的 Google 先導計畫面向學術與非營利研究者、已導入逾一萬位、領域明列 clinical studies，該則的 OpenAI Voyager 則限企業、須通過資格審查與地域條件，官方舉的七個展示領域無一為生醫: [最先進模型改走邀請制：GPT-Ada 與 Voyager 計畫解析](2026-12-29-openai-voyager-gpt-ada-invitation-only.md)
 
 ## 實務的啟發
 

@@ -1,6 +1,6 @@
 ---
 parent: Industry Watch
-nav_order: 1
+nav_order: 2
 title: "無防護下已達 CB-2 門檻：Opus 5.6 四類分流防護拆解"
 category: industry-watch
 date: 2026-12-29
@@ -28,6 +28,8 @@ related_articles:
     relation: "該則是本則的直接前身：本次兩篇官方公告都連回同一份調速主張，而本則把它從宣言推進到可檢查的實作——對外是預訓練研究分類器，對內是十四天等待期與 0.3% 對 12% 的使用量數字"
   - path: "2026-12-14-openai-gpt-6-3-astra-audio-video-launch.md"
     relation: "GPT-6.3 Astra 是本則官方比較表上唯一同時出現在十一列中多數列的競品，兩則的醫療數字也可並排：本則的 HealthBench Professional 為 AA 原始分數、該則的 HealthBench Professional 為長度校正分數，量綱不同不可直接相減"
+  - path: "2026-12-29-openai-voyager-gpt-ada-invitation-only.md"
+    relation: "同一天（2026-12-21）兩家公司各自限制自家最強模型的生物能力，手段正好相反：本則讓 Opus 5.6 維持廣泛可用、以分類器把生物請求改派給較舊型號，該則的 OpenAI 則讓 GPT-Ada 根本不廣泛發布、改以企業資格審查與地域條件決定誰拿得到"
 refs:
   opus:
     title: "Introducing Claude Opus 5.6 and Claude Sonnet 5.6（Anthropic 官方公告，2026-12-21）"
@@ -254,6 +256,8 @@ CB-2 是 Responsible Scaling Policy 中的能力門檻之一，官方對它的�
 該則是本則的直接前身：本次兩篇官方公告都連回同一份調速主張，而本則把它從宣言推進到可檢查的實作——對外是預訓練研究分類器，對內是十四天等待期與 0.3% 對 12% 的使用量數字: [一封公開信讓全業表態：Amodei 前沿調速宣言一探究竟](2026-09-15-amodei-pace-the-frontier.md)
 
 GPT-6.3 Astra 是本則官方比較表上唯一同時出現在十一列中多數列的競品，兩則的醫療數字也可並排：本則的 HealthBench Professional 為 AA 原始分數、該則的 HealthBench Professional 為長度校正分數，量綱不同不可直接相減: [聲音與影片直接進模型：GPT-6.3 Astra 系統卡解剖](2026-12-14-openai-gpt-6-3-astra-audio-video-launch.md)
+
+同一天（2026-12-21）兩家公司各自限制自家最強模型的生物能力，手段正好相反：本則讓 Opus 5.6 維持廣泛可用、以分類器把生物請求改派給較舊型號，該則的 OpenAI 則讓 GPT-Ada 根本不廣泛發布、改以企業資格審查與地域條件決定誰拿得到: [最先進模型改走邀請制：GPT-Ada 與 Voyager 計畫解析](2026-12-29-openai-voyager-gpt-ada-invitation-only.md)
 
 ## 實務的啟發
 
