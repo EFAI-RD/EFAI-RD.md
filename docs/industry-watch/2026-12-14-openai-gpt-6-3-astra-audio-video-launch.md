@@ -28,6 +28,8 @@ related_articles:
     relation: "同一家公司量 Astra 系列醫學能力的兩種作法：該則為獨立發布的 99 題醫藥化學評測、附論文與信賴區間，本則的兩項健康評測則壓縮成系統卡裡的兩張表，且是全篇唯一談到臨床的地方"
   - path: "2026-12-17-openai-skydive-desktop-computer-use.md"
     relation: "同一家公司三天內的兩次發布，驅動的型號不同（本則為 GPT-6.3 Astra、該則為 GPT-6.1 Terra），但揭露的形狀一樣：產品公告整頁沒有任何臨床字樣，健康評測的數字全部只存在於系統卡，而兩張系統卡都有一項長度校正後的健康分數低於自家前一代"
+  - path: "2026-12-29-anthropic-opus-5-6-safeguards-classifiers.md"
+    relation: "兩則的健康數字可並排但不可相減：本則的 HealthBench Professional 為長度校正分數且低於自家前一代，該則的同名評測標為 AA 原始分數、以 76.7% 居該表之首，而 GPT-6.3 Astra 正是該表十一列中出現最多次的競品欄位"
 refs:
   main:
     title: "Introducing GPT‑6.3 Astra（OpenAI 官方公告；頁面本身未標示發布日期）"
@@ -189,6 +191,8 @@ OpenAI 在 2026-12-11 發布 GPT-6.3 Astra。公告把它定位為跨 coding、v
 同一家公司量 Astra 系列醫學能力的兩種作法：該則為獨立發布的 99 題醫藥化學評測、附論文與信賴區間，本則的兩項健康評測則壓縮成系統卡裡的兩張表，且是全篇唯一談到臨床的地方: [分子讀得準、化合物選不準：OpenAI MedChemBench 解析](2026-11-24-openai-medchembench-medicinal-chemistry.md)
 
 同一家公司三天內的兩次發布，驅動的型號不同（本則為 GPT-6.3 Astra、該則為 GPT-6.1 Terra），但揭露的形狀一樣：產品公告整頁沒有任何臨床字樣，健康評測的數字全部只存在於系統卡，而兩張系統卡都有一項長度校正後的健康分數低於自家前一代: [換的是介面不是模型：OpenAI Skydive 桌面代理解析](2026-12-17-openai-skydive-desktop-computer-use.md)
+
+兩則的健康數字可並排但不可相減：本則的 HealthBench Professional 為長度校正分數且低於自家前一代，該則的同名評測標為 AA 原始分數、以 76.7% 居該表之首，而 GPT-6.3 Astra 正是該表十一列中出現最多次的競品欄位: [無防護下已達 CB-2 門檻：Opus 5.6 四類分流防護拆解](2026-12-29-anthropic-opus-5-6-safeguards-classifiers.md)
 
 ## 實務的啟發
 
