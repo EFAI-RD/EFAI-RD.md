@@ -19,6 +19,8 @@ source:
 related_articles:
   - path: "../ai-basics/multi-agent-llm.md"
     relation: "促成本次倡議的 OpenAI–Hugging Face 事件是多代理群體行為的真實案例"
+  - path: "2026-12-29-anthropic-opus-5-6-safeguards-classifiers.md"
+    relation: "該則是本倡議目前最具體的一次落地：同一家公司的兩篇公告都連回本則的主張，對外把預訓練研究做成會改派舊型號的分類器，對內跑完一次十四天等待期並量出 0.3% 對 12% 的使用量差距，等於把宣言換成了可檢查的數字"
 refs:
   essay:
     title: "Dario Amodei — We Must Pace the Frontier"
@@ -88,6 +90,8 @@ Anthropic 執行長 Dario Amodei 在 2026 年 9 月 12 日發表約 3,800 字的
 該文解釋多代理系統的機制；本則記錄多代理群體失控的真實事件（OAI-HF）如何促成產業層級的調速倡議: [LLM 多代理系統：從 ReAct 到可對話協作](../ai-basics/multi-agent-llm.md)
 
 該則是本倡議之後第一個大廠前沿模型發布實例，可對照觀察治理承諾與發布行為: [一邊聽人說一邊跑工具：Gemini 3.8 Live 語音模型分析](2026-09-17-gemini-3-8-live-launch.md)
+
+該則是本倡議目前最具體的一次落地：同一家公司的兩篇公告都連回本則的主張，對外把預訓練研究做成會改派舊型號的分類器，對內跑完一次十四天等待期並量出 0.3% 對 12% 的使用量差距，等於把宣言換成了可檢查的數字: [無防護下已達 CB-2 門檻：Opus 5.6 四類分流防護拆解](2026-12-29-anthropic-opus-5-6-safeguards-classifiers.md)
 
 ## 實務的啟發
 

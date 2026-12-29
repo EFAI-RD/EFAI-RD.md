@@ -29,6 +29,8 @@ related_articles:
     relation: "兩則是不同供應商的前沿模型發布，標題句涵蓋範圍的縮水方式相同：該則的標題句只涵蓋四項評測中的三項，本則的 almost all 在逐列核對後落在 AA-Briefcase v1.1 的 Elo 那一列，Opus 5.5 以 1800 對 1785 領先；差別是本則給了絕對分數，外部至少數得出來是哪一列"
   - path: "2026-12-03-openai-gpt-6-protein-design.md"
     relation: "兩則是不同供應商對同一項能力的兩種發布形態：本則把蛋白質設計寫成前沿模型發布裡的一列評測分數、且掛在取用須過審核的 Mythos 5.2 名下，該則讓蛋白質設計獨立成篇並附上可清點的濕實驗分母"
+  - path: "2026-12-29-anthropic-opus-5-6-safeguards-classifiers.md"
+    relation: "同一家公司、同一套「先擋住、再另開審核通道」的作法，隔了六週擴成四個領域：本則把生醫能力放在須事前審核的 Mythos 5.2 後面，該則把生物、網路安全、LLM 預訓練研究與密碼分析四類都交給分類器並改派舊型號，而本則發布時一併上線、當時未細說的訓練層限制，到該則才說明限制的是預訓練方法、AI 架構與 kernel 撰寫三項"
 refs:
   launch:
     title: "Introducing Claude Fable 5.2 and Claude Mythos 5.2（Anthropic 官方公告，2026-11-09）"
@@ -175,6 +177,8 @@ Anthropic 在 2026-11-09 發布 Claude Fable 5.2 與 Claude Mythos 5.2 [(ref: la
 兩則是不同供應商對同一項能力的兩種發布形態：本則把蛋白質設計寫成前沿模型發布裡的一列評測分數，而 85.1% 掛在取用須先通過審核的 Mythos 5.2 名下；該則讓蛋白質設計獨立成篇，並附上五個標的、322 個設計中 35 個測得結合這類可清點的濕實驗分母。共同點是最關鍵的那個數字都對應到外界拿不到的東西 —— 本則是須過審核的高風險授權型號，該則是一個未命名、未說明取用方式的內部模型: [設計得出來、結構還預測不準：OpenAI GPT-6 蛋白質設計解析](2026-12-03-openai-gpt-6-protein-design.md)
 
 本則的主角正是該則比較表上唯二贏過 GPT-6.3 Astra 的型號：Claude Fable 5.2 在 AA Intelligence Index 與 FrontierCode-AA 兩列分別以 64.8 對 64.0、48.8% 對 48.4% 領先，而兩則同樣把最受限的能力掛在最難取得的型號上: [聲音與影片直接進模型：GPT-6.3 Astra 系統卡解剖](2026-12-14-openai-gpt-6-3-astra-audio-video-launch.md)
+
+同一家公司、同一套「先擋住、再另開審核通道」的作法，隔了六週擴成四個領域：本則把生醫能力放在須事前審核的 Mythos 5.2 後面，該則把生物、網路安全、LLM 預訓練研究與密碼分析四類都交給分類器並改派舊型號，而本則發布時一併上線、當時未細說的訓練層限制，到該則才說明限制的是預訓練方法、AI 架構與 kernel 撰寫三項: [無防護下已達 CB-2 門檻：Opus 5.6 四類分流防護拆解](2026-12-29-anthropic-opus-5-6-safeguards-classifiers.md)
 
 ## 實務的啟發
 

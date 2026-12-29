@@ -1,6 +1,6 @@
 ---
 parent: Industry Watch
-nav_order: 2
+nav_order: 3
 title: "權重沒動、贏在前後處理：Gemini 4 的 CASP17 難題解析"
 category: industry-watch
 date: 2026-12-24

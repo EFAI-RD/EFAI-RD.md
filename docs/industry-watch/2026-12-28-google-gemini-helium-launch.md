@@ -1,6 +1,6 @@
 ---
 parent: Industry Watch
-nav_order: 1
+nav_order: 2
 title: "生物風險從未達到改為無法排除：Gemini Helium 模型卡解讀"
 category: industry-watch
 date: 2026-12-28
@@ -27,6 +27,8 @@ related_articles:
     relation: "該則談的文獻萃取與引用查核技能就跑在 Google Antigravity 上，而本則把 Helium 列為 Antigravity 的可用型號並以 Antigravity CLI harness 報成績：同一套科研文獻流程換到這一層跑，成本與延遲結構改變，模型卡上卻沒有任何醫學或文獻評測可供對照"
   - path: "2026-10-21-gartner-inference-paradox-agentic-workflow-cost.md"
     relation: "該則是研究機構對代理式工作流程推論成本上升的預測，本則是供應商再一次以產品回應同一個成本問題：官方自報同一指數上中位耗時少 43%、中位成本少 17%，並為了把高流量與延遲敏感的工作負載接回來而重新放回 minimal 思考層級"
+  - path: "2026-12-29-anthropic-opus-5-6-safeguards-classifiers.md"
+    relation: "同一個月兩家公司對生物風險分級的對照，差別在揭露的位置與顆粒度：本則的 CCL 由 not reached 改為 cannot be ruled out 只寫在 model card、公告正文隻字未提，該則則在發布頁正文直接寫明 Opus 5.6 無防護時已達 CB-2 門檻並給出被擋下時的改派對象"
 refs:
   news:
     title: "Introducing Gemini Helium（Google 官方部落格 Gemini Models 專區，2026-12-18 發布、2026-12-23 更新）"
@@ -224,6 +226,8 @@ model card 另有一張對 Gemini 3.8 Flash 的安全評測差值表。兩張卡
 該則談的文獻萃取與引用查核技能就跑在 Google Antigravity 上，而本則把 Helium 列為 Antigravity 的可用型號並以 Antigravity CLI harness 報成績：同一套科研文獻流程換到這一層跑，成本與延遲結構改變，模型卡上卻沒有任何醫學或文獻評測可供對照: [每個數字都點得回原頁：Antigravity 文獻技能解密](2026-12-21-deepmind-antigravity-literature-curation-citation-check.md)
 
 該則是研究機構對代理式工作流程推論成本上升的預測，本則是供應商再一次以產品回應同一個成本問題：官方自報同一指數上中位耗時少 43%、中位成本少 17%，並為了把高流量與延遲敏感的工作負載接回來而重新放回 minimal 思考層級: [代理式工作流程推論成本漲逾五倍：Gartner 2028 預測分析](2026-10-21-gartner-inference-paradox-agentic-workflow-cost.md)
+
+同一個月兩家公司對生物風險分級的對照，差別在揭露的位置與顆粒度：本則的 CCL 由 not reached 改為 cannot be ruled out 只寫在 model card、公告正文隻字未提，該則則在發布頁正文直接寫明 Opus 5.6 無防護時已達 CB-2 門檻並給出被擋下時的改派對象: [無防護下已達 CB-2 門檻：Opus 5.6 四類分流防護拆解](2026-12-29-anthropic-opus-5-6-safeguards-classifiers.md)
 
 ## 實務的啟發
 
