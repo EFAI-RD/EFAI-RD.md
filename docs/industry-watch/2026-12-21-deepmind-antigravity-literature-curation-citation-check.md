@@ -1,6 +1,6 @@
 ---
 parent: Industry Watch
-nav_order: 4
+nav_order: 5
 title: "每個數字都點得回原頁：Antigravity 文獻技能解密"
 category: industry-watch
 date: 2026-12-21
@@ -28,6 +28,8 @@ related_articles:
     relation: "兩則都把引用關係當成可用的結構，方向則相反：該文順著引用找出可配對的病例影像以產生訓練資料，本則則是逆著引用回查它到底撐不撐得住那句話"
   - path: "2026-12-24-deepmind-gemini-4-casp17-agentic-structure-prediction.md"
     relation: "同一個代理平台的兩組科學技能，查證成本落在不同時點：本則把出處座標做進輸出格式讓人當下點得回原頁，該則的查證要等實驗結構釋出或上游維護者 merge 之後才成立"
+  - path: "2026-12-28-google-gemini-helium-launch.md"
+    relation: "本則的文獻技能跑在 Google Antigravity 上，而該則發布的執行層型號是同一個環境新增的可用型號並以 Antigravity CLI harness 報成績；同一套科研文獻流程換到那一層跑成本與延遲結構改變，但該型號的 model card 上無任何醫學或文獻評測可對照"
 refs:
   main:
     title: "Accurate scientific data curation and citation verification with Google Antigravity（Google DeepMind 官方部落格，2026-12-01）"
@@ -182,6 +184,8 @@ Google DeepMind 於 2026-12-01 在 Google Antigravity 上推出兩個文獻用�
 
 同一個代理平台的兩組科學技能，查證成本落在不同的時點：本則把出處座標做進輸出格式，使用者當下點一格就跳回原論文那一頁；該則的查證要等到實驗結構釋出、或上游維護者把修補 merge 進去之後才成立。兩則合起來說明這條科學線正在用兩種方式回答同一個問題 —— 代理產出的東西憑什麼可信: [權重沒動、贏在前後處理：Gemini 4 的 CASP17 難題解析](2026-12-24-deepmind-gemini-4-casp17-agentic-structure-prediction.md)
 
+
+本則的文獻萃取與引用查核技能跑在 Google Antigravity 上，而該則發布的執行層型號正是同一個環境新增的可用型號，官方還以 Antigravity CLI harness 報成績；同一套科研文獻流程換到那一層跑，成本與延遲結構改變，但該型號的 model card 上沒有任何醫學或文獻評測可供對照: [生物風險從未達到改為無法排除：Gemini Helium 模型卡解讀](2026-12-28-google-gemini-helium-launch.md)
 ## 實務的啟發
 
 - 把它當投稿前的自檢程序，不要當最後一道關。官方自己的召回率是 70.1%，掃完沒報錯不等於沒問題；與其把它當保證，不如把它當成「優先複核清單」。
