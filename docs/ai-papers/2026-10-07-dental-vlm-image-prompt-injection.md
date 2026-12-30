@@ -151,6 +151,8 @@ RAG 誘發幻覺的 pilot 顯示放進 prompt 的他人報告會被 VLM 抄進�
 
 本篇量的是影像內嵌指令讓單一 VLM 翻轉判讀的比例，皮膚科代理稽核則把同一類 typographic injection 放進「分割＋檢索＋VLM」的代理，顯示先裁切病灶再檢索時，檢索工具與 VLM 會一起被帶偏且答案一致，使交叉比對失效: [先裁切再檢索，兩條路「錯得一樣」：交叉比對只抓得到 29%](2026-11-03-agentic-derm-vlm-fault-coupling.md)
 
+本篇是在推論時把文字指令藏進影像像素、讓現成 VLM 改判；few-shot 後門研究則把攻擊放進醫院收到的報告生成器 adapter，以影像上的圖樣加雜訊觸發，並顯示雜訊本身就有一大部分是 adversarial perturbation，兩篇合看，影像輸入與模型元件都是醫療 VLM 的攻擊面: [外包訓練胸片報告 adapter：32 例就能植入改寫發現的後門](2026-12-30-few-shot-backdoor-cxr-report-adapter.md)
+
 ## 實務的啟發
 
 本篇的定位是可借用的紅隊評估方法與待在本地驗證的防禦選項，不是已證實可部署的安全方案。
