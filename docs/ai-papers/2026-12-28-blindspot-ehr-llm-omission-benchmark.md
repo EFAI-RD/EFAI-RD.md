@@ -1,6 +1,6 @@
 ---
 parent: AI Papers
-nav_order: 3
+nav_order: 4
 title: "LLM 讀長病歷：證據全在提示裡，最好的模型每題仍漏 0.47 項"
 catalog_id: "arxiv:2612.40628"
 editors:
