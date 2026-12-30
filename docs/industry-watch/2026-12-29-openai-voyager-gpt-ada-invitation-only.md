@@ -1,6 +1,6 @@
 ---
 parent: Industry Watch
-nav_order: 1
+nav_order: 2
 title: "最先進模型改走邀請制：GPT-Ada 與 Voyager 計畫解析"
 category: industry-watch
 date: 2026-12-29

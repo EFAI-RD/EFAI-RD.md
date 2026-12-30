@@ -1,6 +1,6 @@
 ---
 parent: Industry Watch
-nav_order: 3
+nav_order: 4
 title: "生物風險從未達到改為無法排除：Gemini Helium 模型卡解讀"
 category: industry-watch
 date: 2026-12-28

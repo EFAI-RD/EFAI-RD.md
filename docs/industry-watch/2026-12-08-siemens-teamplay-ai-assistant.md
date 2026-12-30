@@ -30,6 +30,8 @@ related_articles:
     relation: "該則合約要把放射科流程變成「可量測、可主動管理」，而本則的營運助理正是這種管理要跑在上面的工具層；一邊是十年的契約載體，一邊是介面"
   - path: "2026-12-16-siemens-healthineers-spin-off-brand-transition.md"
     relation: "本則的 teamplay 營運助理是雲端軟體，而該則的品牌協議第 1.30 條把軟體明文列為「Products」，因此它與機台落在同一套品牌退場時程裡，不另有待遇"
+  - path: "2026-12-30-ge-healthcare-tufts-care-alliance.md"
+    relation: "該則用十年合約把機隊朝同一組平台與同一套服務模型收斂，而本則的營運助理正是這種收斂之後才問得出話的那一層；一邊是讓機隊資料變得同質的契約，一邊是讀這批資料的介面"
 refs:
   pr:
     title: "Siemens Healthineers Introduces Agentic teamplay AI Assistant to Turn Performance Data into Actionable Insights（Siemens Healthineers 官方新聞稿，2026-11-29）"
@@ -130,6 +132,9 @@ Siemens Healthineers 在 2026-11-29 的 RSNA 2026 發表 teamplay AI Assistant�
 該則合約要把放射科流程變成「可量測、可主動管理」，而本則的營運助理正是這種管理要跑在上面的工具層；一邊是十年的契約載體，一邊是介面: [數位策略交給設備商寫：Siemens 與 KVSW 十年影像夥伴關係拆解](2026-12-09-siemens-kvsw-value-partnership.md)
 
 本則的 teamplay 營運助理是雲端軟體，而該則的品牌協議第 1.30 條把軟體明文列為「Products」，因此它與機台落在同一套品牌退場時程裡，不另有待遇: [換名三年、零件掛二十年：Siemens Healthineers 分拆解剖](2026-12-16-siemens-healthineers-spin-off-brand-transition.md)
+
+該則用十年合約把機隊朝同一組平台與同一套服務模型收斂，而本則的營運助理正是這種收斂之後才問得出話的那一層；一邊是讓機隊資料變得同質的契約，一邊是讀這批資料的介面: [十年買的是標準化：GE 與 Tufts Care Alliance 拆解](2026-12-30-ge-healthcare-tufts-care-alliance.md)
+
 ## 實務的啟發
 
 - **評估這類工具時，把問題從「準不準」換成「問得到什麼」。** 它不產生臨床判斷，所以沒有準確率可問。該問的是資料涵蓋範圍：是否包含非 Siemens Healthineers 機台、資料更新頻率、排程系統是否接得進來。涵蓋不到的機台，助理就看不見。

@@ -1,6 +1,6 @@
 ---
 parent: Industry Watch
-nav_order: 2
+nav_order: 3
 title: "無防護下已達 CB-2 門檻：Opus 5.6 四類分流防護拆解"
 category: industry-watch
 date: 2026-12-29
