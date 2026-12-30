@@ -1,6 +1,6 @@
 ---
 parent: Industry Watch
-nav_order: 5
+nav_exclude: true
 title: "不生成只做檢索：EmbeddingGemma 生醫版拆解"
 category: industry-watch
 date: 2026-12-23
