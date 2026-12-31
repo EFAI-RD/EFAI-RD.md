@@ -1,6 +1,6 @@
 ---
 parent: AI Papers
-nav_order: 2
+nav_order: 3
 title: "腦 MRI 錯誤意見掛心臟科主任，VLM 比神經放射住院醫師更常照收"
 catalog_id: "arxiv:2612.38134"
 editors:
