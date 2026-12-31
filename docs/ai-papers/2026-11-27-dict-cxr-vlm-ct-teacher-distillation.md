@@ -162,6 +162,8 @@ DeCAD 在 CT-RATE 上量到 HuluMed-7B 等醫療 VLM 逐病問答遠勝直接寫
 
 DiCT 的 CT-guided on-policy distillation 由看得到 CT 的老師監督只看胸片的學生，AdaOPD 則發現當胸片報告老師與學生用語差距大時，同樣的 OPD 會在幾步內陷入重複，需先量測 language-style gap 再決定模仿老師輸出的比重: [胸片報告蒸餾：學生用語離老師太遠，OPD 5 步內就陷入重複](2026-12-07-adaopd-cxr-report-opd-language-gap.md)
 
+兩篇都在訓練時拿同一位病人的 CT 當老師、部署時只看胸片：DiCT 用由 CT 模擬出的 DRR 胸片蒸餾 VLM 的問答推理，LUCAS 則以 167,427 張真實臨床胸片與 CT 體積及報告做對比式對齊，並在七個外部世代以病理、鈣化分數、DXA 與追蹤事件評估: [CT 當訓練老師：胸片模型 15 項外部比較全數勝過胸片報告監督](2026-12-31-lucas-ct-supervised-chest-radiograph.md)
+
 ## 實務的啟發
 
 - **可借用的訓練設計** — 有成對 CT 與胸片時，讓看得到 CT 的模型只在「推理與答案」段給學生 token 級訊號、X 光描述段另外約束，是一種不需推論時重建 CT 的做法；但本研究中它對已經很強的主幹（Hulu-4B 在真實胸片 82.87%）幾乎沒有加分，要在自己的主幹與資料上先驗證。[(ref: main §3.3)](https://arxiv.org/html/2611.32344v1#S3.SS3) [(ref: main Table 6)](https://arxiv.org/html/2611.32344v1#A1.T6)

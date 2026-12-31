@@ -1,6 +1,6 @@
 ---
 parent: AI Papers
-nav_order: 1
+nav_order: 2
 title: "外包訓練胸片報告 adapter：32 例就能植入改寫發現的後門"
 catalog_id: "arxiv:2612.43089"
 editors:
